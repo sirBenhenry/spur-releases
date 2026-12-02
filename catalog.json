@@ -1,5 +1,222 @@
 {
-  "version": 1,
-  "updatedAt": null,
-  "resorts": []
+ "version": 1,
+ "updatedAt": "2026-12-02T12:35:01+00:00",
+ "resorts": [
+  {
+   "id": "flims-laax",
+   "name": "Flims Laax Falera",
+   "region": "Graubünden, Switzerland",
+   "bbox": [
+    9.11,
+    46.775,
+    9.335,
+    46.915
+   ],
+   "center": [
+    9.2225,
+    46.845
+   ],
+   "attribution": [
+    "© swisstopo",
+    "© OpenStreetMap contributors (ODbL)"
+   ],
+   "version": 1,
+   "tag": "terrain-flims-laax-v1",
+   "generatedAt": "2026-11-28T09:50:52+00:00",
+   "tiers": [
+    {
+     "id": "low",
+     "label": "Overview",
+     "summary": "14 m terrain, winter map to zoom 13",
+     "reliefM": 13.97,
+     "reliefMaxZoom": 1,
+     "demMaxZoom": 12,
+     "topoMaxZoom": 13,
+     "bytes": 42744628,
+     "unpackedBytes": 50377215,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flims-laax-v1/flims-laax-low-pack.zip",
+       "bytes": 36465757,
+       "sha256": "86cd22f7e6a4efd3ab4532d4d66f3fc61b3a07cbd8463861fb2afa096adcb7d8",
+       "unpacksTo": "pack",
+       "unpackedBytes": 43887478
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flims-laax-v1/flims-laax-low-relief.zip",
+       "bytes": 6278871,
+       "sha256": "54f97abe96b911e834d95317f65967a00a7ea509a353c3bb145f86a857eb079c",
+       "unpacksTo": "relief",
+       "unpackedBytes": 6489737
+      }
+     ]
+    },
+    {
+     "id": "medium",
+     "label": "Standard",
+     "summary": "7 m terrain, winter map to zoom 14",
+     "reliefM": 6.98,
+     "reliefMaxZoom": 2,
+     "demMaxZoom": 13,
+     "topoMaxZoom": 14,
+     "bytes": 61103189,
+     "unpackedBytes": 68711044,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flims-laax-v1/flims-laax-low-pack.zip",
+       "bytes": 36465757,
+       "sha256": "86cd22f7e6a4efd3ab4532d4d66f3fc61b3a07cbd8463861fb2afa096adcb7d8",
+       "unpacksTo": "pack",
+       "unpackedBytes": 43887478
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flims-laax-v1/flims-laax-low-relief.zip",
+       "bytes": 6278871,
+       "sha256": "54f97abe96b911e834d95317f65967a00a7ea509a353c3bb145f86a857eb079c",
+       "unpacksTo": "relief",
+       "unpackedBytes": 6489737
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flims-laax-v1/flims-laax-medium-pack.zip",
+       "bytes": 14989619,
+       "sha256": "2c7099e5b8a5aca5a0bc519feec642fcc37631c73cb8aee75fb8090784456028",
+       "unpacksTo": "pack",
+       "unpackedBytes": 14969901
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flims-laax-v1/flims-laax-medium-relief.zip",
+       "bytes": 3368942,
+       "sha256": "6478586835d692c57b27f6ed8db06c70e760898e2a58f2c95b61e4ee2074a601",
+       "unpacksTo": "relief",
+       "unpackedBytes": 3363928
+      }
+     ]
+    },
+    {
+     "id": "high",
+     "label": "Detailed",
+     "summary": "3.5 m terrain, winter map to zoom 15",
+     "reliefM": 3.49,
+     "reliefMaxZoom": 3,
+     "demMaxZoom": 14,
+     "topoMaxZoom": 15,
+     "bytes": 106572321,
+     "unpackedBytes": 114095324,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flims-laax-v1/flims-laax-low-pack.zip",
+       "bytes": 36465757,
+       "sha256": "86cd22f7e6a4efd3ab4532d4d66f3fc61b3a07cbd8463861fb2afa096adcb7d8",
+       "unpacksTo": "pack",
+       "unpackedBytes": 43887478
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flims-laax-v1/flims-laax-low-relief.zip",
+       "bytes": 6278871,
+       "sha256": "54f97abe96b911e834d95317f65967a00a7ea509a353c3bb145f86a857eb079c",
+       "unpacksTo": "relief",
+       "unpackedBytes": 6489737
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flims-laax-v1/flims-laax-medium-pack.zip",
+       "bytes": 14989619,
+       "sha256": "2c7099e5b8a5aca5a0bc519feec642fcc37631c73cb8aee75fb8090784456028",
+       "unpacksTo": "pack",
+       "unpackedBytes": 14969901
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flims-laax-v1/flims-laax-medium-relief.zip",
+       "bytes": 3368942,
+       "sha256": "6478586835d692c57b27f6ed8db06c70e760898e2a58f2c95b61e4ee2074a601",
+       "unpacksTo": "relief",
+       "unpackedBytes": 3363928
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flims-laax-v1/flims-laax-high-pack.zip",
+       "bytes": 34115944,
+       "sha256": "15bfbe879cccb7c224c3764ba84c52f31cae28d0a4e5301fbe49279e7fba0cfc",
+       "unpacksTo": "pack",
+       "unpackedBytes": 34051082
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flims-laax-v1/flims-laax-high-relief.zip",
+       "bytes": 11353188,
+       "sha256": "09d142c4ec4e7739783ff5dc2dadf92c583c672bffd190526f923a8d34a6cdb7",
+       "unpacksTo": "relief",
+       "unpackedBytes": 11333198
+      }
+     ]
+    },
+    {
+     "id": "full",
+     "label": "Full detail",
+     "summary": "1.75 m terrain, winter map to zoom 16, trees",
+     "reliefM": 1.75,
+     "reliefMaxZoom": 4,
+     "demMaxZoom": 14,
+     "topoMaxZoom": 16,
+     "bytes": 172569873,
+     "unpackedBytes": 180031933,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flims-laax-v1/flims-laax-low-pack.zip",
+       "bytes": 36465757,
+       "sha256": "86cd22f7e6a4efd3ab4532d4d66f3fc61b3a07cbd8463861fb2afa096adcb7d8",
+       "unpacksTo": "pack",
+       "unpackedBytes": 43887478
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flims-laax-v1/flims-laax-low-relief.zip",
+       "bytes": 6278871,
+       "sha256": "54f97abe96b911e834d95317f65967a00a7ea509a353c3bb145f86a857eb079c",
+       "unpacksTo": "relief",
+       "unpackedBytes": 6489737
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flims-laax-v1/flims-laax-medium-pack.zip",
+       "bytes": 14989619,
+       "sha256": "2c7099e5b8a5aca5a0bc519feec642fcc37631c73cb8aee75fb8090784456028",
+       "unpacksTo": "pack",
+       "unpackedBytes": 14969901
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flims-laax-v1/flims-laax-medium-relief.zip",
+       "bytes": 3368942,
+       "sha256": "6478586835d692c57b27f6ed8db06c70e760898e2a58f2c95b61e4ee2074a601",
+       "unpacksTo": "relief",
+       "unpackedBytes": 3363928
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flims-laax-v1/flims-laax-high-pack.zip",
+       "bytes": 34115944,
+       "sha256": "15bfbe879cccb7c224c3764ba84c52f31cae28d0a4e5301fbe49279e7fba0cfc",
+       "unpacksTo": "pack",
+       "unpackedBytes": 34051082
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flims-laax-v1/flims-laax-high-relief.zip",
+       "bytes": 11353188,
+       "sha256": "09d142c4ec4e7739783ff5dc2dadf92c583c672bffd190526f923a8d34a6cdb7",
+       "unpacksTo": "relief",
+       "unpackedBytes": 11333198
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flims-laax-v1/flims-laax-full-pack.zip",
+       "bytes": 17912187,
+       "sha256": "fbf7bae49a72873984aa57ba8e744b899331852715843e12f2f82accaeaa7b6c",
+       "unpacksTo": "pack",
+       "unpackedBytes": 17818669
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flims-laax-v1/flims-laax-full-relief.zip",
+       "bytes": 48085365,
+       "sha256": "3b75c1cf0da528d035a8f2e0efb229d2630a7350c6b4729c512b249211daa8f7",
+       "unpacksTo": "relief",
+       "unpackedBytes": 48117940
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
