@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T13:08:18+00:00",
+ "updatedAt": "2026-12-04T13:08:36+00:00",
  "resorts": [
   {
    "id": "nendaz-veysonnaz-thyon",
@@ -292,8 +292,8 @@
     "© swisstopo",
     "© OpenStreetMap contributors (ODbL)"
    ],
-   "version": 1,
-   "tag": "terrain-adelboden-lenk-v1",
+   "version": 2,
+   "tag": "terrain-adelboden-lenk-v2",
    "generatedAt": "2026-12-03T11:14:33+00:00",
    "tiers": [
     {
@@ -304,32 +304,32 @@
      "reliefMaxZoom": 1,
      "demMaxZoom": 12,
      "topoMaxZoom": 13,
-     "bytes": 46979559,
-     "unpackedBytes": 56278523,
+     "bytes": 46979524,
+     "unpackedBytes": 56278160,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-low-pack-meta.zip",
-       "bytes": 2033372,
-       "sha256": "f492e51ea77c08b4e06f6086ae6dc0fe9e82470c896c0b7d23888f1bbe66574e",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-low-pack-meta.zip",
+       "bytes": 2033337,
+       "sha256": "2015914cdc942adb19bb375217e77adedd33147e50a75ac9ea21e32bd3d35d5c",
        "unpacksTo": "pack",
-       "unpackedBytes": 7754463
+       "unpackedBytes": 7754100
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-low-pack.zip",
        "bytes": 37551686,
        "sha256": "36c40499731dbc4e6d64b0317877ea17bde23bfe2893638246a0b399a45a3f2a",
        "unpacksTo": "pack",
        "unpackedBytes": 40834008
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-low-relief-meta.zip",
        "bytes": 182504,
        "sha256": "14e777fab585509dfd178dcaa1bea38b2f49d4b8e0195630fa242967499e1fe3",
        "unpacksTo": "relief",
        "unpackedBytes": 479919
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-low-relief.zip",
        "bytes": 7211997,
        "sha256": "bd076631ebe7a7e8f0f2ab0c88332837934e9966e78c86e1617806cb9e9f68b5",
        "unpacksTo": "relief",
@@ -345,46 +345,46 @@
      "reliefMaxZoom": 2,
      "demMaxZoom": 13,
      "topoMaxZoom": 14,
-     "bytes": 68275446,
-     "unpackedBytes": 77545266,
+     "bytes": 68275411,
+     "unpackedBytes": 77544903,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-low-pack-meta.zip",
-       "bytes": 2033372,
-       "sha256": "f492e51ea77c08b4e06f6086ae6dc0fe9e82470c896c0b7d23888f1bbe66574e",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-low-pack-meta.zip",
+       "bytes": 2033337,
+       "sha256": "2015914cdc942adb19bb375217e77adedd33147e50a75ac9ea21e32bd3d35d5c",
        "unpacksTo": "pack",
-       "unpackedBytes": 7754463
+       "unpackedBytes": 7754100
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-low-pack.zip",
        "bytes": 37551686,
        "sha256": "36c40499731dbc4e6d64b0317877ea17bde23bfe2893638246a0b399a45a3f2a",
        "unpacksTo": "pack",
        "unpackedBytes": 40834008
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-low-relief-meta.zip",
        "bytes": 182504,
        "sha256": "14e777fab585509dfd178dcaa1bea38b2f49d4b8e0195630fa242967499e1fe3",
        "unpacksTo": "relief",
        "unpackedBytes": 479919
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-low-relief.zip",
        "bytes": 7211997,
        "sha256": "bd076631ebe7a7e8f0f2ab0c88332837934e9966e78c86e1617806cb9e9f68b5",
        "unpacksTo": "relief",
        "unpackedBytes": 7210133
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-medium-pack.zip",
        "bytes": 17496877,
        "sha256": "94dc4b3161ebd4c72d99dc01221a254d2a7c318be2640d057b285bae7de28f60",
        "unpacksTo": "pack",
        "unpackedBytes": 17472747
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-medium-relief.zip",
        "bytes": 3799010,
        "sha256": "40c9196d9f49775f96b97a12697da1c5d572c731dedabb82cb05e49e346780b6",
        "unpacksTo": "relief",
@@ -400,60 +400,60 @@
      "reliefMaxZoom": 3,
      "demMaxZoom": 14,
      "topoMaxZoom": 15,
-     "bytes": 126480912,
-     "unpackedBytes": 135648512,
+     "bytes": 126480877,
+     "unpackedBytes": 135648149,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-low-pack-meta.zip",
-       "bytes": 2033372,
-       "sha256": "f492e51ea77c08b4e06f6086ae6dc0fe9e82470c896c0b7d23888f1bbe66574e",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-low-pack-meta.zip",
+       "bytes": 2033337,
+       "sha256": "2015914cdc942adb19bb375217e77adedd33147e50a75ac9ea21e32bd3d35d5c",
        "unpacksTo": "pack",
-       "unpackedBytes": 7754463
+       "unpackedBytes": 7754100
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-low-pack.zip",
        "bytes": 37551686,
        "sha256": "36c40499731dbc4e6d64b0317877ea17bde23bfe2893638246a0b399a45a3f2a",
        "unpacksTo": "pack",
        "unpackedBytes": 40834008
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-low-relief-meta.zip",
        "bytes": 182504,
        "sha256": "14e777fab585509dfd178dcaa1bea38b2f49d4b8e0195630fa242967499e1fe3",
        "unpacksTo": "relief",
        "unpackedBytes": 479919
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-low-relief.zip",
        "bytes": 7211997,
        "sha256": "bd076631ebe7a7e8f0f2ab0c88332837934e9966e78c86e1617806cb9e9f68b5",
        "unpacksTo": "relief",
        "unpackedBytes": 7210133
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-medium-pack.zip",
        "bytes": 17496877,
        "sha256": "94dc4b3161ebd4c72d99dc01221a254d2a7c318be2640d057b285bae7de28f60",
        "unpacksTo": "pack",
        "unpackedBytes": 17472747
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-medium-relief.zip",
        "bytes": 3799010,
        "sha256": "40c9196d9f49775f96b97a12697da1c5d572c731dedabb82cb05e49e346780b6",
        "unpacksTo": "relief",
        "unpackedBytes": 3793996
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-high-pack.zip",
        "bytes": 45013420,
        "sha256": "9e5536093ccd46df2487149ad29e746d5427f82471b6fbd48226c02b6710094d",
        "unpacksTo": "pack",
        "unpackedBytes": 44931190
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-high-relief.zip",
        "bytes": 13192046,
        "sha256": "bc3d56016a95d6a9ec48cc894a7c3a01db2c50a9c456e466a994a7095aa40f4b",
        "unpacksTo": "relief",
@@ -469,67 +469,67 @@
      "reliefMaxZoom": 4,
      "demMaxZoom": 14,
      "topoMaxZoom": 15,
-     "bytes": 183965523,
-     "unpackedBytes": 193208664,
+     "bytes": 183965488,
+     "unpackedBytes": 193208301,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-low-pack-meta.zip",
-       "bytes": 2033372,
-       "sha256": "f492e51ea77c08b4e06f6086ae6dc0fe9e82470c896c0b7d23888f1bbe66574e",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-low-pack-meta.zip",
+       "bytes": 2033337,
+       "sha256": "2015914cdc942adb19bb375217e77adedd33147e50a75ac9ea21e32bd3d35d5c",
        "unpacksTo": "pack",
-       "unpackedBytes": 7754463
+       "unpackedBytes": 7754100
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-low-pack.zip",
        "bytes": 37551686,
        "sha256": "36c40499731dbc4e6d64b0317877ea17bde23bfe2893638246a0b399a45a3f2a",
        "unpacksTo": "pack",
        "unpackedBytes": 40834008
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-low-relief-meta.zip",
        "bytes": 182504,
        "sha256": "14e777fab585509dfd178dcaa1bea38b2f49d4b8e0195630fa242967499e1fe3",
        "unpacksTo": "relief",
        "unpackedBytes": 479919
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-low-relief.zip",
        "bytes": 7211997,
        "sha256": "bd076631ebe7a7e8f0f2ab0c88332837934e9966e78c86e1617806cb9e9f68b5",
        "unpacksTo": "relief",
        "unpackedBytes": 7210133
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-medium-pack.zip",
        "bytes": 17496877,
        "sha256": "94dc4b3161ebd4c72d99dc01221a254d2a7c318be2640d057b285bae7de28f60",
        "unpacksTo": "pack",
        "unpackedBytes": 17472747
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-medium-relief.zip",
        "bytes": 3799010,
        "sha256": "40c9196d9f49775f96b97a12697da1c5d572c731dedabb82cb05e49e346780b6",
        "unpacksTo": "relief",
        "unpackedBytes": 3793996
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-high-pack.zip",
        "bytes": 45013420,
        "sha256": "9e5536093ccd46df2487149ad29e746d5427f82471b6fbd48226c02b6710094d",
        "unpacksTo": "pack",
        "unpackedBytes": 44931190
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-high-relief.zip",
        "bytes": 13192046,
        "sha256": "bc3d56016a95d6a9ec48cc894a7c3a01db2c50a9c456e466a994a7095aa40f4b",
        "unpacksTo": "relief",
        "unpackedBytes": 13172056
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v1/adelboden-lenk-full-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-adelboden-lenk-v2/adelboden-lenk-full-relief.zip",
        "bytes": 57484611,
        "sha256": "6cac3cf38b815e30ebbf6187af0d9ac744551636da98296bf878b3aca94e8e85",
        "unpacksTo": "relief",
