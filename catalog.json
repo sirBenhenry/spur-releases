@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T08:07:42+00:00",
+ "updatedAt": "2026-12-04T08:07:53+00:00",
  "resorts": [
   {
    "id": "adelboden-lenk",
@@ -1873,6 +1873,278 @@
        "sha256": "662578defdd6db842b7163eb565e2f8f998a7840c489744dcd41a50a28e5a5d0",
        "unpacksTo": "relief",
        "unpackedBytes": 56371760
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "diavolezza-lagalb",
+   "name": "Diavolezza – Lagalb (Engadin)",
+   "region": "Graubünden, Switzerland",
+   "bbox": [
+    9.945,
+    46.395,
+    10.04,
+    46.455
+   ],
+   "center": [
+    9.9925,
+    46.425
+   ],
+   "attribution": [
+    "© swisstopo",
+    "© OpenStreetMap contributors (ODbL)"
+   ],
+   "version": 1,
+   "tag": "terrain-diavolezza-lagalb-v1",
+   "generatedAt": "2026-12-03T09:41:40+00:00",
+   "tiers": [
+    {
+     "id": "low",
+     "label": "Overview",
+     "summary": "6.8 m terrain, winter map to zoom 13",
+     "reliefM": 6.81,
+     "reliefMaxZoom": 1,
+     "demMaxZoom": 12,
+     "topoMaxZoom": 13,
+     "bytes": 17387862,
+     "unpackedBytes": 19153077,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-low-pack-meta.zip",
+       "bytes": 292573,
+       "sha256": "24b3766ed272786011c2986e58f99bd595b0baa557a603af45369f5ade93350d",
+       "unpacksTo": "pack",
+       "unpackedBytes": 1153970
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-low-pack.zip",
+       "bytes": 13531376,
+       "sha256": "886155dadbbdc97f25e12530c0d6eda45690774038a4225d0217662eaccecd37",
+       "unpacksTo": "pack",
+       "unpackedBytes": 14366636
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-low-relief-meta.zip",
+       "bytes": 34910,
+       "sha256": "85b76a3af89e49182620280d4ae1c88fbb55761169d559842a5ff1f7586b41e2",
+       "unpacksTo": "relief",
+       "unpackedBytes": 105332
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-low-relief.zip",
+       "bytes": 3529003,
+       "sha256": "bb6751f22c64f2e1f8cd2938e36287d7534b43be64778542fa0f79d142f4716e",
+       "unpacksTo": "relief",
+       "unpackedBytes": 3527139
+      }
+     ]
+    },
+    {
+     "id": "medium",
+     "label": "Standard",
+     "summary": "3.4 m terrain, winter map to zoom 14",
+     "reliefM": 3.4,
+     "reliefMaxZoom": 2,
+     "demMaxZoom": 13,
+     "topoMaxZoom": 14,
+     "bytes": 25413261,
+     "unpackedBytes": 27167540,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-low-pack-meta.zip",
+       "bytes": 292573,
+       "sha256": "24b3766ed272786011c2986e58f99bd595b0baa557a603af45369f5ade93350d",
+       "unpacksTo": "pack",
+       "unpackedBytes": 1153970
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-low-pack.zip",
+       "bytes": 13531376,
+       "sha256": "886155dadbbdc97f25e12530c0d6eda45690774038a4225d0217662eaccecd37",
+       "unpacksTo": "pack",
+       "unpackedBytes": 14366636
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-low-relief-meta.zip",
+       "bytes": 34910,
+       "sha256": "85b76a3af89e49182620280d4ae1c88fbb55761169d559842a5ff1f7586b41e2",
+       "unpacksTo": "relief",
+       "unpackedBytes": 105332
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-low-relief.zip",
+       "bytes": 3529003,
+       "sha256": "bb6751f22c64f2e1f8cd2938e36287d7534b43be64778542fa0f79d142f4716e",
+       "unpacksTo": "relief",
+       "unpackedBytes": 3527139
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-medium-pack.zip",
+       "bytes": 5764213,
+       "sha256": "7983b2918d4684411d9f65bfb45f88ec018a5aeb2ac5fc2133a4d922d2168e03",
+       "unpacksTo": "pack",
+       "unpackedBytes": 5758291
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-medium-relief.zip",
+       "bytes": 2261186,
+       "sha256": "b693d725581d69133525a41a9f5c63f331ec2c76ca6994bf000417a049838bb5",
+       "unpacksTo": "relief",
+       "unpackedBytes": 2256172
+      }
+     ]
+    },
+    {
+     "id": "high",
+     "label": "Detailed",
+     "summary": "1.7 m terrain, winter map to zoom 15",
+     "reliefM": 1.7,
+     "reliefMaxZoom": 3,
+     "demMaxZoom": 14,
+     "topoMaxZoom": 15,
+     "bytes": 40051976,
+     "unpackedBytes": 41773299,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-low-pack-meta.zip",
+       "bytes": 292573,
+       "sha256": "24b3766ed272786011c2986e58f99bd595b0baa557a603af45369f5ade93350d",
+       "unpacksTo": "pack",
+       "unpackedBytes": 1153970
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-low-pack.zip",
+       "bytes": 13531376,
+       "sha256": "886155dadbbdc97f25e12530c0d6eda45690774038a4225d0217662eaccecd37",
+       "unpacksTo": "pack",
+       "unpackedBytes": 14366636
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-low-relief-meta.zip",
+       "bytes": 34910,
+       "sha256": "85b76a3af89e49182620280d4ae1c88fbb55761169d559842a5ff1f7586b41e2",
+       "unpacksTo": "relief",
+       "unpackedBytes": 105332
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-low-relief.zip",
+       "bytes": 3529003,
+       "sha256": "bb6751f22c64f2e1f8cd2938e36287d7534b43be64778542fa0f79d142f4716e",
+       "unpacksTo": "relief",
+       "unpackedBytes": 3527139
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-medium-pack.zip",
+       "bytes": 5764213,
+       "sha256": "7983b2918d4684411d9f65bfb45f88ec018a5aeb2ac5fc2133a4d922d2168e03",
+       "unpacksTo": "pack",
+       "unpackedBytes": 5758291
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-medium-relief.zip",
+       "bytes": 2261186,
+       "sha256": "b693d725581d69133525a41a9f5c63f331ec2c76ca6994bf000417a049838bb5",
+       "unpacksTo": "relief",
+       "unpackedBytes": 2256172
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-high-pack.zip",
+       "bytes": 7594689,
+       "sha256": "285316a0c3e76cf455de0283d47b52742395d9a3ec9d70ab9e24cc9bb42904a6",
+       "unpacksTo": "pack",
+       "unpackedBytes": 7581723
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-high-relief.zip",
+       "bytes": 7044026,
+       "sha256": "2a8166be1a535d86eecce0247f77eea0c190716a895c81cc67fac356df63bd08",
+       "unpacksTo": "relief",
+       "unpackedBytes": 7024036
+      }
+     ]
+    },
+    {
+     "id": "full",
+     "label": "Full detail",
+     "summary": "0.85 m terrain, winter map to zoom 16, trees",
+     "reliefM": 0.85,
+     "reliefMaxZoom": 4,
+     "demMaxZoom": 14,
+     "topoMaxZoom": 16,
+     "bytes": 73027029,
+     "unpackedBytes": 74644068,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-low-pack-meta.zip",
+       "bytes": 292573,
+       "sha256": "24b3766ed272786011c2986e58f99bd595b0baa557a603af45369f5ade93350d",
+       "unpacksTo": "pack",
+       "unpackedBytes": 1153970
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-low-pack.zip",
+       "bytes": 13531376,
+       "sha256": "886155dadbbdc97f25e12530c0d6eda45690774038a4225d0217662eaccecd37",
+       "unpacksTo": "pack",
+       "unpackedBytes": 14366636
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-low-relief-meta.zip",
+       "bytes": 34910,
+       "sha256": "85b76a3af89e49182620280d4ae1c88fbb55761169d559842a5ff1f7586b41e2",
+       "unpacksTo": "relief",
+       "unpackedBytes": 105332
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-low-relief.zip",
+       "bytes": 3529003,
+       "sha256": "bb6751f22c64f2e1f8cd2938e36287d7534b43be64778542fa0f79d142f4716e",
+       "unpacksTo": "relief",
+       "unpackedBytes": 3527139
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-medium-pack.zip",
+       "bytes": 5764213,
+       "sha256": "7983b2918d4684411d9f65bfb45f88ec018a5aeb2ac5fc2133a4d922d2168e03",
+       "unpacksTo": "pack",
+       "unpackedBytes": 5758291
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-medium-relief.zip",
+       "bytes": 2261186,
+       "sha256": "b693d725581d69133525a41a9f5c63f331ec2c76ca6994bf000417a049838bb5",
+       "unpacksTo": "relief",
+       "unpackedBytes": 2256172
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-high-pack.zip",
+       "bytes": 7594689,
+       "sha256": "285316a0c3e76cf455de0283d47b52742395d9a3ec9d70ab9e24cc9bb42904a6",
+       "unpacksTo": "pack",
+       "unpackedBytes": 7581723
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-high-relief.zip",
+       "bytes": 7044026,
+       "sha256": "2a8166be1a535d86eecce0247f77eea0c190716a895c81cc67fac356df63bd08",
+       "unpacksTo": "relief",
+       "unpackedBytes": 7024036
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-full-pack.zip",
+       "bytes": 4282771,
+       "sha256": "e7889b186ea281e23107afc2989b87af3caefffaa931eeeec51e4d4219ab9dcc",
+       "unpacksTo": "pack",
+       "unpackedBytes": 4263653
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-diavolezza-lagalb-v1/diavolezza-lagalb-full-relief.zip",
+       "bytes": 28692282,
+       "sha256": "03065e5f466a62ff63ee345ce7cac4de0742d8effbeddd98897a7e2d6a97adba",
+       "unpacksTo": "relief",
+       "unpackedBytes": 28607116
       }
      ]
     }
