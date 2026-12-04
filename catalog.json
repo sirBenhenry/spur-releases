@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T13:09:58+00:00",
+ "updatedAt": "2026-12-04T13:10:14+00:00",
  "resorts": [
   {
    "id": "nendaz-veysonnaz-thyon",
@@ -3200,8 +3200,8 @@
     "© swisstopo",
     "© OpenStreetMap contributors (ODbL)"
    ],
-   "version": 1,
-   "tag": "terrain-flumserberg-v1",
+   "version": 2,
+   "tag": "terrain-flumserberg-v2",
    "generatedAt": "2026-12-03T12:21:24+00:00",
    "tiers": [
     {
@@ -3212,32 +3212,32 @@
      "reliefMaxZoom": 1,
      "demMaxZoom": 12,
      "topoMaxZoom": 13,
-     "bytes": 22263641,
-     "unpackedBytes": 26612717,
+     "bytes": 22263639,
+     "unpackedBytes": 26612705,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-low-pack-meta.zip",
-       "bytes": 604190,
-       "sha256": "bd2895e13f9dae85ccde6264622b099c78eb2fb4949e731c0618b8fa2e099fc8",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-low-pack-meta.zip",
+       "bytes": 604188,
+       "sha256": "dd84bed5cac42b72bc879d721ca58164697b0f0325ab0c396a1c7e832e96667d",
        "unpacksTo": "pack",
-       "unpackedBytes": 2353166
+       "unpackedBytes": 2353154
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-low-pack.zip",
        "bytes": 15707780,
        "sha256": "fcdf8a5b2a9686d7183c1a89a9099447a81791220aa5e07898d9d80d647a401f",
        "unpacksTo": "pack",
        "unpackedBytes": 18077571
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-low-relief-meta.zip",
        "bytes": 144574,
        "sha256": "7bc6403d96f7c3be57e79ef75128665c94507e27076825c977832aef840cefb8",
        "unpacksTo": "relief",
        "unpackedBytes": 376747
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-low-relief.zip",
        "bytes": 5807097,
        "sha256": "107ed80b6b439aeacff415276b6ac28b8047b5de00ea326d47f5b1ecc21a68b0",
        "unpacksTo": "relief",
@@ -3253,46 +3253,46 @@
      "reliefMaxZoom": 2,
      "demMaxZoom": 13,
      "topoMaxZoom": 14,
-     "bytes": 32787656,
-     "unpackedBytes": 37121736,
+     "bytes": 32787654,
+     "unpackedBytes": 37121724,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-low-pack-meta.zip",
-       "bytes": 604190,
-       "sha256": "bd2895e13f9dae85ccde6264622b099c78eb2fb4949e731c0618b8fa2e099fc8",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-low-pack-meta.zip",
+       "bytes": 604188,
+       "sha256": "dd84bed5cac42b72bc879d721ca58164697b0f0325ab0c396a1c7e832e96667d",
        "unpacksTo": "pack",
-       "unpackedBytes": 2353166
+       "unpackedBytes": 2353154
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-low-pack.zip",
        "bytes": 15707780,
        "sha256": "fcdf8a5b2a9686d7183c1a89a9099447a81791220aa5e07898d9d80d647a401f",
        "unpacksTo": "pack",
        "unpackedBytes": 18077571
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-low-relief-meta.zip",
        "bytes": 144574,
        "sha256": "7bc6403d96f7c3be57e79ef75128665c94507e27076825c977832aef840cefb8",
        "unpacksTo": "relief",
        "unpackedBytes": 376747
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-low-relief.zip",
        "bytes": 5807097,
        "sha256": "107ed80b6b439aeacff415276b6ac28b8047b5de00ea326d47f5b1ecc21a68b0",
        "unpacksTo": "relief",
        "unpackedBytes": 5805233
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-medium-pack.zip",
        "bytes": 7358453,
        "sha256": "63f8dc65207b326f9e78c1f8d85bc228a3f8bb2714c1afcac16a2d96c06073cf",
        "unpacksTo": "pack",
        "unpackedBytes": 7348471
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-medium-relief.zip",
        "bytes": 3165562,
        "sha256": "2095607c505993423f07f0da5c65eac2e6dd486bf1e2b1818c01ae271dd4f3b8",
        "unpacksTo": "relief",
@@ -3308,60 +3308,60 @@
      "reliefMaxZoom": 3,
      "demMaxZoom": 14,
      "topoMaxZoom": 15,
-     "bytes": 57644594,
-     "unpackedBytes": 61928590,
+     "bytes": 57644592,
+     "unpackedBytes": 61928578,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-low-pack-meta.zip",
-       "bytes": 604190,
-       "sha256": "bd2895e13f9dae85ccde6264622b099c78eb2fb4949e731c0618b8fa2e099fc8",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-low-pack-meta.zip",
+       "bytes": 604188,
+       "sha256": "dd84bed5cac42b72bc879d721ca58164697b0f0325ab0c396a1c7e832e96667d",
        "unpacksTo": "pack",
-       "unpackedBytes": 2353166
+       "unpackedBytes": 2353154
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-low-pack.zip",
        "bytes": 15707780,
        "sha256": "fcdf8a5b2a9686d7183c1a89a9099447a81791220aa5e07898d9d80d647a401f",
        "unpacksTo": "pack",
        "unpackedBytes": 18077571
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-low-relief-meta.zip",
        "bytes": 144574,
        "sha256": "7bc6403d96f7c3be57e79ef75128665c94507e27076825c977832aef840cefb8",
        "unpacksTo": "relief",
        "unpackedBytes": 376747
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-low-relief.zip",
        "bytes": 5807097,
        "sha256": "107ed80b6b439aeacff415276b6ac28b8047b5de00ea326d47f5b1ecc21a68b0",
        "unpacksTo": "relief",
        "unpackedBytes": 5805233
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-medium-pack.zip",
        "bytes": 7358453,
        "sha256": "63f8dc65207b326f9e78c1f8d85bc228a3f8bb2714c1afcac16a2d96c06073cf",
        "unpacksTo": "pack",
        "unpackedBytes": 7348471
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-medium-relief.zip",
        "bytes": 3165562,
        "sha256": "2095607c505993423f07f0da5c65eac2e6dd486bf1e2b1818c01ae271dd4f3b8",
        "unpacksTo": "relief",
        "unpackedBytes": 3160548
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-high-pack.zip",
        "bytes": 14631788,
        "sha256": "4c13dd9f78bccb1089226ae8c81f2a4fcbaeee70d74bd3558787872b73dd59d4",
        "unpacksTo": "pack",
        "unpackedBytes": 14601694
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-high-relief.zip",
        "bytes": 10225150,
        "sha256": "cd06f059df89b41f8220973201fdcf485a4bfb06c776592c3b11b2f6a11e88b6",
        "unpacksTo": "relief",
@@ -3377,74 +3377,74 @@
      "reliefMaxZoom": 4,
      "demMaxZoom": 14,
      "topoMaxZoom": 16,
-     "bytes": 108893204,
-     "unpackedBytes": 113069867,
+     "bytes": 108893202,
+     "unpackedBytes": 113069855,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-low-pack-meta.zip",
-       "bytes": 604190,
-       "sha256": "bd2895e13f9dae85ccde6264622b099c78eb2fb4949e731c0618b8fa2e099fc8",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-low-pack-meta.zip",
+       "bytes": 604188,
+       "sha256": "dd84bed5cac42b72bc879d721ca58164697b0f0325ab0c396a1c7e832e96667d",
        "unpacksTo": "pack",
-       "unpackedBytes": 2353166
+       "unpackedBytes": 2353154
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-low-pack.zip",
        "bytes": 15707780,
        "sha256": "fcdf8a5b2a9686d7183c1a89a9099447a81791220aa5e07898d9d80d647a401f",
        "unpacksTo": "pack",
        "unpackedBytes": 18077571
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-low-relief-meta.zip",
        "bytes": 144574,
        "sha256": "7bc6403d96f7c3be57e79ef75128665c94507e27076825c977832aef840cefb8",
        "unpacksTo": "relief",
        "unpackedBytes": 376747
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-low-relief.zip",
        "bytes": 5807097,
        "sha256": "107ed80b6b439aeacff415276b6ac28b8047b5de00ea326d47f5b1ecc21a68b0",
        "unpacksTo": "relief",
        "unpackedBytes": 5805233
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-medium-pack.zip",
        "bytes": 7358453,
        "sha256": "63f8dc65207b326f9e78c1f8d85bc228a3f8bb2714c1afcac16a2d96c06073cf",
        "unpacksTo": "pack",
        "unpackedBytes": 7348471
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-medium-relief.zip",
        "bytes": 3165562,
        "sha256": "2095607c505993423f07f0da5c65eac2e6dd486bf1e2b1818c01ae271dd4f3b8",
        "unpacksTo": "relief",
        "unpackedBytes": 3160548
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-high-pack.zip",
        "bytes": 14631788,
        "sha256": "4c13dd9f78bccb1089226ae8c81f2a4fcbaeee70d74bd3558787872b73dd59d4",
        "unpacksTo": "pack",
        "unpackedBytes": 14601694
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-high-relief.zip",
        "bytes": 10225150,
        "sha256": "cd06f059df89b41f8220973201fdcf485a4bfb06c776592c3b11b2f6a11e88b6",
        "unpacksTo": "relief",
        "unpackedBytes": 10205160
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-full-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-full-pack.zip",
        "bytes": 11618985,
        "sha256": "f12c602aa9c1e1dcd09f52468a0e039aa5f5ed1ac9844e2e7820f23f6bebf9e1",
        "unpacksTo": "pack",
        "unpackedBytes": 11555351
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v1/flumserberg-full-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-flumserberg-v2/flumserberg-full-relief.zip",
        "bytes": 39629625,
        "sha256": "7297dc15474dc5b495cac25bd19072051a0c96ed673b65b318e8331b336b57b0",
        "unpacksTo": "relief",
