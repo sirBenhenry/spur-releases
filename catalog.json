@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T13:10:14+00:00",
+ "updatedAt": "2026-12-04T13:10:31+00:00",
  "resorts": [
   {
    "id": "nendaz-veysonnaz-thyon",
@@ -3472,8 +3472,8 @@
     "© swisstopo",
     "© OpenStreetMap contributors (ODbL)"
    ],
-   "version": 1,
-   "tag": "terrain-gstaad-v1",
+   "version": 2,
+   "tag": "terrain-gstaad-v2",
    "generatedAt": "2026-12-03T12:02:25+00:00",
    "tiers": [
     {
@@ -3484,32 +3484,32 @@
      "reliefMaxZoom": 1,
      "demMaxZoom": 12,
      "topoMaxZoom": 13,
-     "bytes": 46229726,
-     "unpackedBytes": 55472381,
+     "bytes": 46229689,
+     "unpackedBytes": 55472033,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-low-pack-meta.zip",
-       "bytes": 1680496,
-       "sha256": "8795cdad1d119a0b643973e41b2db22fcf987146bd40945b99eae471318e3eaa",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-low-pack-meta.zip",
+       "bytes": 1680459,
+       "sha256": "b4b63ea8b15f170bf72bce047e9aec5d5150845aa8e22e25a8888b1f5141f7e6",
        "unpacksTo": "pack",
-       "unpackedBytes": 6328678
+       "unpackedBytes": 6328330
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-low-pack.zip",
        "bytes": 36865798,
        "sha256": "af59c27c0cd2443a9f55b4ed1909e502e1db7b97e67605147d08704b8baaf069",
        "unpacksTo": "pack",
        "unpackedBytes": 41145578
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-low-relief-meta.zip",
        "bytes": 196041,
        "sha256": "3867cea0cb6a10ee4314f66dc283f6f1942ac4a583e9a3324835d9cf602411e3",
        "unpacksTo": "relief",
        "unpackedBytes": 512598
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-low-relief.zip",
        "bytes": 7487391,
        "sha256": "875996c762604ac72553b76e59251bbc24a60e08307b45fda7ac63a439ee7d2a",
        "unpacksTo": "relief",
@@ -3525,46 +3525,46 @@
      "reliefMaxZoom": 2,
      "demMaxZoom": 13,
      "topoMaxZoom": 14,
-     "bytes": 65053415,
-     "unpackedBytes": 74267258,
+     "bytes": 65053378,
+     "unpackedBytes": 74266910,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-low-pack-meta.zip",
-       "bytes": 1680496,
-       "sha256": "8795cdad1d119a0b643973e41b2db22fcf987146bd40945b99eae471318e3eaa",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-low-pack-meta.zip",
+       "bytes": 1680459,
+       "sha256": "b4b63ea8b15f170bf72bce047e9aec5d5150845aa8e22e25a8888b1f5141f7e6",
        "unpacksTo": "pack",
-       "unpackedBytes": 6328678
+       "unpackedBytes": 6328330
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-low-pack.zip",
        "bytes": 36865798,
        "sha256": "af59c27c0cd2443a9f55b4ed1909e502e1db7b97e67605147d08704b8baaf069",
        "unpacksTo": "pack",
        "unpackedBytes": 41145578
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-low-relief-meta.zip",
        "bytes": 196041,
        "sha256": "3867cea0cb6a10ee4314f66dc283f6f1942ac4a583e9a3324835d9cf602411e3",
        "unpacksTo": "relief",
        "unpackedBytes": 512598
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-low-relief.zip",
        "bytes": 7487391,
        "sha256": "875996c762604ac72553b76e59251bbc24a60e08307b45fda7ac63a439ee7d2a",
        "unpacksTo": "relief",
        "unpackedBytes": 7485527
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-medium-pack.zip",
        "bytes": 14971559,
        "sha256": "3c128913f07cd308ff5ebc72743316e0b83eac5f604e269d9e2fc350524985ac",
        "unpacksTo": "pack",
        "unpackedBytes": 14947761
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-medium-relief.zip",
        "bytes": 3852130,
        "sha256": "3367fec445c59b7df2642af6fc9e475c2baf613e80d9e8d9f9a3509835e0ecf9",
        "unpacksTo": "relief",
@@ -3580,60 +3580,60 @@
      "reliefMaxZoom": 3,
      "demMaxZoom": 14,
      "topoMaxZoom": 15,
-     "bytes": 119261464,
-     "unpackedBytes": 128375847,
+     "bytes": 119261427,
+     "unpackedBytes": 128375499,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-low-pack-meta.zip",
-       "bytes": 1680496,
-       "sha256": "8795cdad1d119a0b643973e41b2db22fcf987146bd40945b99eae471318e3eaa",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-low-pack-meta.zip",
+       "bytes": 1680459,
+       "sha256": "b4b63ea8b15f170bf72bce047e9aec5d5150845aa8e22e25a8888b1f5141f7e6",
        "unpacksTo": "pack",
-       "unpackedBytes": 6328678
+       "unpackedBytes": 6328330
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-low-pack.zip",
        "bytes": 36865798,
        "sha256": "af59c27c0cd2443a9f55b4ed1909e502e1db7b97e67605147d08704b8baaf069",
        "unpacksTo": "pack",
        "unpackedBytes": 41145578
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-low-relief-meta.zip",
        "bytes": 196041,
        "sha256": "3867cea0cb6a10ee4314f66dc283f6f1942ac4a583e9a3324835d9cf602411e3",
        "unpacksTo": "relief",
        "unpackedBytes": 512598
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-low-relief.zip",
        "bytes": 7487391,
        "sha256": "875996c762604ac72553b76e59251bbc24a60e08307b45fda7ac63a439ee7d2a",
        "unpacksTo": "relief",
        "unpackedBytes": 7485527
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-medium-pack.zip",
        "bytes": 14971559,
        "sha256": "3c128913f07cd308ff5ebc72743316e0b83eac5f604e269d9e2fc350524985ac",
        "unpacksTo": "pack",
        "unpackedBytes": 14947761
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-medium-relief.zip",
        "bytes": 3852130,
        "sha256": "3367fec445c59b7df2642af6fc9e475c2baf613e80d9e8d9f9a3509835e0ecf9",
        "unpacksTo": "relief",
        "unpackedBytes": 3847116
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-high-pack.zip",
        "bytes": 40946375,
        "sha256": "f70b1d93bd34008f6a0becaf945a182a3f357829231dcdc36f61228431d51db7",
        "unpacksTo": "pack",
        "unpackedBytes": 40866905
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-high-relief.zip",
        "bytes": 13261674,
        "sha256": "11948533568d608964b8276995438a927169faf0cd5029f171000faf4c82dede",
        "unpacksTo": "relief",
@@ -3649,67 +3649,67 @@
      "reliefMaxZoom": 4,
      "demMaxZoom": 14,
      "topoMaxZoom": 15,
-     "bytes": 176641705,
-     "unpackedBytes": 185890085,
+     "bytes": 176641668,
+     "unpackedBytes": 185889737,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-low-pack-meta.zip",
-       "bytes": 1680496,
-       "sha256": "8795cdad1d119a0b643973e41b2db22fcf987146bd40945b99eae471318e3eaa",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-low-pack-meta.zip",
+       "bytes": 1680459,
+       "sha256": "b4b63ea8b15f170bf72bce047e9aec5d5150845aa8e22e25a8888b1f5141f7e6",
        "unpacksTo": "pack",
-       "unpackedBytes": 6328678
+       "unpackedBytes": 6328330
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-low-pack.zip",
        "bytes": 36865798,
        "sha256": "af59c27c0cd2443a9f55b4ed1909e502e1db7b97e67605147d08704b8baaf069",
        "unpacksTo": "pack",
        "unpackedBytes": 41145578
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-low-relief-meta.zip",
        "bytes": 196041,
        "sha256": "3867cea0cb6a10ee4314f66dc283f6f1942ac4a583e9a3324835d9cf602411e3",
        "unpacksTo": "relief",
        "unpackedBytes": 512598
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-low-relief.zip",
        "bytes": 7487391,
        "sha256": "875996c762604ac72553b76e59251bbc24a60e08307b45fda7ac63a439ee7d2a",
        "unpacksTo": "relief",
        "unpackedBytes": 7485527
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-medium-pack.zip",
        "bytes": 14971559,
        "sha256": "3c128913f07cd308ff5ebc72743316e0b83eac5f604e269d9e2fc350524985ac",
        "unpacksTo": "pack",
        "unpackedBytes": 14947761
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-medium-relief.zip",
        "bytes": 3852130,
        "sha256": "3367fec445c59b7df2642af6fc9e475c2baf613e80d9e8d9f9a3509835e0ecf9",
        "unpacksTo": "relief",
        "unpackedBytes": 3847116
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-high-pack.zip",
        "bytes": 40946375,
        "sha256": "f70b1d93bd34008f6a0becaf945a182a3f357829231dcdc36f61228431d51db7",
        "unpacksTo": "pack",
        "unpackedBytes": 40866905
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-high-relief.zip",
        "bytes": 13261674,
        "sha256": "11948533568d608964b8276995438a927169faf0cd5029f171000faf4c82dede",
        "unpacksTo": "relief",
        "unpackedBytes": 13241684
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v1/gstaad-full-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-gstaad-v2/gstaad-full-relief.zip",
        "bytes": 57380241,
        "sha256": "59a66c953f5a0d009334b3aa06014567b1213c2c6bc8ce48f9b3acee70b21ab4",
        "unpacksTo": "relief",
