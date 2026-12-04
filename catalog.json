@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T13:11:41+00:00",
+ "updatedAt": "2026-12-04T13:11:56+00:00",
  "resorts": [
   {
    "id": "nendaz-veysonnaz-thyon",
@@ -4825,8 +4825,8 @@
     "© swisstopo",
     "© OpenStreetMap contributors (ODbL)"
    ],
-   "version": 1,
-   "tag": "terrain-saas-fee-v1",
+   "version": 2,
+   "tag": "terrain-saas-fee-v2",
    "generatedAt": "2026-12-03T10:41:25+00:00",
    "tiers": [
     {
@@ -4837,32 +4837,32 @@
      "reliefMaxZoom": 1,
      "demMaxZoom": 12,
      "topoMaxZoom": 13,
-     "bytes": 29309262,
-     "unpackedBytes": 33645679,
+     "bytes": 29309265,
+     "unpackedBytes": 33645658,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-low-pack-meta.zip",
-       "bytes": 1032588,
-       "sha256": "75ef563cb35d1511423ad3d851a62471081b630c4812ba9bdf7b9746efa0e1c8",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-low-pack-meta.zip",
+       "bytes": 1032591,
+       "sha256": "e6410115aa18facc9314b25732d02b0165c385a778611a004694beb87409aeed",
        "unpacksTo": "pack",
-       "unpackedBytes": 3963820
+       "unpackedBytes": 3963799
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-low-pack.zip",
        "bytes": 22315070,
        "sha256": "449663b81bfd690c3fd20f71873dbe600b715bae97329ec2cd88e4bbde371cca",
        "unpacksTo": "pack",
        "unpackedBytes": 23593590
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-low-relief-meta.zip",
        "bytes": 75373,
        "sha256": "aab4b88c92363cd0565e6895da877003f724938fe4898ceb984f17d5855dccfe",
        "unpacksTo": "relief",
        "unpackedBytes": 203902
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-low-relief.zip",
        "bytes": 5886231,
        "sha256": "ceaa99bd9c523c5836ccda63cbee68189e7247d6c5683f3d17aaefc292221bb4",
        "unpacksTo": "relief",
@@ -4878,46 +4878,46 @@
      "reliefMaxZoom": 2,
      "demMaxZoom": 13,
      "topoMaxZoom": 14,
-     "bytes": 42858659,
-     "unpackedBytes": 47178304,
+     "bytes": 42858662,
+     "unpackedBytes": 47178283,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-low-pack-meta.zip",
-       "bytes": 1032588,
-       "sha256": "75ef563cb35d1511423ad3d851a62471081b630c4812ba9bdf7b9746efa0e1c8",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-low-pack-meta.zip",
+       "bytes": 1032591,
+       "sha256": "e6410115aa18facc9314b25732d02b0165c385a778611a004694beb87409aeed",
        "unpacksTo": "pack",
-       "unpackedBytes": 3963820
+       "unpackedBytes": 3963799
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-low-pack.zip",
        "bytes": 22315070,
        "sha256": "449663b81bfd690c3fd20f71873dbe600b715bae97329ec2cd88e4bbde371cca",
        "unpacksTo": "pack",
        "unpackedBytes": 23593590
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-low-relief-meta.zip",
        "bytes": 75373,
        "sha256": "aab4b88c92363cd0565e6895da877003f724938fe4898ceb984f17d5855dccfe",
        "unpacksTo": "relief",
        "unpackedBytes": 203902
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-low-relief.zip",
        "bytes": 5886231,
        "sha256": "ceaa99bd9c523c5836ccda63cbee68189e7247d6c5683f3d17aaefc292221bb4",
        "unpacksTo": "relief",
        "unpackedBytes": 5884367
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-medium-pack.zip",
        "bytes": 10139559,
        "sha256": "4f2653f827c0d76c3a8f31af1e1bb7cddd41adee859cdd5b1b2f69012e031ad8",
        "unpacksTo": "pack",
        "unpackedBytes": 10127801
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-medium-relief.zip",
        "bytes": 3409838,
        "sha256": "d2f7b2d413ea860c2ff9b770dd8156817bdd7ebbf039850449635b74af86b8e6",
        "unpacksTo": "relief",
@@ -4933,60 +4933,60 @@
      "reliefMaxZoom": 3,
      "demMaxZoom": 14,
      "topoMaxZoom": 15,
-     "bytes": 76396087,
-     "unpackedBytes": 80658900,
+     "bytes": 76396090,
+     "unpackedBytes": 80658879,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-low-pack-meta.zip",
-       "bytes": 1032588,
-       "sha256": "75ef563cb35d1511423ad3d851a62471081b630c4812ba9bdf7b9746efa0e1c8",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-low-pack-meta.zip",
+       "bytes": 1032591,
+       "sha256": "e6410115aa18facc9314b25732d02b0165c385a778611a004694beb87409aeed",
        "unpacksTo": "pack",
-       "unpackedBytes": 3963820
+       "unpackedBytes": 3963799
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-low-pack.zip",
        "bytes": 22315070,
        "sha256": "449663b81bfd690c3fd20f71873dbe600b715bae97329ec2cd88e4bbde371cca",
        "unpacksTo": "pack",
        "unpackedBytes": 23593590
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-low-relief-meta.zip",
        "bytes": 75373,
        "sha256": "aab4b88c92363cd0565e6895da877003f724938fe4898ceb984f17d5855dccfe",
        "unpacksTo": "relief",
        "unpackedBytes": 203902
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-low-relief.zip",
        "bytes": 5886231,
        "sha256": "ceaa99bd9c523c5836ccda63cbee68189e7247d6c5683f3d17aaefc292221bb4",
        "unpacksTo": "relief",
        "unpackedBytes": 5884367
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-medium-pack.zip",
        "bytes": 10139559,
        "sha256": "4f2653f827c0d76c3a8f31af1e1bb7cddd41adee859cdd5b1b2f69012e031ad8",
        "unpacksTo": "pack",
        "unpackedBytes": 10127801
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-medium-relief.zip",
        "bytes": 3409838,
        "sha256": "d2f7b2d413ea860c2ff9b770dd8156817bdd7ebbf039850449635b74af86b8e6",
        "unpacksTo": "relief",
        "unpackedBytes": 3404824
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-high-pack.zip",
        "bytes": 21868058,
        "sha256": "c8929bef25744dfe0d226665364be8e2c2fb5c973cc8b18594fc467329c9ac67",
        "unpacksTo": "pack",
        "unpackedBytes": 21831216
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-high-relief.zip",
        "bytes": 11669370,
        "sha256": "eb2ad0a5ac7081757026eb1678d8dc1f6adedbc905c1698f7a683998c3a00a3f",
        "unpacksTo": "relief",
@@ -5002,74 +5002,74 @@
      "reliefMaxZoom": 4,
      "demMaxZoom": 14,
      "topoMaxZoom": 16,
-     "bytes": 144457860,
-     "unpackedBytes": 148599000,
+     "bytes": 144457863,
+     "unpackedBytes": 148598979,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-low-pack-meta.zip",
-       "bytes": 1032588,
-       "sha256": "75ef563cb35d1511423ad3d851a62471081b630c4812ba9bdf7b9746efa0e1c8",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-low-pack-meta.zip",
+       "bytes": 1032591,
+       "sha256": "e6410115aa18facc9314b25732d02b0165c385a778611a004694beb87409aeed",
        "unpacksTo": "pack",
-       "unpackedBytes": 3963820
+       "unpackedBytes": 3963799
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-low-pack.zip",
        "bytes": 22315070,
        "sha256": "449663b81bfd690c3fd20f71873dbe600b715bae97329ec2cd88e4bbde371cca",
        "unpacksTo": "pack",
        "unpackedBytes": 23593590
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-low-relief-meta.zip",
        "bytes": 75373,
        "sha256": "aab4b88c92363cd0565e6895da877003f724938fe4898ceb984f17d5855dccfe",
        "unpacksTo": "relief",
        "unpackedBytes": 203902
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-low-relief.zip",
        "bytes": 5886231,
        "sha256": "ceaa99bd9c523c5836ccda63cbee68189e7247d6c5683f3d17aaefc292221bb4",
        "unpacksTo": "relief",
        "unpackedBytes": 5884367
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-medium-pack.zip",
        "bytes": 10139559,
        "sha256": "4f2653f827c0d76c3a8f31af1e1bb7cddd41adee859cdd5b1b2f69012e031ad8",
        "unpacksTo": "pack",
        "unpackedBytes": 10127801
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-medium-relief.zip",
        "bytes": 3409838,
        "sha256": "d2f7b2d413ea860c2ff9b770dd8156817bdd7ebbf039850449635b74af86b8e6",
        "unpacksTo": "relief",
        "unpackedBytes": 3404824
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-high-pack.zip",
        "bytes": 21868058,
        "sha256": "c8929bef25744dfe0d226665364be8e2c2fb5c973cc8b18594fc467329c9ac67",
        "unpacksTo": "pack",
        "unpackedBytes": 21831216
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-high-relief.zip",
        "bytes": 11669370,
        "sha256": "eb2ad0a5ac7081757026eb1678d8dc1f6adedbc905c1698f7a683998c3a00a3f",
        "unpacksTo": "relief",
        "unpackedBytes": 11649380
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-full-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-full-pack.zip",
        "bytes": 20396394,
        "sha256": "868fbe2e4fe5d00c060ae9165c0d19803bb75b21a99fb30c172dad2a27a280ca",
        "unpacksTo": "pack",
        "unpackedBytes": 20317260
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v1/saas-fee-full-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-saas-fee-v2/saas-fee-full-relief.zip",
        "bytes": 47665379,
        "sha256": "4f330f72c65e2890d187d5b12d74c8c9e1c09107e64b5a134403ce71b9bfad79",
        "unpacksTo": "relief",
