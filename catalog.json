@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T17:08:09+00:00",
+ "updatedAt": "2026-12-04T17:08:14+00:00",
  "resorts": [
   {
    "id": "nendaz-veysonnaz-thyon",
@@ -4827,6 +4827,7 @@
   {
    "id": "saas-fee",
    "name": "Saas-Fee / Saastal (Saas-Fee, Saas-Grund, Saas-Almagell)",
+   "short": "Saas-Fee",
    "region": "Valais, Switzerland",
    "bbox": [
     7.87,
