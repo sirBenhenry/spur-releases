@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T08:03:44+00:00",
+ "updatedAt": "2026-12-04T08:03:57+00:00",
  "resorts": [
   {
    "id": "adelboden-lenk",
@@ -3177,6 +3177,278 @@
        "sha256": "df8bd1f2ac9bb898f7515d6eb470940bc3bcf54ff08b170641b043b7f1628015",
        "unpacksTo": "relief",
        "unpackedBytes": 49013690
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "portes-du-soleil-ch",
+   "name": "Portes du Soleil – Swiss side (Champéry, Les Crosets, Champoussin, Morgins, Torgon)",
+   "region": "Valais, Switzerland",
+   "bbox": [
+    6.785,
+    46.14,
+    6.89,
+    46.33
+   ],
+   "center": [
+    6.8375,
+    46.235
+   ],
+   "attribution": [
+    "© swisstopo",
+    "© OpenStreetMap contributors (ODbL)"
+   ],
+   "version": 1,
+   "tag": "terrain-portes-du-soleil-ch-v1",
+   "generatedAt": "2026-12-03T12:12:54+00:00",
+   "tiers": [
+    {
+     "id": "low",
+     "label": "Overview",
+     "summary": "7.6 m terrain, winter map to zoom 13",
+     "reliefM": 7.61,
+     "reliefMaxZoom": 1,
+     "demMaxZoom": 12,
+     "topoMaxZoom": 13,
+     "bytes": 30746323,
+     "unpackedBytes": 35921759,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-low-pack-meta.zip",
+       "bytes": 935487,
+       "sha256": "57c05c02dd2cfbc4556ac2dac1bb47d38be44db35d6ffa8eb4ff505359a682a9",
+       "unpacksTo": "pack",
+       "unpackedBytes": 3531126
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-low-pack.zip",
+       "bytes": 24091981,
+       "sha256": "6294bc1fb66645fd6a9d0a3456a05d46840eff4ce1068f122365fd41ae502c21",
+       "unpacksTo": "pack",
+       "unpackedBytes": 26516488
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-low-relief-meta.zip",
+       "bytes": 90867,
+       "sha256": "4e4f8bfe60ff8007227187af1a798ee2bfbfe94097f6c502816a80128bbfba87",
+       "unpacksTo": "relief",
+       "unpackedBytes": 248021
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-low-relief.zip",
+       "bytes": 5627988,
+       "sha256": "2dd5e3d2358362af3fa05904a66514f20963e5c05e37a718287183d6e0dce5f6",
+       "unpacksTo": "relief",
+       "unpackedBytes": 5626124
+      }
+     ]
+    },
+    {
+     "id": "medium",
+     "label": "Standard",
+     "summary": "3.8 m terrain, winter map to zoom 14",
+     "reliefM": 3.8,
+     "reliefMaxZoom": 2,
+     "demMaxZoom": 13,
+     "topoMaxZoom": 14,
+     "bytes": 44288248,
+     "unpackedBytes": 49444068,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-low-pack-meta.zip",
+       "bytes": 935487,
+       "sha256": "57c05c02dd2cfbc4556ac2dac1bb47d38be44db35d6ffa8eb4ff505359a682a9",
+       "unpacksTo": "pack",
+       "unpackedBytes": 3531126
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-low-pack.zip",
+       "bytes": 24091981,
+       "sha256": "6294bc1fb66645fd6a9d0a3456a05d46840eff4ce1068f122365fd41ae502c21",
+       "unpacksTo": "pack",
+       "unpackedBytes": 26516488
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-low-relief-meta.zip",
+       "bytes": 90867,
+       "sha256": "4e4f8bfe60ff8007227187af1a798ee2bfbfe94097f6c502816a80128bbfba87",
+       "unpacksTo": "relief",
+       "unpackedBytes": 248021
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-low-relief.zip",
+       "bytes": 5627988,
+       "sha256": "2dd5e3d2358362af3fa05904a66514f20963e5c05e37a718287183d6e0dce5f6",
+       "unpacksTo": "relief",
+       "unpackedBytes": 5626124
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-medium-pack.zip",
+       "bytes": 10486433,
+       "sha256": "7ea92fc2fc6017badf84d7dfebc66458d571219c4765f17bf10856afffa0229c",
+       "unpacksTo": "pack",
+       "unpackedBytes": 10471831
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-medium-relief.zip",
+       "bytes": 3055492,
+       "sha256": "8a4e95a88417c4f960cf8069926a33caad4dd0598869aed6aecbfc8c1c498c7e",
+       "unpacksTo": "relief",
+       "unpackedBytes": 3050478
+      }
+     ]
+    },
+    {
+     "id": "high",
+     "label": "Detailed",
+     "summary": "1.9 m terrain, winter map to zoom 15",
+     "reliefM": 1.9,
+     "reliefMaxZoom": 3,
+     "demMaxZoom": 14,
+     "topoMaxZoom": 15,
+     "bytes": 76261684,
+     "unpackedBytes": 81352980,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-low-pack-meta.zip",
+       "bytes": 935487,
+       "sha256": "57c05c02dd2cfbc4556ac2dac1bb47d38be44db35d6ffa8eb4ff505359a682a9",
+       "unpacksTo": "pack",
+       "unpackedBytes": 3531126
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-low-pack.zip",
+       "bytes": 24091981,
+       "sha256": "6294bc1fb66645fd6a9d0a3456a05d46840eff4ce1068f122365fd41ae502c21",
+       "unpacksTo": "pack",
+       "unpackedBytes": 26516488
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-low-relief-meta.zip",
+       "bytes": 90867,
+       "sha256": "4e4f8bfe60ff8007227187af1a798ee2bfbfe94097f6c502816a80128bbfba87",
+       "unpacksTo": "relief",
+       "unpackedBytes": 248021
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-low-relief.zip",
+       "bytes": 5627988,
+       "sha256": "2dd5e3d2358362af3fa05904a66514f20963e5c05e37a718287183d6e0dce5f6",
+       "unpacksTo": "relief",
+       "unpackedBytes": 5626124
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-medium-pack.zip",
+       "bytes": 10486433,
+       "sha256": "7ea92fc2fc6017badf84d7dfebc66458d571219c4765f17bf10856afffa0229c",
+       "unpacksTo": "pack",
+       "unpackedBytes": 10471831
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-medium-relief.zip",
+       "bytes": 3055492,
+       "sha256": "8a4e95a88417c4f960cf8069926a33caad4dd0598869aed6aecbfc8c1c498c7e",
+       "unpacksTo": "relief",
+       "unpackedBytes": 3050478
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-high-pack.zip",
+       "bytes": 21728166,
+       "sha256": "2eb7caf7c018038968a7847362d615ae85693f95c6e419366c356cb4586d1e8b",
+       "unpacksTo": "pack",
+       "unpackedBytes": 21683632
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-high-relief.zip",
+       "bytes": 10245270,
+       "sha256": "67b14c8689ce8c31bcfe5c8775a64a4517fed719f5d0fcc07a982e3a95a4925e",
+       "unpacksTo": "relief",
+       "unpackedBytes": 10225280
+      }
+     ]
+    },
+    {
+     "id": "full",
+     "label": "Full detail",
+     "summary": "0.95 m terrain, winter map to zoom 16, trees",
+     "reliefM": 0.95,
+     "reliefMaxZoom": 4,
+     "demMaxZoom": 14,
+     "topoMaxZoom": 16,
+     "bytes": 135728200,
+     "unpackedBytes": 140715664,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-low-pack-meta.zip",
+       "bytes": 935487,
+       "sha256": "57c05c02dd2cfbc4556ac2dac1bb47d38be44db35d6ffa8eb4ff505359a682a9",
+       "unpacksTo": "pack",
+       "unpackedBytes": 3531126
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-low-pack.zip",
+       "bytes": 24091981,
+       "sha256": "6294bc1fb66645fd6a9d0a3456a05d46840eff4ce1068f122365fd41ae502c21",
+       "unpacksTo": "pack",
+       "unpackedBytes": 26516488
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-low-relief-meta.zip",
+       "bytes": 90867,
+       "sha256": "4e4f8bfe60ff8007227187af1a798ee2bfbfe94097f6c502816a80128bbfba87",
+       "unpacksTo": "relief",
+       "unpackedBytes": 248021
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-low-relief.zip",
+       "bytes": 5627988,
+       "sha256": "2dd5e3d2358362af3fa05904a66514f20963e5c05e37a718287183d6e0dce5f6",
+       "unpacksTo": "relief",
+       "unpackedBytes": 5626124
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-medium-pack.zip",
+       "bytes": 10486433,
+       "sha256": "7ea92fc2fc6017badf84d7dfebc66458d571219c4765f17bf10856afffa0229c",
+       "unpacksTo": "pack",
+       "unpackedBytes": 10471831
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-medium-relief.zip",
+       "bytes": 3055492,
+       "sha256": "8a4e95a88417c4f960cf8069926a33caad4dd0598869aed6aecbfc8c1c498c7e",
+       "unpacksTo": "relief",
+       "unpackedBytes": 3050478
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-high-pack.zip",
+       "bytes": 21728166,
+       "sha256": "2eb7caf7c018038968a7847362d615ae85693f95c6e419366c356cb4586d1e8b",
+       "unpacksTo": "pack",
+       "unpackedBytes": 21683632
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-high-relief.zip",
+       "bytes": 10245270,
+       "sha256": "67b14c8689ce8c31bcfe5c8775a64a4517fed719f5d0fcc07a982e3a95a4925e",
+       "unpacksTo": "relief",
+       "unpackedBytes": 10225280
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-full-pack.zip",
+       "bytes": 17625700,
+       "sha256": "3339635203baea292596538cea32cbac1dd9d34705e0d82b2bfdad1f0721e92c",
+       "unpacksTo": "pack",
+       "unpackedBytes": 17530818
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-portes-du-soleil-ch-v1/portes-du-soleil-ch-full-relief.zip",
+       "bytes": 41840816,
+       "sha256": "28ca3632aaf76571042550c3fad6ee4b47a7779c9dedd5df34f7a12f756dd794",
+       "unpacksTo": "relief",
+       "unpackedBytes": 41831866
       }
      ]
     }
