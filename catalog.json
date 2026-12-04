@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T17:07:27+00:00",
+ "updatedAt": "2026-12-04T17:07:32+00:00",
  "resorts": [
   {
    "id": "nendaz-veysonnaz-thyon",
@@ -3195,6 +3195,7 @@
   {
    "id": "flumserberg",
    "name": "Flumserberg",
+   "short": "Flumserberg",
    "region": "St. Gallen, Switzerland",
    "bbox": [
     9.205,
