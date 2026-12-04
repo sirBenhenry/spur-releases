@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T17:07:21+00:00",
+ "updatedAt": "2026-12-04T17:07:27+00:00",
  "resorts": [
   {
    "id": "nendaz-veysonnaz-thyon",
@@ -2433,6 +2433,7 @@
   {
    "id": "engadin-st-moritz",
    "name": "Engadin St. Moritz (Corviglia, Corvatsch-Furtschellas)",
+   "short": "St. Moritz",
    "region": "Graubünden, Switzerland",
    "bbox": [
     9.745,
