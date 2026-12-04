@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T08:07:27+00:00",
+ "updatedAt": "2026-12-04T08:07:42+00:00",
  "resorts": [
   {
    "id": "adelboden-lenk",
@@ -1608,6 +1608,271 @@
        "sha256": "4eb681f0bccf4a9f8c7366d6e6a2b74b9cc272902eb26f922db0b2a34d071d26",
        "unpacksTo": "relief",
        "unpackedBytes": 38427360
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "davos-parsenn",
+   "name": "Davos Klosters – Parsenn, Gotschna, Madrisa, Schatzalp",
+   "region": "Graubünden, Switzerland",
+   "bbox": [
+    9.7,
+    46.785,
+    9.94,
+    46.95
+   ],
+   "center": [
+    9.82,
+    46.8675
+   ],
+   "attribution": [
+    "© swisstopo",
+    "© OpenStreetMap contributors (ODbL)"
+   ],
+   "version": 1,
+   "tag": "terrain-davos-parsenn-v1",
+   "generatedAt": "2026-12-02T14:34:28+00:00",
+   "tiers": [
+    {
+     "id": "low",
+     "label": "Overview",
+     "summary": "18 m terrain, winter map to zoom 13",
+     "reliefM": 17.51,
+     "reliefMaxZoom": 1,
+     "demMaxZoom": 12,
+     "topoMaxZoom": 13,
+     "bytes": 46091599,
+     "unpackedBytes": 55442756,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-low-pack-meta.zip",
+       "bytes": 1860013,
+       "sha256": "0093ef1c738375e92238ff5f8ce9660285a98ee402e335c55dcb8743457e1a69",
+       "unpacksTo": "pack",
+       "unpackedBytes": 6897818
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-low-pack.zip",
+       "bytes": 37139019,
+       "sha256": "1c0cf64798159f3f8b198abd1539e684ebd543d965d428a7c22194e9f01f5342",
+       "unpacksTo": "pack",
+       "unpackedBytes": 41109201
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-low-relief-meta.zip",
+       "bytes": 218191,
+       "sha256": "94c2331bd7d4d4e1f33ae69ef5b6602f24cf61c67194e8b7ace4e0a976b87882",
+       "unpacksTo": "relief",
+       "unpackedBytes": 563225
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-low-relief.zip",
+       "bytes": 6874376,
+       "sha256": "af1f36323940c12bd61ac3fe78aecc9cc0b98e1dd91f2e812fd3fbe96a0b3068",
+       "unpacksTo": "relief",
+       "unpackedBytes": 6872512
+      }
+     ]
+    },
+    {
+     "id": "medium",
+     "label": "Standard",
+     "summary": "8.8 m terrain, winter map to zoom 14",
+     "reliefM": 8.75,
+     "reliefMaxZoom": 2,
+     "demMaxZoom": 13,
+     "topoMaxZoom": 14,
+     "bytes": 65145779,
+     "unpackedBytes": 74468124,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-low-pack-meta.zip",
+       "bytes": 1860013,
+       "sha256": "0093ef1c738375e92238ff5f8ce9660285a98ee402e335c55dcb8743457e1a69",
+       "unpacksTo": "pack",
+       "unpackedBytes": 6897818
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-low-pack.zip",
+       "bytes": 37139019,
+       "sha256": "1c0cf64798159f3f8b198abd1539e684ebd543d965d428a7c22194e9f01f5342",
+       "unpacksTo": "pack",
+       "unpackedBytes": 41109201
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-low-relief-meta.zip",
+       "bytes": 218191,
+       "sha256": "94c2331bd7d4d4e1f33ae69ef5b6602f24cf61c67194e8b7ace4e0a976b87882",
+       "unpacksTo": "relief",
+       "unpackedBytes": 563225
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-low-relief.zip",
+       "bytes": 6874376,
+       "sha256": "af1f36323940c12bd61ac3fe78aecc9cc0b98e1dd91f2e812fd3fbe96a0b3068",
+       "unpacksTo": "relief",
+       "unpackedBytes": 6872512
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-medium-pack.zip",
+       "bytes": 15230930,
+       "sha256": "81e9d227b16a13c780daf3e4cae22a4cb2377e5c88ed6920dd3d3202a6dfe1e9",
+       "unpacksTo": "pack",
+       "unpackedBytes": 15207132
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-medium-relief.zip",
+       "bytes": 3823250,
+       "sha256": "cc22b0ce9130edd61806ba0b26d3d033f066c683a16706f26f4a2c90593f0008",
+       "unpacksTo": "relief",
+       "unpackedBytes": 3818236
+      }
+     ]
+    },
+    {
+     "id": "high",
+     "label": "Detailed",
+     "summary": "4.4 m terrain, winter map to zoom 15",
+     "reliefM": 4.38,
+     "reliefMaxZoom": 3,
+     "demMaxZoom": 14,
+     "topoMaxZoom": 15,
+     "bytes": 120340857,
+     "unpackedBytes": 129560890,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-low-pack-meta.zip",
+       "bytes": 1860013,
+       "sha256": "0093ef1c738375e92238ff5f8ce9660285a98ee402e335c55dcb8743457e1a69",
+       "unpacksTo": "pack",
+       "unpackedBytes": 6897818
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-low-pack.zip",
+       "bytes": 37139019,
+       "sha256": "1c0cf64798159f3f8b198abd1539e684ebd543d965d428a7c22194e9f01f5342",
+       "unpacksTo": "pack",
+       "unpackedBytes": 41109201
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-low-relief-meta.zip",
+       "bytes": 218191,
+       "sha256": "94c2331bd7d4d4e1f33ae69ef5b6602f24cf61c67194e8b7ace4e0a976b87882",
+       "unpacksTo": "relief",
+       "unpackedBytes": 563225
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-low-relief.zip",
+       "bytes": 6874376,
+       "sha256": "af1f36323940c12bd61ac3fe78aecc9cc0b98e1dd91f2e812fd3fbe96a0b3068",
+       "unpacksTo": "relief",
+       "unpackedBytes": 6872512
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-medium-pack.zip",
+       "bytes": 15230930,
+       "sha256": "81e9d227b16a13c780daf3e4cae22a4cb2377e5c88ed6920dd3d3202a6dfe1e9",
+       "unpacksTo": "pack",
+       "unpackedBytes": 15207132
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-medium-relief.zip",
+       "bytes": 3823250,
+       "sha256": "cc22b0ce9130edd61806ba0b26d3d033f066c683a16706f26f4a2c90593f0008",
+       "unpacksTo": "relief",
+       "unpackedBytes": 3818236
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-high-pack.zip",
+       "bytes": 41996384,
+       "sha256": "e5bd144378bb792996dbebccf4786b03117ab2ae483693f12d1a8ec3619920bb",
+       "unpacksTo": "pack",
+       "unpackedBytes": 41914062
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-high-relief.zip",
+       "bytes": 13198694,
+       "sha256": "8dca2adf2f1769f186842c8bad93c32d334b9b42c376c48343a2aa86f45db199",
+       "unpacksTo": "relief",
+       "unpackedBytes": 13178704
+      }
+     ]
+    },
+    {
+     "id": "full",
+     "label": "Full detail",
+     "summary": "2.19 m terrain, winter map to zoom 15, trees",
+     "reliefM": 2.19,
+     "reliefMaxZoom": 4,
+     "demMaxZoom": 14,
+     "topoMaxZoom": 15,
+     "bytes": 176545288,
+     "unpackedBytes": 185932650,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-low-pack-meta.zip",
+       "bytes": 1860013,
+       "sha256": "0093ef1c738375e92238ff5f8ce9660285a98ee402e335c55dcb8743457e1a69",
+       "unpacksTo": "pack",
+       "unpackedBytes": 6897818
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-low-pack.zip",
+       "bytes": 37139019,
+       "sha256": "1c0cf64798159f3f8b198abd1539e684ebd543d965d428a7c22194e9f01f5342",
+       "unpacksTo": "pack",
+       "unpackedBytes": 41109201
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-low-relief-meta.zip",
+       "bytes": 218191,
+       "sha256": "94c2331bd7d4d4e1f33ae69ef5b6602f24cf61c67194e8b7ace4e0a976b87882",
+       "unpacksTo": "relief",
+       "unpackedBytes": 563225
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-low-relief.zip",
+       "bytes": 6874376,
+       "sha256": "af1f36323940c12bd61ac3fe78aecc9cc0b98e1dd91f2e812fd3fbe96a0b3068",
+       "unpacksTo": "relief",
+       "unpackedBytes": 6872512
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-medium-pack.zip",
+       "bytes": 15230930,
+       "sha256": "81e9d227b16a13c780daf3e4cae22a4cb2377e5c88ed6920dd3d3202a6dfe1e9",
+       "unpacksTo": "pack",
+       "unpackedBytes": 15207132
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-medium-relief.zip",
+       "bytes": 3823250,
+       "sha256": "cc22b0ce9130edd61806ba0b26d3d033f066c683a16706f26f4a2c90593f0008",
+       "unpacksTo": "relief",
+       "unpackedBytes": 3818236
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-high-pack.zip",
+       "bytes": 41996384,
+       "sha256": "e5bd144378bb792996dbebccf4786b03117ab2ae483693f12d1a8ec3619920bb",
+       "unpacksTo": "pack",
+       "unpackedBytes": 41914062
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-high-relief.zip",
+       "bytes": 13198694,
+       "sha256": "8dca2adf2f1769f186842c8bad93c32d334b9b42c376c48343a2aa86f45db199",
+       "unpacksTo": "relief",
+       "unpackedBytes": 13178704
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-parsenn-v1/davos-parsenn-full-relief.zip",
+       "bytes": 56204431,
+       "sha256": "662578defdd6db842b7163eb565e2f8f998a7840c489744dcd41a50a28e5a5d0",
+       "unpacksTo": "relief",
+       "unpackedBytes": 56371760
       }
      ]
     }
