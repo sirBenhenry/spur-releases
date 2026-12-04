@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T13:08:36+00:00",
+ "updatedAt": "2026-12-04T13:08:53+00:00",
  "resorts": [
   {
    "id": "nendaz-veysonnaz-thyon",
@@ -557,8 +557,8 @@
     "© swisstopo",
     "© OpenStreetMap contributors (ODbL)"
    ],
-   "version": 1,
-   "tag": "terrain-aletsch-arena-v1",
+   "version": 2,
+   "tag": "terrain-aletsch-arena-v2",
    "generatedAt": "2026-12-03T11:51:50+00:00",
    "tiers": [
     {
@@ -569,32 +569,32 @@
      "reliefMaxZoom": 1,
      "demMaxZoom": 12,
      "topoMaxZoom": 13,
-     "bytes": 35080380,
-     "unpackedBytes": 40344365,
+     "bytes": 35080372,
+     "unpackedBytes": 40344337,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-low-pack-meta.zip",
-       "bytes": 1209481,
-       "sha256": "36b3117cea21b9ebe2940b502fcd35872a35b2447ca97ebab04141bb84f31517",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-low-pack-meta.zip",
+       "bytes": 1209473,
+       "sha256": "1f06d6f35bd5748fc9e09588122dea84fb49281d072dac1698f4aa359e304322",
        "unpacksTo": "pack",
-       "unpackedBytes": 4625468
+       "unpackedBytes": 4625440
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-low-pack.zip",
        "bytes": 26236170,
        "sha256": "58e9da7fcd3a5048f4da5208a99c029039b2f86ac4c8a7aae63f4fbd7b11c30b",
        "unpacksTo": "pack",
        "unpackedBytes": 27848775
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-low-relief-meta.zip",
        "bytes": 146591,
        "sha256": "5850fba5a5908c2967dc2ddc7ae8b84b16ece99761fcaa38bdd6ead84e3a2e2c",
        "unpacksTo": "relief",
        "unpackedBytes": 383848
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-low-relief.zip",
        "bytes": 7488138,
        "sha256": "422e5dd5126f41102c406e2394fd142f279ef418165981a30442137e10c194fb",
        "unpacksTo": "relief",
@@ -610,46 +610,46 @@
      "reliefMaxZoom": 2,
      "demMaxZoom": 13,
      "topoMaxZoom": 14,
-     "bytes": 50658944,
-     "unpackedBytes": 55902917,
+     "bytes": 50658936,
+     "unpackedBytes": 55902889,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-low-pack-meta.zip",
-       "bytes": 1209481,
-       "sha256": "36b3117cea21b9ebe2940b502fcd35872a35b2447ca97ebab04141bb84f31517",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-low-pack-meta.zip",
+       "bytes": 1209473,
+       "sha256": "1f06d6f35bd5748fc9e09588122dea84fb49281d072dac1698f4aa359e304322",
        "unpacksTo": "pack",
-       "unpackedBytes": 4625468
+       "unpackedBytes": 4625440
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-low-pack.zip",
        "bytes": 26236170,
        "sha256": "58e9da7fcd3a5048f4da5208a99c029039b2f86ac4c8a7aae63f4fbd7b11c30b",
        "unpacksTo": "pack",
        "unpackedBytes": 27848775
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-low-relief-meta.zip",
        "bytes": 146591,
        "sha256": "5850fba5a5908c2967dc2ddc7ae8b84b16ece99761fcaa38bdd6ead84e3a2e2c",
        "unpacksTo": "relief",
        "unpackedBytes": 383848
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-low-relief.zip",
        "bytes": 7488138,
        "sha256": "422e5dd5126f41102c406e2394fd142f279ef418165981a30442137e10c194fb",
        "unpacksTo": "relief",
        "unpackedBytes": 7486274
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-medium-pack.zip",
        "bytes": 11057502,
        "sha256": "e2421296b16d2a3222d45f1e35274fe8ec77c2159f99df23f91fd130c38fc101",
        "unpacksTo": "pack",
        "unpackedBytes": 11042504
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-medium-relief.zip",
        "bytes": 4521062,
        "sha256": "e046b2bfe1a97251b27cbe81fb11db3f4cf8457e3d047d476fe54e01ce819b13",
        "unpacksTo": "relief",
@@ -665,60 +665,60 @@
      "reliefMaxZoom": 3,
      "demMaxZoom": 14,
      "topoMaxZoom": 15,
-     "bytes": 95053546,
-     "unpackedBytes": 100231355,
+     "bytes": 95053538,
+     "unpackedBytes": 100231327,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-low-pack-meta.zip",
-       "bytes": 1209481,
-       "sha256": "36b3117cea21b9ebe2940b502fcd35872a35b2447ca97ebab04141bb84f31517",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-low-pack-meta.zip",
+       "bytes": 1209473,
+       "sha256": "1f06d6f35bd5748fc9e09588122dea84fb49281d072dac1698f4aa359e304322",
        "unpacksTo": "pack",
-       "unpackedBytes": 4625468
+       "unpackedBytes": 4625440
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-low-pack.zip",
        "bytes": 26236170,
        "sha256": "58e9da7fcd3a5048f4da5208a99c029039b2f86ac4c8a7aae63f4fbd7b11c30b",
        "unpacksTo": "pack",
        "unpackedBytes": 27848775
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-low-relief-meta.zip",
        "bytes": 146591,
        "sha256": "5850fba5a5908c2967dc2ddc7ae8b84b16ece99761fcaa38bdd6ead84e3a2e2c",
        "unpacksTo": "relief",
        "unpackedBytes": 383848
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-low-relief.zip",
        "bytes": 7488138,
        "sha256": "422e5dd5126f41102c406e2394fd142f279ef418165981a30442137e10c194fb",
        "unpacksTo": "relief",
        "unpackedBytes": 7486274
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-medium-pack.zip",
        "bytes": 11057502,
        "sha256": "e2421296b16d2a3222d45f1e35274fe8ec77c2159f99df23f91fd130c38fc101",
        "unpacksTo": "pack",
        "unpackedBytes": 11042504
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-medium-relief.zip",
        "bytes": 4521062,
        "sha256": "e046b2bfe1a97251b27cbe81fb11db3f4cf8457e3d047d476fe54e01ce819b13",
        "unpacksTo": "relief",
        "unpackedBytes": 4516048
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-high-pack.zip",
        "bytes": 29241018,
        "sha256": "cac58a572ce790be332b9e60fd6d8a02830488806059718b3122ebc0c5d71b2f",
        "unpacksTo": "pack",
        "unpackedBytes": 29194844
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-high-relief.zip",
        "bytes": 15153584,
        "sha256": "007435e98beb60f949d9d99ec7aac83dd8356aaa62952ab7a48fb0959cacfa06",
        "unpacksTo": "relief",
@@ -734,74 +734,74 @@
      "reliefMaxZoom": 4,
      "demMaxZoom": 14,
      "topoMaxZoom": 16,
-     "bytes": 177368249,
-     "unpackedBytes": 182456203,
+     "bytes": 177368241,
+     "unpackedBytes": 182456175,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-low-pack-meta.zip",
-       "bytes": 1209481,
-       "sha256": "36b3117cea21b9ebe2940b502fcd35872a35b2447ca97ebab04141bb84f31517",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-low-pack-meta.zip",
+       "bytes": 1209473,
+       "sha256": "1f06d6f35bd5748fc9e09588122dea84fb49281d072dac1698f4aa359e304322",
        "unpacksTo": "pack",
-       "unpackedBytes": 4625468
+       "unpackedBytes": 4625440
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-low-pack.zip",
        "bytes": 26236170,
        "sha256": "58e9da7fcd3a5048f4da5208a99c029039b2f86ac4c8a7aae63f4fbd7b11c30b",
        "unpacksTo": "pack",
        "unpackedBytes": 27848775
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-low-relief-meta.zip",
        "bytes": 146591,
        "sha256": "5850fba5a5908c2967dc2ddc7ae8b84b16ece99761fcaa38bdd6ead84e3a2e2c",
        "unpacksTo": "relief",
        "unpackedBytes": 383848
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-low-relief.zip",
        "bytes": 7488138,
        "sha256": "422e5dd5126f41102c406e2394fd142f279ef418165981a30442137e10c194fb",
        "unpacksTo": "relief",
        "unpackedBytes": 7486274
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-medium-pack.zip",
        "bytes": 11057502,
        "sha256": "e2421296b16d2a3222d45f1e35274fe8ec77c2159f99df23f91fd130c38fc101",
        "unpacksTo": "pack",
        "unpackedBytes": 11042504
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-medium-relief.zip",
        "bytes": 4521062,
        "sha256": "e046b2bfe1a97251b27cbe81fb11db3f4cf8457e3d047d476fe54e01ce819b13",
        "unpacksTo": "relief",
        "unpackedBytes": 4516048
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-high-pack.zip",
        "bytes": 29241018,
        "sha256": "cac58a572ce790be332b9e60fd6d8a02830488806059718b3122ebc0c5d71b2f",
        "unpacksTo": "pack",
        "unpackedBytes": 29194844
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-high-relief.zip",
        "bytes": 15153584,
        "sha256": "007435e98beb60f949d9d99ec7aac83dd8356aaa62952ab7a48fb0959cacfa06",
        "unpacksTo": "relief",
        "unpackedBytes": 15133594
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-full-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-full-pack.zip",
        "bytes": 23550748,
        "sha256": "f60ff3660faf9745b4a21694a5f25f0f081d18ac54adf56ce21b7aaf0394b55f",
        "unpacksTo": "pack",
        "unpackedBytes": 23446566
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v1/aletsch-arena-full-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-aletsch-arena-v2/aletsch-arena-full-relief.zip",
        "bytes": 58763955,
        "sha256": "8ac51c1898ce85f8f9a37d3c8dcaf44db3ca67211a622689c9b11353dd103653",
        "unpacksTo": "relief",
