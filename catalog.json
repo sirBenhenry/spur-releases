@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T17:07:50+00:00",
+ "updatedAt": "2026-12-04T17:07:56+00:00",
  "resorts": [
   {
    "id": "nendaz-veysonnaz-thyon",
@@ -4280,6 +4280,7 @@
   {
    "id": "meiringen-hasliberg",
    "name": "Meiringen-Hasliberg",
+   "short": "Hasliberg",
    "region": "Bern, Switzerland",
    "bbox": [
     8.11,
