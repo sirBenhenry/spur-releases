@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T17:07:39+00:00",
+ "updatedAt": "2026-12-04T17:07:45+00:00",
  "resorts": [
   {
    "id": "nendaz-veysonnaz-thyon",
@@ -3734,6 +3734,7 @@
   {
    "id": "jungfrau-grindelwald-wengen",
    "name": "Jungfrau Ski Region – Grindelwald-Wengen (First, Kleine Scheidegg-Männlichen)",
+   "short": "Grindelwald",
    "region": "Bern, Switzerland",
    "bbox": [
     7.905,
