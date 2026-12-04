@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T13:10:31+00:00",
+ "updatedAt": "2026-12-04T13:10:47+00:00",
  "resorts": [
   {
    "id": "nendaz-veysonnaz-thyon",
@@ -3737,8 +3737,8 @@
     "© swisstopo",
     "© OpenStreetMap contributors (ODbL)"
    ],
-   "version": 1,
-   "tag": "terrain-jungfrau-grindelwald-wengen-v1",
+   "version": 2,
+   "tag": "terrain-jungfrau-grindelwald-wengen-v2",
    "generatedAt": "2026-12-03T11:25:24+00:00",
    "tiers": [
     {
@@ -3749,32 +3749,32 @@
      "reliefMaxZoom": 1,
      "demMaxZoom": 12,
      "topoMaxZoom": 13,
-     "bytes": 37966426,
-     "unpackedBytes": 45436407,
+     "bytes": 37966378,
+     "unpackedBytes": 45435860,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-low-pack-meta.zip",
-       "bytes": 1687198,
-       "sha256": "aa2f266738e52ff06826ac777343b81c88cd62d0db39713b2005045557b56f0a",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-low-pack-meta.zip",
+       "bytes": 1687150,
+       "sha256": "4e045ddeb67367a2674ee63573b8d70ab7f0b608d1eb83c29ee8c5fb17308a45",
        "unpacksTo": "pack",
-       "unpackedBytes": 6371153
+       "unpackedBytes": 6370606
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-low-pack.zip",
        "bytes": 29013839,
        "sha256": "f68b17aadfbeeda43f0d112e44f4859fdf63e0f976e801ae5d8a149f9d6290d6",
        "unpacksTo": "pack",
        "unpackedBytes": 31562211
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-low-relief-meta.zip",
        "bytes": 150127,
        "sha256": "6445204e879cbc115bdf3628a9d70bf2ec654e7ce34328ef3c61acc7eac03bea",
        "unpacksTo": "relief",
        "unpackedBytes": 389645
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-low-relief.zip",
        "bytes": 7115262,
        "sha256": "6d0296a8ceb425d0205039457fc642fd2c50be7815c0e140994a7501ddfef430",
        "unpacksTo": "relief",
@@ -3790,46 +3790,46 @@
      "reliefMaxZoom": 2,
      "demMaxZoom": 13,
      "topoMaxZoom": 14,
-     "bytes": 55798099,
-     "unpackedBytes": 63245480,
+     "bytes": 55798051,
+     "unpackedBytes": 63244933,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-low-pack-meta.zip",
-       "bytes": 1687198,
-       "sha256": "aa2f266738e52ff06826ac777343b81c88cd62d0db39713b2005045557b56f0a",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-low-pack-meta.zip",
+       "bytes": 1687150,
+       "sha256": "4e045ddeb67367a2674ee63573b8d70ab7f0b608d1eb83c29ee8c5fb17308a45",
        "unpacksTo": "pack",
-       "unpackedBytes": 6371153
+       "unpackedBytes": 6370606
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-low-pack.zip",
        "bytes": 29013839,
        "sha256": "f68b17aadfbeeda43f0d112e44f4859fdf63e0f976e801ae5d8a149f9d6290d6",
        "unpacksTo": "pack",
        "unpackedBytes": 31562211
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-low-relief-meta.zip",
        "bytes": 150127,
        "sha256": "6445204e879cbc115bdf3628a9d70bf2ec654e7ce34328ef3c61acc7eac03bea",
        "unpacksTo": "relief",
        "unpackedBytes": 389645
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-low-relief.zip",
        "bytes": 7115262,
        "sha256": "6d0296a8ceb425d0205039457fc642fd2c50be7815c0e140994a7501ddfef430",
        "unpacksTo": "relief",
        "unpackedBytes": 7113398
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-medium-pack.zip",
        "bytes": 13622795,
        "sha256": "806f335400f32156b5f4bf2f72c715331d41f0e9bd900455077e2cdf934849bd",
        "unpacksTo": "pack",
        "unpackedBytes": 13605209
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-medium-relief.zip",
        "bytes": 4208878,
        "sha256": "d06dd84b0a19f85abb2026036a7b933871ff761c4fabad4020c21be8b7b80f3e",
        "unpacksTo": "relief",
@@ -3845,60 +3845,60 @@
      "reliefMaxZoom": 3,
      "demMaxZoom": 14,
      "topoMaxZoom": 15,
-     "bytes": 102821364,
-     "unpackedBytes": 110192609,
+     "bytes": 102821316,
+     "unpackedBytes": 110192062,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-low-pack-meta.zip",
-       "bytes": 1687198,
-       "sha256": "aa2f266738e52ff06826ac777343b81c88cd62d0db39713b2005045557b56f0a",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-low-pack-meta.zip",
+       "bytes": 1687150,
+       "sha256": "4e045ddeb67367a2674ee63573b8d70ab7f0b608d1eb83c29ee8c5fb17308a45",
        "unpacksTo": "pack",
-       "unpackedBytes": 6371153
+       "unpackedBytes": 6370606
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-low-pack.zip",
        "bytes": 29013839,
        "sha256": "f68b17aadfbeeda43f0d112e44f4859fdf63e0f976e801ae5d8a149f9d6290d6",
        "unpacksTo": "pack",
        "unpackedBytes": 31562211
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-low-relief-meta.zip",
        "bytes": 150127,
        "sha256": "6445204e879cbc115bdf3628a9d70bf2ec654e7ce34328ef3c61acc7eac03bea",
        "unpacksTo": "relief",
        "unpackedBytes": 389645
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-low-relief.zip",
        "bytes": 7115262,
        "sha256": "6d0296a8ceb425d0205039457fc642fd2c50be7815c0e140994a7501ddfef430",
        "unpacksTo": "relief",
        "unpackedBytes": 7113398
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-medium-pack.zip",
        "bytes": 13622795,
        "sha256": "806f335400f32156b5f4bf2f72c715331d41f0e9bd900455077e2cdf934849bd",
        "unpacksTo": "pack",
        "unpackedBytes": 13605209
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-medium-relief.zip",
        "bytes": 4208878,
        "sha256": "d06dd84b0a19f85abb2026036a7b933871ff761c4fabad4020c21be8b7b80f3e",
        "unpacksTo": "relief",
        "unpackedBytes": 4203864
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-high-pack.zip",
        "bytes": 33047697,
        "sha256": "ebe20a3edf99e6980ffd57ccd84add9527f671a3a62a744cf20bad4fb1de05aa",
        "unpacksTo": "pack",
        "unpackedBytes": 32991551
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-high-relief.zip",
        "bytes": 13975568,
        "sha256": "65421d2e0a79d12b60b2ab55d069226d136e73d5de93f90b8b43951f440aad57",
        "unpacksTo": "relief",
@@ -3914,74 +3914,74 @@
      "reliefMaxZoom": 4,
      "demMaxZoom": 14,
      "topoMaxZoom": 16,
-     "bytes": 191215664,
-     "unpackedBytes": 198470352,
+     "bytes": 191215616,
+     "unpackedBytes": 198469805,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-low-pack-meta.zip",
-       "bytes": 1687198,
-       "sha256": "aa2f266738e52ff06826ac777343b81c88cd62d0db39713b2005045557b56f0a",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-low-pack-meta.zip",
+       "bytes": 1687150,
+       "sha256": "4e045ddeb67367a2674ee63573b8d70ab7f0b608d1eb83c29ee8c5fb17308a45",
        "unpacksTo": "pack",
-       "unpackedBytes": 6371153
+       "unpackedBytes": 6370606
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-low-pack.zip",
        "bytes": 29013839,
        "sha256": "f68b17aadfbeeda43f0d112e44f4859fdf63e0f976e801ae5d8a149f9d6290d6",
        "unpacksTo": "pack",
        "unpackedBytes": 31562211
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-low-relief-meta.zip",
        "bytes": 150127,
        "sha256": "6445204e879cbc115bdf3628a9d70bf2ec654e7ce34328ef3c61acc7eac03bea",
        "unpacksTo": "relief",
        "unpackedBytes": 389645
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-low-relief.zip",
        "bytes": 7115262,
        "sha256": "6d0296a8ceb425d0205039457fc642fd2c50be7815c0e140994a7501ddfef430",
        "unpacksTo": "relief",
        "unpackedBytes": 7113398
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-medium-pack.zip",
        "bytes": 13622795,
        "sha256": "806f335400f32156b5f4bf2f72c715331d41f0e9bd900455077e2cdf934849bd",
        "unpacksTo": "pack",
        "unpackedBytes": 13605209
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-medium-relief.zip",
        "bytes": 4208878,
        "sha256": "d06dd84b0a19f85abb2026036a7b933871ff761c4fabad4020c21be8b7b80f3e",
        "unpacksTo": "relief",
        "unpackedBytes": 4203864
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-high-pack.zip",
        "bytes": 33047697,
        "sha256": "ebe20a3edf99e6980ffd57ccd84add9527f671a3a62a744cf20bad4fb1de05aa",
        "unpacksTo": "pack",
        "unpackedBytes": 32991551
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-high-relief.zip",
        "bytes": 13975568,
        "sha256": "65421d2e0a79d12b60b2ab55d069226d136e73d5de93f90b8b43951f440aad57",
        "unpacksTo": "relief",
        "unpackedBytes": 13955578
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-full-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-full-pack.zip",
        "bytes": 30005185,
        "sha256": "5b32af7911efd2115e3e7c1b590b4967bf133ce22a25e3f43d3557c66e1c645d",
        "unpacksTo": "pack",
        "unpackedBytes": 29870251
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v1/jungfrau-grindelwald-wengen-full-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-grindelwald-wengen-v2/jungfrau-grindelwald-wengen-full-relief.zip",
        "bytes": 58389115,
        "sha256": "0e1d88827b5af8f7a0ef7756e69bfd4d38d41844f1f499b6fcf3d7bd84620d9a",
        "unpacksTo": "relief",
