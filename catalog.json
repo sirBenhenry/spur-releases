@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T08:01:53+00:00",
+ "updatedAt": "2026-12-04T08:02:10+00:00",
  "resorts": [
   {
    "id": "adelboden-lenk",
@@ -534,6 +534,271 @@
        "sha256": "8ac51c1898ce85f8f9a37d3c8dcaf44db3ca67211a622689c9b11353dd103653",
        "unpacksTo": "relief",
        "unpackedBytes": 58778282
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "andermatt-sedrun-disentis",
+   "name": "Andermatt – Sedrun – Disentis",
+   "region": "Uri / Graubünden, Switzerland",
+   "bbox": [
+    8.555,
+    46.565,
+    8.855,
+    46.735
+   ],
+   "center": [
+    8.705,
+    46.65
+   ],
+   "attribution": [
+    "© swisstopo",
+    "© OpenStreetMap contributors (ODbL)"
+   ],
+   "version": 1,
+   "tag": "terrain-andermatt-sedrun-disentis-v1",
+   "generatedAt": "2026-12-03T11:02:32+00:00",
+   "tiers": [
+    {
+     "id": "low",
+     "label": "Overview",
+     "summary": "23 m terrain, winter map to zoom 13",
+     "reliefM": 23.11,
+     "reliefMaxZoom": 1,
+     "demMaxZoom": 12,
+     "topoMaxZoom": 13,
+     "bytes": 60660193,
+     "unpackedBytes": 73710976,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-low-pack-meta.zip",
+       "bytes": 3078875,
+       "sha256": "0a2aa20076cc9df294c7c49009a31f9a3730e28ffb974d2d8a1feb84a511bdc6",
+       "unpacksTo": "pack",
+       "unpackedBytes": 11504586
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-low-pack.zip",
+       "bytes": 49914395,
+       "sha256": "16e0a68b4b1a61a48ad6911c02947d4f70d0a8c24f41f143c6398a4d5e644481",
+       "unpacksTo": "pack",
+       "unpackedBytes": 54338911
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-low-relief-meta.zip",
+       "bytes": 124244,
+       "sha256": "d23a4882a52d7b4fca99d5947f7551044d8deaa5e6ab58578b0af2823f61b904",
+       "unpacksTo": "relief",
+       "unpackedBytes": 326664
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-low-relief.zip",
+       "bytes": 7542679,
+       "sha256": "fce5dc7f9765fb9225ceef6e73eb85d8c8762ed37aff45dfa0a0c62b22c60888",
+       "unpacksTo": "relief",
+       "unpackedBytes": 7540815
+      }
+     ]
+    },
+    {
+     "id": "medium",
+     "label": "Standard",
+     "summary": "12 m terrain, winter map to zoom 14",
+     "reliefM": 11.55,
+     "reliefMaxZoom": 2,
+     "demMaxZoom": 13,
+     "topoMaxZoom": 14,
+     "bytes": 89151478,
+     "unpackedBytes": 102166345,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-low-pack-meta.zip",
+       "bytes": 3078875,
+       "sha256": "0a2aa20076cc9df294c7c49009a31f9a3730e28ffb974d2d8a1feb84a511bdc6",
+       "unpacksTo": "pack",
+       "unpackedBytes": 11504586
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-low-pack.zip",
+       "bytes": 49914395,
+       "sha256": "16e0a68b4b1a61a48ad6911c02947d4f70d0a8c24f41f143c6398a4d5e644481",
+       "unpacksTo": "pack",
+       "unpackedBytes": 54338911
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-low-relief-meta.zip",
+       "bytes": 124244,
+       "sha256": "d23a4882a52d7b4fca99d5947f7551044d8deaa5e6ab58578b0af2823f61b904",
+       "unpacksTo": "relief",
+       "unpackedBytes": 326664
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-low-relief.zip",
+       "bytes": 7542679,
+       "sha256": "fce5dc7f9765fb9225ceef6e73eb85d8c8762ed37aff45dfa0a0c62b22c60888",
+       "unpacksTo": "relief",
+       "unpackedBytes": 7540815
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-medium-pack.zip",
+       "bytes": 24108219,
+       "sha256": "b4352f5016da844320420249b69825a144f3c515c9ab9ee244b508dec973acc4",
+       "unpacksTo": "pack",
+       "unpackedBytes": 24077317
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-medium-relief.zip",
+       "bytes": 4383066,
+       "sha256": "f32f8ee041ad177392137dc22310a628927c46404a61d55db296c4e96ea143ff",
+       "unpacksTo": "relief",
+       "unpackedBytes": 4378052
+      }
+     ]
+    },
+    {
+     "id": "high",
+     "label": "Detailed",
+     "summary": "5.8 m terrain, winter map to zoom 15",
+     "reliefM": 5.78,
+     "reliefMaxZoom": 3,
+     "demMaxZoom": 14,
+     "topoMaxZoom": 15,
+     "bytes": 166797619,
+     "unpackedBytes": 179685290,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-low-pack-meta.zip",
+       "bytes": 3078875,
+       "sha256": "0a2aa20076cc9df294c7c49009a31f9a3730e28ffb974d2d8a1feb84a511bdc6",
+       "unpacksTo": "pack",
+       "unpackedBytes": 11504586
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-low-pack.zip",
+       "bytes": 49914395,
+       "sha256": "16e0a68b4b1a61a48ad6911c02947d4f70d0a8c24f41f143c6398a4d5e644481",
+       "unpacksTo": "pack",
+       "unpackedBytes": 54338911
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-low-relief-meta.zip",
+       "bytes": 124244,
+       "sha256": "d23a4882a52d7b4fca99d5947f7551044d8deaa5e6ab58578b0af2823f61b904",
+       "unpacksTo": "relief",
+       "unpackedBytes": 326664
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-low-relief.zip",
+       "bytes": 7542679,
+       "sha256": "fce5dc7f9765fb9225ceef6e73eb85d8c8762ed37aff45dfa0a0c62b22c60888",
+       "unpacksTo": "relief",
+       "unpackedBytes": 7540815
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-medium-pack.zip",
+       "bytes": 24108219,
+       "sha256": "b4352f5016da844320420249b69825a144f3c515c9ab9ee244b508dec973acc4",
+       "unpacksTo": "pack",
+       "unpackedBytes": 24077317
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-medium-relief.zip",
+       "bytes": 4383066,
+       "sha256": "f32f8ee041ad177392137dc22310a628927c46404a61d55db296c4e96ea143ff",
+       "unpacksTo": "relief",
+       "unpackedBytes": 4378052
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-high-pack.zip",
+       "bytes": 62855657,
+       "sha256": "bf37468452e5b783d86178f7509eb3f9280af7c22ace3f93f67767dfd4e33bcf",
+       "unpacksTo": "pack",
+       "unpackedBytes": 62748451
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-high-relief.zip",
+       "bytes": 14790484,
+       "sha256": "69bf8fc059adb3e3911fb4a2168f5255b371eacb6cd1884aa35c8d68d3e488e7",
+       "unpacksTo": "relief",
+       "unpackedBytes": 14770494
+      }
+     ]
+    },
+    {
+     "id": "full",
+     "label": "Full detail",
+     "summary": "2.9 m terrain, winter map to zoom 15, trees",
+     "reliefM": 2.89,
+     "reliefMaxZoom": 4,
+     "demMaxZoom": 14,
+     "topoMaxZoom": 15,
+     "bytes": 232834932,
+     "unpackedBytes": 245809166,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-low-pack-meta.zip",
+       "bytes": 3078875,
+       "sha256": "0a2aa20076cc9df294c7c49009a31f9a3730e28ffb974d2d8a1feb84a511bdc6",
+       "unpacksTo": "pack",
+       "unpackedBytes": 11504586
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-low-pack.zip",
+       "bytes": 49914395,
+       "sha256": "16e0a68b4b1a61a48ad6911c02947d4f70d0a8c24f41f143c6398a4d5e644481",
+       "unpacksTo": "pack",
+       "unpackedBytes": 54338911
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-low-relief-meta.zip",
+       "bytes": 124244,
+       "sha256": "d23a4882a52d7b4fca99d5947f7551044d8deaa5e6ab58578b0af2823f61b904",
+       "unpacksTo": "relief",
+       "unpackedBytes": 326664
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-low-relief.zip",
+       "bytes": 7542679,
+       "sha256": "fce5dc7f9765fb9225ceef6e73eb85d8c8762ed37aff45dfa0a0c62b22c60888",
+       "unpacksTo": "relief",
+       "unpackedBytes": 7540815
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-medium-pack.zip",
+       "bytes": 24108219,
+       "sha256": "b4352f5016da844320420249b69825a144f3c515c9ab9ee244b508dec973acc4",
+       "unpacksTo": "pack",
+       "unpackedBytes": 24077317
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-medium-relief.zip",
+       "bytes": 4383066,
+       "sha256": "f32f8ee041ad177392137dc22310a628927c46404a61d55db296c4e96ea143ff",
+       "unpacksTo": "relief",
+       "unpackedBytes": 4378052
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-high-pack.zip",
+       "bytes": 62855657,
+       "sha256": "bf37468452e5b783d86178f7509eb3f9280af7c22ace3f93f67767dfd4e33bcf",
+       "unpacksTo": "pack",
+       "unpackedBytes": 62748451
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-high-relief.zip",
+       "bytes": 14790484,
+       "sha256": "69bf8fc059adb3e3911fb4a2168f5255b371eacb6cd1884aa35c8d68d3e488e7",
+       "unpacksTo": "relief",
+       "unpackedBytes": 14770494
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-andermatt-sedrun-disentis-v1/andermatt-sedrun-disentis-full-relief.zip",
+       "bytes": 66037313,
+       "sha256": "038019e3e6cbcf4d5f8893d3999cbdc55d5a6592b27a2a023b895f4b93f1fdcf",
+       "unpacksTo": "relief",
+       "unpackedBytes": 66123876
       }
      ]
     }
