@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T13:12:30+00:00",
+ "updatedAt": "2026-12-04T17:06:28+00:00",
  "resorts": [
   {
    "id": "nendaz-veysonnaz-thyon",
@@ -2697,6 +2697,7 @@
   {
    "id": "engelberg-titlis",
    "name": "Engelberg – Titlis",
+   "short": "Engelberg",
    "region": "Obwalden, Switzerland",
    "bbox": [
     8.325,
