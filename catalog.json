@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T17:06:28+00:00",
+ "updatedAt": "2026-12-04T17:06:35+00:00",
  "resorts": [
   {
    "id": "nendaz-veysonnaz-thyon",
@@ -277,6 +277,7 @@
   {
    "id": "adelboden-lenk",
    "name": "Adelboden – Lenk",
+   "short": "Adelboden",
    "region": "Bern, Switzerland",
    "bbox": [
     7.39,
