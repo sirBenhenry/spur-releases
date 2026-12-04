@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T08:09:26+00:00",
+ "updatedAt": "2026-12-04T13:08:18+00:00",
  "resorts": [
   {
    "id": "nendaz-veysonnaz-thyon",
@@ -2712,8 +2712,8 @@
     "© swisstopo",
     "© OpenStreetMap contributors (ODbL)"
    ],
-   "version": 1,
-   "tag": "terrain-engelberg-titlis-v1",
+   "version": 2,
+   "tag": "terrain-engelberg-titlis-v2",
    "generatedAt": "2026-12-03T10:50:49+00:00",
    "tiers": [
     {
@@ -2724,32 +2724,32 @@
      "reliefMaxZoom": 1,
      "demMaxZoom": 12,
      "topoMaxZoom": 13,
-     "bytes": 31538837,
-     "unpackedBytes": 36980940,
+     "bytes": 31538817,
+     "unpackedBytes": 36980765,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-low-pack-meta.zip",
-       "bytes": 1210893,
-       "sha256": "09afa0719eb73756750f042707a05e6667f26fe54a611a094b10e9fa2c1926e7",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-low-pack-meta.zip",
+       "bytes": 1210873,
+       "sha256": "48bb718ac0cf895cf6cfa8061e0848aac8783154d21e058955904d728106016d",
        "unpacksTo": "pack",
-       "unpackedBytes": 4653073
+       "unpackedBytes": 4652898
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-low-pack.zip",
        "bytes": 23665270,
        "sha256": "44643795a952795fc4517c5c9ad471d16ce8946d21be571b7e4ba0b31346e19f",
        "unpacksTo": "pack",
        "unpackedBytes": 25524856
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-low-relief-meta.zip",
        "bytes": 86062,
        "sha256": "b6c0b4801bca965fafc2ad02e05ae66aa54d3f61991ef92454a4c11a1931b3b4",
        "unpacksTo": "relief",
        "unpackedBytes": 228263
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-low-relief.zip",
        "bytes": 6576612,
        "sha256": "0e57eca4ed81ae3955602bf7542854b4b61fc1289bb72bcf9187b59c76c64d4e",
        "unpacksTo": "relief",
@@ -2765,46 +2765,46 @@
      "reliefMaxZoom": 2,
      "demMaxZoom": 13,
      "topoMaxZoom": 14,
-     "bytes": 47411126,
-     "unpackedBytes": 52833601,
+     "bytes": 47411106,
+     "unpackedBytes": 52833426,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-low-pack-meta.zip",
-       "bytes": 1210893,
-       "sha256": "09afa0719eb73756750f042707a05e6667f26fe54a611a094b10e9fa2c1926e7",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-low-pack-meta.zip",
+       "bytes": 1210873,
+       "sha256": "48bb718ac0cf895cf6cfa8061e0848aac8783154d21e058955904d728106016d",
        "unpacksTo": "pack",
-       "unpackedBytes": 4653073
+       "unpackedBytes": 4652898
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-low-pack.zip",
        "bytes": 23665270,
        "sha256": "44643795a952795fc4517c5c9ad471d16ce8946d21be571b7e4ba0b31346e19f",
        "unpacksTo": "pack",
        "unpackedBytes": 25524856
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-low-relief-meta.zip",
        "bytes": 86062,
        "sha256": "b6c0b4801bca965fafc2ad02e05ae66aa54d3f61991ef92454a4c11a1931b3b4",
        "unpacksTo": "relief",
        "unpackedBytes": 228263
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-low-relief.zip",
        "bytes": 6576612,
        "sha256": "0e57eca4ed81ae3955602bf7542854b4b61fc1289bb72bcf9187b59c76c64d4e",
        "unpacksTo": "relief",
        "unpackedBytes": 6574748
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-medium-pack.zip",
        "bytes": 12060643,
        "sha256": "4776433b2fb64d8dd6d836e4b6849e8fbe20a89db3703cfb0be707a544ac7fe0",
        "unpacksTo": "pack",
        "unpackedBytes": 12046029
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-medium-relief.zip",
        "bytes": 3811646,
        "sha256": "b816cbe683d8da40a6d979c7ea0c7be529847480ea5b9d7300d275c2aaf00bdd",
        "unpacksTo": "relief",
@@ -2820,60 +2820,60 @@
      "reliefMaxZoom": 3,
      "demMaxZoom": 14,
      "topoMaxZoom": 15,
-     "bytes": 87020016,
-     "unpackedBytes": 92379355,
+     "bytes": 87019996,
+     "unpackedBytes": 92379180,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-low-pack-meta.zip",
-       "bytes": 1210893,
-       "sha256": "09afa0719eb73756750f042707a05e6667f26fe54a611a094b10e9fa2c1926e7",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-low-pack-meta.zip",
+       "bytes": 1210873,
+       "sha256": "48bb718ac0cf895cf6cfa8061e0848aac8783154d21e058955904d728106016d",
        "unpacksTo": "pack",
-       "unpackedBytes": 4653073
+       "unpackedBytes": 4652898
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-low-pack.zip",
        "bytes": 23665270,
        "sha256": "44643795a952795fc4517c5c9ad471d16ce8946d21be571b7e4ba0b31346e19f",
        "unpacksTo": "pack",
        "unpackedBytes": 25524856
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-low-relief-meta.zip",
        "bytes": 86062,
        "sha256": "b6c0b4801bca965fafc2ad02e05ae66aa54d3f61991ef92454a4c11a1931b3b4",
        "unpacksTo": "relief",
        "unpackedBytes": 228263
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-low-relief.zip",
        "bytes": 6576612,
        "sha256": "0e57eca4ed81ae3955602bf7542854b4b61fc1289bb72bcf9187b59c76c64d4e",
        "unpacksTo": "relief",
        "unpackedBytes": 6574748
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-medium-pack.zip",
        "bytes": 12060643,
        "sha256": "4776433b2fb64d8dd6d836e4b6849e8fbe20a89db3703cfb0be707a544ac7fe0",
        "unpacksTo": "pack",
        "unpackedBytes": 12046029
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-medium-relief.zip",
        "bytes": 3811646,
        "sha256": "b816cbe683d8da40a6d979c7ea0c7be529847480ea5b9d7300d275c2aaf00bdd",
        "unpacksTo": "relief",
        "unpackedBytes": 3806632
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-high-pack.zip",
        "bytes": 26903088,
        "sha256": "bbac18a204ceab739a361d44c0afff9f6fd857c1b8ccd7143b38f1ee5417e515",
        "unpacksTo": "pack",
        "unpackedBytes": 26859942
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-high-relief.zip",
        "bytes": 12705802,
        "sha256": "5a49f30cd4bef972e9f71cb37a5ea203fe769e90eb12fa645d1d4aa069ef7ba3",
        "unpacksTo": "relief",
@@ -2889,74 +2889,74 @@
      "reliefMaxZoom": 4,
      "demMaxZoom": 14,
      "topoMaxZoom": 16,
-     "bytes": 161523395,
-     "unpackedBytes": 166740481,
+     "bytes": 161523375,
+     "unpackedBytes": 166740306,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-low-pack-meta.zip",
-       "bytes": 1210893,
-       "sha256": "09afa0719eb73756750f042707a05e6667f26fe54a611a094b10e9fa2c1926e7",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-low-pack-meta.zip",
+       "bytes": 1210873,
+       "sha256": "48bb718ac0cf895cf6cfa8061e0848aac8783154d21e058955904d728106016d",
        "unpacksTo": "pack",
-       "unpackedBytes": 4653073
+       "unpackedBytes": 4652898
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-low-pack.zip",
        "bytes": 23665270,
        "sha256": "44643795a952795fc4517c5c9ad471d16ce8946d21be571b7e4ba0b31346e19f",
        "unpacksTo": "pack",
        "unpackedBytes": 25524856
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-low-relief-meta.zip",
        "bytes": 86062,
        "sha256": "b6c0b4801bca965fafc2ad02e05ae66aa54d3f61991ef92454a4c11a1931b3b4",
        "unpacksTo": "relief",
        "unpackedBytes": 228263
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-low-relief.zip",
        "bytes": 6576612,
        "sha256": "0e57eca4ed81ae3955602bf7542854b4b61fc1289bb72bcf9187b59c76c64d4e",
        "unpacksTo": "relief",
        "unpackedBytes": 6574748
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-medium-pack.zip",
        "bytes": 12060643,
        "sha256": "4776433b2fb64d8dd6d836e4b6849e8fbe20a89db3703cfb0be707a544ac7fe0",
        "unpacksTo": "pack",
        "unpackedBytes": 12046029
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-medium-relief.zip",
        "bytes": 3811646,
        "sha256": "b816cbe683d8da40a6d979c7ea0c7be529847480ea5b9d7300d275c2aaf00bdd",
        "unpacksTo": "relief",
        "unpackedBytes": 3806632
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-high-pack.zip",
        "bytes": 26903088,
        "sha256": "bbac18a204ceab739a361d44c0afff9f6fd857c1b8ccd7143b38f1ee5417e515",
        "unpacksTo": "pack",
        "unpackedBytes": 26859942
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-high-relief.zip",
        "bytes": 12705802,
        "sha256": "5a49f30cd4bef972e9f71cb37a5ea203fe769e90eb12fa645d1d4aa069ef7ba3",
        "unpacksTo": "relief",
        "unpackedBytes": 12685812
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-full-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-full-pack.zip",
        "bytes": 22604968,
        "sha256": "93617ec6d14d6c31b76939982b517852cf802d47cfca366ceba4fd37d5029669",
        "unpacksTo": "pack",
        "unpackedBytes": 22508226
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v1/engelberg-titlis-full-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engelberg-titlis-v2/engelberg-titlis-full-relief.zip",
        "bytes": 51898411,
        "sha256": "662274d2dc97e5f4fb210e53ba79db02df154baaf09c037db22011278367034b",
        "unpacksTo": "relief",
