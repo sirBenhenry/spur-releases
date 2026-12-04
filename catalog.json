@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T17:06:49+00:00",
+ "updatedAt": "2026-12-04T17:06:56+00:00",
  "resorts": [
   {
    "id": "nendaz-veysonnaz-thyon",
@@ -1082,6 +1082,7 @@
   {
    "id": "arosa-lenzerheide",
    "name": "Arosa Lenzerheide",
+   "short": "Lenzerheide",
    "region": "Graubünden, Switzerland",
    "bbox": [
     9.475,
