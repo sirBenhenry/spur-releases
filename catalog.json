@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T08:02:10+00:00",
+ "updatedAt": "2026-12-04T08:02:25+00:00",
  "resorts": [
   {
    "id": "adelboden-lenk",
@@ -799,6 +799,271 @@
        "sha256": "038019e3e6cbcf4d5f8893d3999cbdc55d5a6592b27a2a023b895f4b93f1fdcf",
        "unpacksTo": "relief",
        "unpackedBytes": 66123876
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arosa-lenzerheide",
+   "name": "Arosa Lenzerheide",
+   "region": "Graubünden, Switzerland",
+   "bbox": [
+    9.475,
+    46.67,
+    9.705,
+    46.84
+   ],
+   "center": [
+    9.59,
+    46.755
+   ],
+   "attribution": [
+    "© swisstopo",
+    "© OpenStreetMap contributors (ODbL)"
+   ],
+   "version": 1,
+   "tag": "terrain-arosa-lenzerheide-v1",
+   "generatedAt": "2026-12-03T12:39:57+00:00",
+   "tiers": [
+    {
+     "id": "low",
+     "label": "Overview",
+     "summary": "16 m terrain, winter map to zoom 13",
+     "reliefM": 16.39,
+     "reliefMaxZoom": 1,
+     "demMaxZoom": 12,
+     "topoMaxZoom": 13,
+     "bytes": 49469635,
+     "unpackedBytes": 59246956,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-low-pack-meta.zip",
+       "bytes": 2062132,
+       "sha256": "4192407ab8d564cdee19a4d2f045b59a402aafa2d01991e3de8f1418dd18f283",
+       "unpacksTo": "pack",
+       "unpackedBytes": 7704355
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-low-pack.zip",
+       "bytes": 39725120,
+       "sha256": "fa92766643a908cbdbe92e9df51f87a8995cfe298d14762d082bec26405428f3",
+       "unpacksTo": "pack",
+       "unpackedBytes": 43565640
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-low-relief-meta.zip",
+       "bytes": 184201,
+       "sha256": "99fdf4d28420e7fe083e56e57299f36be161e6c5b87bb56daefc8081ef565612",
+       "unpacksTo": "relief",
+       "unpackedBytes": 480643
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-low-relief.zip",
+       "bytes": 7498182,
+       "sha256": "5a2f0ff1ca69cfafe282e329ebd13f81af2b173be1c36c55d48ef7cbefda5d7b",
+       "unpacksTo": "relief",
+       "unpackedBytes": 7496318
+      }
+     ]
+    },
+    {
+     "id": "medium",
+     "label": "Standard",
+     "summary": "8.2 m terrain, winter map to zoom 14",
+     "reliefM": 8.2,
+     "reliefMaxZoom": 2,
+     "demMaxZoom": 13,
+     "topoMaxZoom": 14,
+     "bytes": 68450282,
+     "unpackedBytes": 78200231,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-low-pack-meta.zip",
+       "bytes": 2062132,
+       "sha256": "4192407ab8d564cdee19a4d2f045b59a402aafa2d01991e3de8f1418dd18f283",
+       "unpacksTo": "pack",
+       "unpackedBytes": 7704355
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-low-pack.zip",
+       "bytes": 39725120,
+       "sha256": "fa92766643a908cbdbe92e9df51f87a8995cfe298d14762d082bec26405428f3",
+       "unpacksTo": "pack",
+       "unpackedBytes": 43565640
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-low-relief-meta.zip",
+       "bytes": 184201,
+       "sha256": "99fdf4d28420e7fe083e56e57299f36be161e6c5b87bb56daefc8081ef565612",
+       "unpacksTo": "relief",
+       "unpackedBytes": 480643
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-low-relief.zip",
+       "bytes": 7498182,
+       "sha256": "5a2f0ff1ca69cfafe282e329ebd13f81af2b173be1c36c55d48ef7cbefda5d7b",
+       "unpacksTo": "relief",
+       "unpackedBytes": 7496318
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-medium-pack.zip",
+       "bytes": 14944747,
+       "sha256": "d6461305561fdd5d43067bc53efda3174ec3c07e9fe438f9a51c223f33ee683e",
+       "unpacksTo": "pack",
+       "unpackedBytes": 14922389
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-medium-relief.zip",
+       "bytes": 4035900,
+       "sha256": "8b504d5b72428472d11b16ee2e689ea4061cc6e69a438bd444f243e1a859db4f",
+       "unpacksTo": "relief",
+       "unpackedBytes": 4030886
+      }
+     ]
+    },
+    {
+     "id": "high",
+     "label": "Detailed",
+     "summary": "4.1 m terrain, winter map to zoom 15",
+     "reliefM": 4.1,
+     "reliefMaxZoom": 3,
+     "demMaxZoom": 14,
+     "topoMaxZoom": 15,
+     "bytes": 122927179,
+     "unpackedBytes": 132576332,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-low-pack-meta.zip",
+       "bytes": 2062132,
+       "sha256": "4192407ab8d564cdee19a4d2f045b59a402aafa2d01991e3de8f1418dd18f283",
+       "unpacksTo": "pack",
+       "unpackedBytes": 7704355
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-low-pack.zip",
+       "bytes": 39725120,
+       "sha256": "fa92766643a908cbdbe92e9df51f87a8995cfe298d14762d082bec26405428f3",
+       "unpacksTo": "pack",
+       "unpackedBytes": 43565640
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-low-relief-meta.zip",
+       "bytes": 184201,
+       "sha256": "99fdf4d28420e7fe083e56e57299f36be161e6c5b87bb56daefc8081ef565612",
+       "unpacksTo": "relief",
+       "unpackedBytes": 480643
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-low-relief.zip",
+       "bytes": 7498182,
+       "sha256": "5a2f0ff1ca69cfafe282e329ebd13f81af2b173be1c36c55d48ef7cbefda5d7b",
+       "unpacksTo": "relief",
+       "unpackedBytes": 7496318
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-medium-pack.zip",
+       "bytes": 14944747,
+       "sha256": "d6461305561fdd5d43067bc53efda3174ec3c07e9fe438f9a51c223f33ee683e",
+       "unpacksTo": "pack",
+       "unpackedBytes": 14922389
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-medium-relief.zip",
+       "bytes": 4035900,
+       "sha256": "8b504d5b72428472d11b16ee2e689ea4061cc6e69a438bd444f243e1a859db4f",
+       "unpacksTo": "relief",
+       "unpackedBytes": 4030886
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-high-pack.zip",
+       "bytes": 40590427,
+       "sha256": "3441f90ee176a1eaf21496fe210c6ba25b767401a3e4d86ee6be28f506b02908",
+       "unpacksTo": "pack",
+       "unpackedBytes": 40509621
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-high-relief.zip",
+       "bytes": 13886470,
+       "sha256": "553aa005f94e494ddd0cf137af49cd2b3ec3eaf9c199d47e75563f07817a61c8",
+       "unpacksTo": "relief",
+       "unpackedBytes": 13866480
+      }
+     ]
+    },
+    {
+     "id": "full",
+     "label": "Full detail",
+     "summary": "2.05 m terrain, winter map to zoom 15, trees",
+     "reliefM": 2.05,
+     "reliefMaxZoom": 4,
+     "demMaxZoom": 14,
+     "topoMaxZoom": 15,
+     "bytes": 183201023,
+     "unpackedBytes": 193095480,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-low-pack-meta.zip",
+       "bytes": 2062132,
+       "sha256": "4192407ab8d564cdee19a4d2f045b59a402aafa2d01991e3de8f1418dd18f283",
+       "unpacksTo": "pack",
+       "unpackedBytes": 7704355
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-low-pack.zip",
+       "bytes": 39725120,
+       "sha256": "fa92766643a908cbdbe92e9df51f87a8995cfe298d14762d082bec26405428f3",
+       "unpacksTo": "pack",
+       "unpackedBytes": 43565640
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-low-relief-meta.zip",
+       "bytes": 184201,
+       "sha256": "99fdf4d28420e7fe083e56e57299f36be161e6c5b87bb56daefc8081ef565612",
+       "unpacksTo": "relief",
+       "unpackedBytes": 480643
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-low-relief.zip",
+       "bytes": 7498182,
+       "sha256": "5a2f0ff1ca69cfafe282e329ebd13f81af2b173be1c36c55d48ef7cbefda5d7b",
+       "unpacksTo": "relief",
+       "unpackedBytes": 7496318
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-medium-pack.zip",
+       "bytes": 14944747,
+       "sha256": "d6461305561fdd5d43067bc53efda3174ec3c07e9fe438f9a51c223f33ee683e",
+       "unpacksTo": "pack",
+       "unpackedBytes": 14922389
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-medium-relief.zip",
+       "bytes": 4035900,
+       "sha256": "8b504d5b72428472d11b16ee2e689ea4061cc6e69a438bd444f243e1a859db4f",
+       "unpacksTo": "relief",
+       "unpackedBytes": 4030886
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-high-pack.zip",
+       "bytes": 40590427,
+       "sha256": "3441f90ee176a1eaf21496fe210c6ba25b767401a3e4d86ee6be28f506b02908",
+       "unpacksTo": "pack",
+       "unpackedBytes": 40509621
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-high-relief.zip",
+       "bytes": 13886470,
+       "sha256": "553aa005f94e494ddd0cf137af49cd2b3ec3eaf9c199d47e75563f07817a61c8",
+       "unpacksTo": "relief",
+       "unpackedBytes": 13866480
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-arosa-lenzerheide-v1/arosa-lenzerheide-full-relief.zip",
+       "bytes": 60273844,
+       "sha256": "a0c93a206b575072e0d76dc8278823f0ee0c42383e9f223d8fa054ccb4606b2f",
+       "unpacksTo": "relief",
+       "unpackedBytes": 60519148
       }
      ]
     }
