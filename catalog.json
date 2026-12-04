@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T08:03:19+00:00",
+ "updatedAt": "2026-12-04T08:03:30+00:00",
  "resorts": [
   {
    "id": "adelboden-lenk",
@@ -2633,6 +2633,278 @@
        "sha256": "0e1d88827b5af8f7a0ef7756e69bfd4d38d41844f1f499b6fcf3d7bd84620d9a",
        "unpacksTo": "relief",
        "unpackedBytes": 58407492
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jungfrau-muerren-schilthorn",
+   "name": "Jungfrau Ski Region – Mürren-Schilthorn",
+   "region": "Bern, Switzerland",
+   "bbox": [
+    7.815,
+    46.535,
+    7.92,
+    46.595
+   ],
+   "center": [
+    7.8675,
+    46.565
+   ],
+   "attribution": [
+    "© swisstopo",
+    "© OpenStreetMap contributors (ODbL)"
+   ],
+   "version": 1,
+   "tag": "terrain-jungfrau-muerren-schilthorn-v1",
+   "generatedAt": "2026-12-03T11:34:16+00:00",
+   "tiers": [
+    {
+     "id": "low",
+     "label": "Overview",
+     "summary": "7.2 m terrain, winter map to zoom 13",
+     "reliefM": 7.18,
+     "reliefMaxZoom": 1,
+     "demMaxZoom": 12,
+     "topoMaxZoom": 13,
+     "bytes": 17126747,
+     "unpackedBytes": 19032768,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-low-pack-meta.zip",
+       "bytes": 390292,
+       "sha256": "dd89a96c1e94513ec7c48449a4b928c13e6b6cc8c5792c13c561bfc8adc0f5ed",
+       "unpacksTo": "pack",
+       "unpackedBytes": 1563266
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-low-pack.zip",
+       "bytes": 11883950,
+       "sha256": "a3828368668d8d942779ff3a57325144364a5198cb8a17042af1d1d78537dd3f",
+       "unpacksTo": "pack",
+       "unpackedBytes": 12514072
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-low-relief-meta.zip",
+       "bytes": 61300,
+       "sha256": "a42ce692bef6fe4ae041c832a9424975c50f416723fe5be97846bf040d753762",
+       "unpacksTo": "relief",
+       "unpackedBytes": 166089
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-low-relief.zip",
+       "bytes": 4791205,
+       "sha256": "e849a793996dec2986da83059bada71e65c92a93571f67a00d1dc43e4e1963b1",
+       "unpacksTo": "relief",
+       "unpackedBytes": 4789341
+      }
+     ]
+    },
+    {
+     "id": "medium",
+     "label": "Standard",
+     "summary": "3.6 m terrain, winter map to zoom 14",
+     "reliefM": 3.59,
+     "reliefMaxZoom": 2,
+     "demMaxZoom": 13,
+     "topoMaxZoom": 14,
+     "bytes": 24652830,
+     "unpackedBytes": 26548359,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-low-pack-meta.zip",
+       "bytes": 390292,
+       "sha256": "dd89a96c1e94513ec7c48449a4b928c13e6b6cc8c5792c13c561bfc8adc0f5ed",
+       "unpacksTo": "pack",
+       "unpackedBytes": 1563266
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-low-pack.zip",
+       "bytes": 11883950,
+       "sha256": "a3828368668d8d942779ff3a57325144364a5198cb8a17042af1d1d78537dd3f",
+       "unpacksTo": "pack",
+       "unpackedBytes": 12514072
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-low-relief-meta.zip",
+       "bytes": 61300,
+       "sha256": "a42ce692bef6fe4ae041c832a9424975c50f416723fe5be97846bf040d753762",
+       "unpacksTo": "relief",
+       "unpackedBytes": 166089
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-low-relief.zip",
+       "bytes": 4791205,
+       "sha256": "e849a793996dec2986da83059bada71e65c92a93571f67a00d1dc43e4e1963b1",
+       "unpacksTo": "relief",
+       "unpackedBytes": 4789341
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-medium-pack.zip",
+       "bytes": 4748389,
+       "sha256": "71c261261a0eecb1c05c3f53c6d928edc7262da79f453f5b4fd47b4e461e5b83",
+       "unpacksTo": "pack",
+       "unpackedBytes": 4742911
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-medium-relief.zip",
+       "bytes": 2777694,
+       "sha256": "413ba5e7df08d35253a055be1ee498a2262963abaf19df0bc0a718c7ad254895",
+       "unpacksTo": "relief",
+       "unpackedBytes": 2772680
+      }
+     ]
+    },
+    {
+     "id": "high",
+     "label": "Detailed",
+     "summary": "1.79 m terrain, winter map to zoom 15",
+     "reliefM": 1.79,
+     "reliefMaxZoom": 3,
+     "demMaxZoom": 14,
+     "topoMaxZoom": 15,
+     "bytes": 43024343,
+     "unpackedBytes": 44885220,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-low-pack-meta.zip",
+       "bytes": 390292,
+       "sha256": "dd89a96c1e94513ec7c48449a4b928c13e6b6cc8c5792c13c561bfc8adc0f5ed",
+       "unpacksTo": "pack",
+       "unpackedBytes": 1563266
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-low-pack.zip",
+       "bytes": 11883950,
+       "sha256": "a3828368668d8d942779ff3a57325144364a5198cb8a17042af1d1d78537dd3f",
+       "unpacksTo": "pack",
+       "unpackedBytes": 12514072
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-low-relief-meta.zip",
+       "bytes": 61300,
+       "sha256": "a42ce692bef6fe4ae041c832a9424975c50f416723fe5be97846bf040d753762",
+       "unpacksTo": "relief",
+       "unpackedBytes": 166089
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-low-relief.zip",
+       "bytes": 4791205,
+       "sha256": "e849a793996dec2986da83059bada71e65c92a93571f67a00d1dc43e4e1963b1",
+       "unpacksTo": "relief",
+       "unpackedBytes": 4789341
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-medium-pack.zip",
+       "bytes": 4748389,
+       "sha256": "71c261261a0eecb1c05c3f53c6d928edc7262da79f453f5b4fd47b4e461e5b83",
+       "unpacksTo": "pack",
+       "unpackedBytes": 4742911
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-medium-relief.zip",
+       "bytes": 2777694,
+       "sha256": "413ba5e7df08d35253a055be1ee498a2262963abaf19df0bc0a718c7ad254895",
+       "unpacksTo": "relief",
+       "unpackedBytes": 2772680
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-high-pack.zip",
+       "bytes": 9489691,
+       "sha256": "5b0f2e8bed4d95d83611bfb846bcbd64c0582933ed17eb360576eb6a8d5296a0",
+       "unpacksTo": "pack",
+       "unpackedBytes": 9475029
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-high-relief.zip",
+       "bytes": 8881822,
+       "sha256": "99b995bdc094d3ee1b427cad88b4ce7b5b26967286bc8486ff8ca1ae210bd26e",
+       "unpacksTo": "relief",
+       "unpackedBytes": 8861832
+      }
+     ]
+    },
+    {
+     "id": "full",
+     "label": "Full detail",
+     "summary": "0.9 m terrain, winter map to zoom 16, trees",
+     "reliefM": 0.9,
+     "reliefMaxZoom": 4,
+     "demMaxZoom": 14,
+     "topoMaxZoom": 16,
+     "bytes": 83455689,
+     "unpackedBytes": 85212197,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-low-pack-meta.zip",
+       "bytes": 390292,
+       "sha256": "dd89a96c1e94513ec7c48449a4b928c13e6b6cc8c5792c13c561bfc8adc0f5ed",
+       "unpacksTo": "pack",
+       "unpackedBytes": 1563266
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-low-pack.zip",
+       "bytes": 11883950,
+       "sha256": "a3828368668d8d942779ff3a57325144364a5198cb8a17042af1d1d78537dd3f",
+       "unpacksTo": "pack",
+       "unpackedBytes": 12514072
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-low-relief-meta.zip",
+       "bytes": 61300,
+       "sha256": "a42ce692bef6fe4ae041c832a9424975c50f416723fe5be97846bf040d753762",
+       "unpacksTo": "relief",
+       "unpackedBytes": 166089
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-low-relief.zip",
+       "bytes": 4791205,
+       "sha256": "e849a793996dec2986da83059bada71e65c92a93571f67a00d1dc43e4e1963b1",
+       "unpacksTo": "relief",
+       "unpackedBytes": 4789341
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-medium-pack.zip",
+       "bytes": 4748389,
+       "sha256": "71c261261a0eecb1c05c3f53c6d928edc7262da79f453f5b4fd47b4e461e5b83",
+       "unpacksTo": "pack",
+       "unpackedBytes": 4742911
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-medium-relief.zip",
+       "bytes": 2777694,
+       "sha256": "413ba5e7df08d35253a055be1ee498a2262963abaf19df0bc0a718c7ad254895",
+       "unpacksTo": "relief",
+       "unpackedBytes": 2772680
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-high-pack.zip",
+       "bytes": 9489691,
+       "sha256": "5b0f2e8bed4d95d83611bfb846bcbd64c0582933ed17eb360576eb6a8d5296a0",
+       "unpacksTo": "pack",
+       "unpackedBytes": 9475029
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-high-relief.zip",
+       "bytes": 8881822,
+       "sha256": "99b995bdc094d3ee1b427cad88b4ce7b5b26967286bc8486ff8ca1ae210bd26e",
+       "unpacksTo": "relief",
+       "unpackedBytes": 8861832
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-full-pack.zip",
+       "bytes": 5071323,
+       "sha256": "eac18279ebd4be5aa133c21f247c912f38240d058fd33ea7efdf0c366ad0db47",
+       "unpacksTo": "pack",
+       "unpackedBytes": 5048981
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-jungfrau-muerren-schilthorn-v1/jungfrau-muerren-schilthorn-full-relief.zip",
+       "bytes": 35360023,
+       "sha256": "f4ba0938d8ea1b8ec61a0641a93d70e713a34fcf1af99defc0fc8ab13ec60478",
+       "unpacksTo": "relief",
+       "unpackedBytes": 35277996
       }
      ]
     }
