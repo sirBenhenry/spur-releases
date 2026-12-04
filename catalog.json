@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T17:08:14+00:00",
+ "updatedAt": "2026-12-04T17:08:21+00:00",
  "resorts": [
   {
    "id": "nendaz-veysonnaz-thyon",
@@ -5100,6 +5100,7 @@
   {
    "id": "verbier",
    "name": "Verbier – 4 Vallées west (Verbier, Bruson, La Tzoumaz, Mont-Fort; Champex-Lac not included)",
+   "short": "Verbier",
    "region": "Valais, Switzerland",
    "bbox": [
     7.165,
