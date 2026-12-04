@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T13:09:27+00:00",
+ "updatedAt": "2026-12-04T13:09:40+00:00",
  "resorts": [
   {
    "id": "nendaz-veysonnaz-thyon",
@@ -1631,8 +1631,8 @@
     "© swisstopo",
     "© OpenStreetMap contributors (ODbL)"
    ],
-   "version": 1,
-   "tag": "terrain-davos-jakobshorn-v1",
+   "version": 2,
+   "tag": "terrain-davos-jakobshorn-v2",
    "generatedAt": "2026-12-02T15:13:38+00:00",
    "tiers": [
     {
@@ -1643,32 +1643,32 @@
      "reliefMaxZoom": 1,
      "demMaxZoom": 12,
      "topoMaxZoom": 13,
-     "bytes": 26334463,
-     "unpackedBytes": 30569606,
+     "bytes": 26334464,
+     "unpackedBytes": 30569594,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-low-pack-meta.zip",
-       "bytes": 874045,
-       "sha256": "87a2abca4520d9b0b3e32a37c828ccd8553a8ec23d04cc92d0b1bb3dd81fbb80",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-low-pack-meta.zip",
+       "bytes": 874046,
+       "sha256": "f30d822e87384b13a56d8267be7f0eb5c051da66f5cfa5fefde7667fa381b976",
        "unpacksTo": "pack",
-       "unpackedBytes": 3261079
+       "unpackedBytes": 3261067
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-low-pack.zip",
        "bytes": 21641827,
        "sha256": "2c41771af27d0d285da0ff3c0c550f219a62eba7d06e4aa6796b316509e34cea",
        "unpacksTo": "pack",
        "unpackedBytes": 23424801
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-low-relief-meta.zip",
        "bytes": 31521,
        "sha256": "e7805b10107c24fadf444baa5052d180fb75e75c5713a08769ffa63eeaccab7b",
        "unpacksTo": "relief",
        "unpackedBytes": 98428
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-low-relief.zip",
        "bytes": 3787070,
        "sha256": "4c402cc2c2b44221ae4d3af053a2b742a91d8dff8cbfec9263581a040713c7d6",
        "unpacksTo": "relief",
@@ -1684,46 +1684,46 @@
      "reliefMaxZoom": 2,
      "demMaxZoom": 13,
      "topoMaxZoom": 14,
-     "bytes": 38361570,
-     "unpackedBytes": 42579821,
+     "bytes": 38361571,
+     "unpackedBytes": 42579809,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-low-pack-meta.zip",
-       "bytes": 874045,
-       "sha256": "87a2abca4520d9b0b3e32a37c828ccd8553a8ec23d04cc92d0b1bb3dd81fbb80",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-low-pack-meta.zip",
+       "bytes": 874046,
+       "sha256": "f30d822e87384b13a56d8267be7f0eb5c051da66f5cfa5fefde7667fa381b976",
        "unpacksTo": "pack",
-       "unpackedBytes": 3261079
+       "unpackedBytes": 3261067
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-low-pack.zip",
        "bytes": 21641827,
        "sha256": "2c41771af27d0d285da0ff3c0c550f219a62eba7d06e4aa6796b316509e34cea",
        "unpacksTo": "pack",
        "unpackedBytes": 23424801
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-low-relief-meta.zip",
        "bytes": 31521,
        "sha256": "e7805b10107c24fadf444baa5052d180fb75e75c5713a08769ffa63eeaccab7b",
        "unpacksTo": "relief",
        "unpackedBytes": 98428
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-low-relief.zip",
        "bytes": 3787070,
        "sha256": "4c402cc2c2b44221ae4d3af053a2b742a91d8dff8cbfec9263581a040713c7d6",
        "unpacksTo": "relief",
        "unpackedBytes": 3785298
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-medium-pack.zip",
        "bytes": 9193121,
        "sha256": "db1811cc6db1e6560256c402265682b491a5433d729b1686ef5bcb3381a6438f",
        "unpacksTo": "pack",
        "unpackedBytes": 9181243
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-medium-relief.zip",
        "bytes": 2833986,
        "sha256": "cb0471c53c5bcb3b8dcaf5744e375ee5ea487f811cfb7131791a7e83a26f44e0",
        "unpacksTo": "relief",
@@ -1739,60 +1739,60 @@
      "reliefMaxZoom": 3,
      "demMaxZoom": 14,
      "topoMaxZoom": 15,
-     "bytes": 67187188,
-     "unpackedBytes": 71348243,
+     "bytes": 67187189,
+     "unpackedBytes": 71348231,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-low-pack-meta.zip",
-       "bytes": 874045,
-       "sha256": "87a2abca4520d9b0b3e32a37c828ccd8553a8ec23d04cc92d0b1bb3dd81fbb80",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-low-pack-meta.zip",
+       "bytes": 874046,
+       "sha256": "f30d822e87384b13a56d8267be7f0eb5c051da66f5cfa5fefde7667fa381b976",
        "unpacksTo": "pack",
-       "unpackedBytes": 3261079
+       "unpackedBytes": 3261067
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-low-pack.zip",
        "bytes": 21641827,
        "sha256": "2c41771af27d0d285da0ff3c0c550f219a62eba7d06e4aa6796b316509e34cea",
        "unpacksTo": "pack",
        "unpackedBytes": 23424801
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-low-relief-meta.zip",
        "bytes": 31521,
        "sha256": "e7805b10107c24fadf444baa5052d180fb75e75c5713a08769ffa63eeaccab7b",
        "unpacksTo": "relief",
        "unpackedBytes": 98428
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-low-relief.zip",
        "bytes": 3787070,
        "sha256": "4c402cc2c2b44221ae4d3af053a2b742a91d8dff8cbfec9263581a040713c7d6",
        "unpacksTo": "relief",
        "unpackedBytes": 3785298
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-medium-pack.zip",
        "bytes": 9193121,
        "sha256": "db1811cc6db1e6560256c402265682b491a5433d729b1686ef5bcb3381a6438f",
        "unpacksTo": "pack",
        "unpackedBytes": 9181243
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-medium-relief.zip",
        "bytes": 2833986,
        "sha256": "cb0471c53c5bcb3b8dcaf5744e375ee5ea487f811cfb7131791a7e83a26f44e0",
        "unpacksTo": "relief",
        "unpackedBytes": 2828972
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-high-pack.zip",
        "bytes": 19087486,
        "sha256": "c1ef653666f32e97e89faf6c1a49620c0bbe337dea8701b90a45243232b1185f",
        "unpacksTo": "pack",
        "unpackedBytes": 19050280
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-high-relief.zip",
        "bytes": 9738132,
        "sha256": "5953cf949a7e4535cfe8ebb520c0e23efe92568149aab8e994fb328b8092414d",
        "unpacksTo": "relief",
@@ -1808,74 +1808,74 @@
      "reliefMaxZoom": 4,
      "demMaxZoom": 14,
      "topoMaxZoom": 16,
-     "bytes": 120836416,
-     "unpackedBytes": 124835803,
+     "bytes": 120836417,
+     "unpackedBytes": 124835791,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-low-pack-meta.zip",
-       "bytes": 874045,
-       "sha256": "87a2abca4520d9b0b3e32a37c828ccd8553a8ec23d04cc92d0b1bb3dd81fbb80",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-low-pack-meta.zip",
+       "bytes": 874046,
+       "sha256": "f30d822e87384b13a56d8267be7f0eb5c051da66f5cfa5fefde7667fa381b976",
        "unpacksTo": "pack",
-       "unpackedBytes": 3261079
+       "unpackedBytes": 3261067
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-low-pack.zip",
        "bytes": 21641827,
        "sha256": "2c41771af27d0d285da0ff3c0c550f219a62eba7d06e4aa6796b316509e34cea",
        "unpacksTo": "pack",
        "unpackedBytes": 23424801
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-low-relief-meta.zip",
        "bytes": 31521,
        "sha256": "e7805b10107c24fadf444baa5052d180fb75e75c5713a08769ffa63eeaccab7b",
        "unpacksTo": "relief",
        "unpackedBytes": 98428
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-low-relief.zip",
        "bytes": 3787070,
        "sha256": "4c402cc2c2b44221ae4d3af053a2b742a91d8dff8cbfec9263581a040713c7d6",
        "unpacksTo": "relief",
        "unpackedBytes": 3785298
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-medium-pack.zip",
        "bytes": 9193121,
        "sha256": "db1811cc6db1e6560256c402265682b491a5433d729b1686ef5bcb3381a6438f",
        "unpacksTo": "pack",
        "unpackedBytes": 9181243
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-medium-relief.zip",
        "bytes": 2833986,
        "sha256": "cb0471c53c5bcb3b8dcaf5744e375ee5ea487f811cfb7131791a7e83a26f44e0",
        "unpacksTo": "relief",
        "unpackedBytes": 2828972
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-high-pack.zip",
        "bytes": 19087486,
        "sha256": "c1ef653666f32e97e89faf6c1a49620c0bbe337dea8701b90a45243232b1185f",
        "unpacksTo": "pack",
        "unpackedBytes": 19050280
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-high-relief.zip",
        "bytes": 9738132,
        "sha256": "5953cf949a7e4535cfe8ebb520c0e23efe92568149aab8e994fb328b8092414d",
        "unpacksTo": "relief",
        "unpackedBytes": 9718142
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-full-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-full-pack.zip",
        "bytes": 15140822,
        "sha256": "251d5a411a6023610777f1d897b34a428e633fa1d736c6d198a6f29911fa4e8d",
        "unpacksTo": "pack",
        "unpackedBytes": 15060200
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v1/davos-jakobshorn-full-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-davos-jakobshorn-v2/davos-jakobshorn-full-relief.zip",
        "bytes": 38508406,
        "sha256": "4eb681f0bccf4a9f8c7366d6e6a2b74b9cc272902eb26f922db0b2a34d071d26",
        "unpacksTo": "relief",
