@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T13:09:13+00:00",
+ "updatedAt": "2026-12-04T13:09:27+00:00",
  "resorts": [
   {
    "id": "nendaz-veysonnaz-thyon",
@@ -1359,8 +1359,8 @@
     "© swisstopo",
     "© OpenStreetMap contributors (ODbL)"
    ],
-   "version": 1,
-   "tag": "terrain-crans-montana-v1",
+   "version": 2,
+   "tag": "terrain-crans-montana-v2",
    "generatedAt": "2026-12-03T11:42:23+00:00",
    "tiers": [
     {
@@ -1371,32 +1371,32 @@
      "reliefMaxZoom": 1,
      "demMaxZoom": 12,
      "topoMaxZoom": 13,
-     "bytes": 30229327,
-     "unpackedBytes": 35966496,
+     "bytes": 30229286,
+     "unpackedBytes": 35966142,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-low-pack-meta.zip",
-       "bytes": 964896,
-       "sha256": "3ba6bde0a2385ce710fbcdee9681c0aa1074acd8d0a181ea44333ab10e3e4961",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-low-pack-meta.zip",
+       "bytes": 964855,
+       "sha256": "628da8e4f805f40c71ad8de991a0c0667ea25e3223d9d304b862abb80bed2dbd",
        "unpacksTo": "pack",
-       "unpackedBytes": 3885634
+       "unpackedBytes": 3885280
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-low-pack.zip",
        "bytes": 22643235,
        "sha256": "f37f548d711ae9b665f31a9d43fe9ff123de83e1e514d230f9ac6ca9965636ce",
        "unpacksTo": "pack",
        "unpackedBytes": 25199083
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-low-relief-meta.zip",
        "bytes": 167954,
        "sha256": "c2c45e5922d877610c11f3515bc6dcae1995ff948fe03fe2032317b093f6ba1d",
        "unpacksTo": "relief",
        "unpackedBytes": 430401
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-low-relief.zip",
        "bytes": 6453242,
        "sha256": "39db22660c93295c3433035a0eee31d1ae18b895cfbe1a6f0822f71bd5d9c0e2",
        "unpacksTo": "relief",
@@ -1412,46 +1412,46 @@
      "reliefMaxZoom": 2,
      "demMaxZoom": 13,
      "topoMaxZoom": 14,
-     "bytes": 43601795,
-     "unpackedBytes": 49320152,
+     "bytes": 43601754,
+     "unpackedBytes": 49319798,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-low-pack-meta.zip",
-       "bytes": 964896,
-       "sha256": "3ba6bde0a2385ce710fbcdee9681c0aa1074acd8d0a181ea44333ab10e3e4961",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-low-pack-meta.zip",
+       "bytes": 964855,
+       "sha256": "628da8e4f805f40c71ad8de991a0c0667ea25e3223d9d304b862abb80bed2dbd",
        "unpacksTo": "pack",
-       "unpackedBytes": 3885634
+       "unpackedBytes": 3885280
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-low-pack.zip",
        "bytes": 22643235,
        "sha256": "f37f548d711ae9b665f31a9d43fe9ff123de83e1e514d230f9ac6ca9965636ce",
        "unpacksTo": "pack",
        "unpackedBytes": 25199083
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-low-relief-meta.zip",
        "bytes": 167954,
        "sha256": "c2c45e5922d877610c11f3515bc6dcae1995ff948fe03fe2032317b093f6ba1d",
        "unpacksTo": "relief",
        "unpackedBytes": 430401
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-low-relief.zip",
        "bytes": 6453242,
        "sha256": "39db22660c93295c3433035a0eee31d1ae18b895cfbe1a6f0822f71bd5d9c0e2",
        "unpacksTo": "relief",
        "unpackedBytes": 6451378
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-medium-pack.zip",
        "bytes": 9889702,
        "sha256": "4ad910ec61cf35e2670c656ec582a4a9d581f0085b0c3afb63f2acd65b60a47e",
        "unpacksTo": "pack",
        "unpackedBytes": 9875904
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-medium-relief.zip",
        "bytes": 3482766,
        "sha256": "8e811a95303b51f7950104790ac5e4886478a058a9a34b7001128fc21a985a08",
        "unpacksTo": "relief",
@@ -1467,60 +1467,60 @@
      "reliefMaxZoom": 3,
      "demMaxZoom": 14,
      "topoMaxZoom": 15,
-     "bytes": 79196184,
-     "unpackedBytes": 84851769,
+     "bytes": 79196143,
+     "unpackedBytes": 84851415,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-low-pack-meta.zip",
-       "bytes": 964896,
-       "sha256": "3ba6bde0a2385ce710fbcdee9681c0aa1074acd8d0a181ea44333ab10e3e4961",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-low-pack-meta.zip",
+       "bytes": 964855,
+       "sha256": "628da8e4f805f40c71ad8de991a0c0667ea25e3223d9d304b862abb80bed2dbd",
        "unpacksTo": "pack",
-       "unpackedBytes": 3885634
+       "unpackedBytes": 3885280
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-low-pack.zip",
        "bytes": 22643235,
        "sha256": "f37f548d711ae9b665f31a9d43fe9ff123de83e1e514d230f9ac6ca9965636ce",
        "unpacksTo": "pack",
        "unpackedBytes": 25199083
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-low-relief-meta.zip",
        "bytes": 167954,
        "sha256": "c2c45e5922d877610c11f3515bc6dcae1995ff948fe03fe2032317b093f6ba1d",
        "unpacksTo": "relief",
        "unpackedBytes": 430401
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-low-relief.zip",
        "bytes": 6453242,
        "sha256": "39db22660c93295c3433035a0eee31d1ae18b895cfbe1a6f0822f71bd5d9c0e2",
        "unpacksTo": "relief",
        "unpackedBytes": 6451378
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-medium-pack.zip",
        "bytes": 9889702,
        "sha256": "4ad910ec61cf35e2670c656ec582a4a9d581f0085b0c3afb63f2acd65b60a47e",
        "unpacksTo": "pack",
        "unpackedBytes": 9875904
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-medium-relief.zip",
        "bytes": 3482766,
        "sha256": "8e811a95303b51f7950104790ac5e4886478a058a9a34b7001128fc21a985a08",
        "unpacksTo": "relief",
        "unpackedBytes": 3477752
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-high-pack.zip",
        "bytes": 24210419,
        "sha256": "29990ccfa13c24af215c85b05bd9810b7b5e73d5d7cb1ec652fc3863b0f62fe5",
        "unpacksTo": "pack",
        "unpackedBytes": 24167637
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-high-relief.zip",
        "bytes": 11383970,
        "sha256": "5fb57a6a81e6f8ac61052801d453f969fd5d4bebd70cdc1bbfc1a5fb02cd3626",
        "unpacksTo": "relief",
@@ -1536,74 +1536,74 @@
      "reliefMaxZoom": 4,
      "demMaxZoom": 14,
      "topoMaxZoom": 16,
-     "bytes": 145511495,
-     "unpackedBytes": 151096534,
+     "bytes": 145511454,
+     "unpackedBytes": 151096180,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-low-pack-meta.zip",
-       "bytes": 964896,
-       "sha256": "3ba6bde0a2385ce710fbcdee9681c0aa1074acd8d0a181ea44333ab10e3e4961",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-low-pack-meta.zip",
+       "bytes": 964855,
+       "sha256": "628da8e4f805f40c71ad8de991a0c0667ea25e3223d9d304b862abb80bed2dbd",
        "unpacksTo": "pack",
-       "unpackedBytes": 3885634
+       "unpackedBytes": 3885280
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-low-pack.zip",
        "bytes": 22643235,
        "sha256": "f37f548d711ae9b665f31a9d43fe9ff123de83e1e514d230f9ac6ca9965636ce",
        "unpacksTo": "pack",
        "unpackedBytes": 25199083
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-low-relief-meta.zip",
        "bytes": 167954,
        "sha256": "c2c45e5922d877610c11f3515bc6dcae1995ff948fe03fe2032317b093f6ba1d",
        "unpacksTo": "relief",
        "unpackedBytes": 430401
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-low-relief.zip",
        "bytes": 6453242,
        "sha256": "39db22660c93295c3433035a0eee31d1ae18b895cfbe1a6f0822f71bd5d9c0e2",
        "unpacksTo": "relief",
        "unpackedBytes": 6451378
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-medium-pack.zip",
        "bytes": 9889702,
        "sha256": "4ad910ec61cf35e2670c656ec582a4a9d581f0085b0c3afb63f2acd65b60a47e",
        "unpacksTo": "pack",
        "unpackedBytes": 9875904
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-medium-relief.zip",
        "bytes": 3482766,
        "sha256": "8e811a95303b51f7950104790ac5e4886478a058a9a34b7001128fc21a985a08",
        "unpacksTo": "relief",
        "unpackedBytes": 3477752
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-high-pack.zip",
        "bytes": 24210419,
        "sha256": "29990ccfa13c24af215c85b05bd9810b7b5e73d5d7cb1ec652fc3863b0f62fe5",
        "unpacksTo": "pack",
        "unpackedBytes": 24167637
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-high-relief.zip",
        "bytes": 11383970,
        "sha256": "5fb57a6a81e6f8ac61052801d453f969fd5d4bebd70cdc1bbfc1a5fb02cd3626",
        "unpacksTo": "relief",
        "unpackedBytes": 11363980
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-full-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-full-pack.zip",
        "bytes": 20103081,
        "sha256": "441b9a77216c3fc30543d4b4cb9603b59eaa29069064b982ef93456645829358",
        "unpacksTo": "pack",
        "unpackedBytes": 20013779
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v1/crans-montana-full-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-crans-montana-v2/crans-montana-full-relief.zip",
        "bytes": 46212230,
        "sha256": "88f9e0b99d9eeccfce7b92a649fa641a105b0e288f294aece9d2b9c248441cc8",
        "unpacksTo": "relief",
