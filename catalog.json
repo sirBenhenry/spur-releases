@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T13:12:15+00:00",
+ "updatedAt": "2026-12-04T13:12:30+00:00",
  "resorts": [
   {
    "id": "nendaz-veysonnaz-thyon",
@@ -5369,8 +5369,8 @@
     "© swisstopo",
     "© OpenStreetMap contributors (ODbL)"
    ],
-   "version": 1,
-   "tag": "terrain-zermatt-v1",
+   "version": 2,
+   "tag": "terrain-zermatt-v2",
    "generatedAt": "2026-12-02T12:59:54+00:00",
    "tiers": [
     {
@@ -5381,32 +5381,32 @@
      "reliefMaxZoom": 1,
      "demMaxZoom": 12,
      "topoMaxZoom": 13,
-     "bytes": 41868417,
-     "unpackedBytes": 50732382,
+     "bytes": 41868371,
+     "unpackedBytes": 50732028,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-low-pack-meta.zip",
-       "bytes": 1840021,
-       "sha256": "33431bddb5ea4a0abf025b317cbe5aa0530b3958c6a2fef18c412513f0690f39",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-low-pack-meta.zip",
+       "bytes": 1839975,
+       "sha256": "9550c522dd5b427c415f08e416f389aeb9bae48add0f2c33cd5398d5f945870d",
        "unpacksTo": "pack",
-       "unpackedBytes": 6920116
+       "unpackedBytes": 6919762
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-low-pack.zip",
        "bytes": 34458146,
        "sha256": "60ab198acba46844d70001f5258f5ed1856394fb890ce9a3003ced13af7da8e0",
        "unpacksTo": "pack",
        "unpackedBytes": 38103315
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-low-relief-meta.zip",
        "bytes": 82214,
        "sha256": "4a322600f34ff413fe6c52a6c7972591055026d3fe0a5a8311aad7de5f618735",
        "unpacksTo": "relief",
        "unpackedBytes": 222779
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-low-relief.zip",
        "bytes": 5488036,
        "sha256": "0764d91dcc5c38d7c2e203b45cb41bff9a0c0a2d54fb659a77510236ffa0f431",
        "unpacksTo": "relief",
@@ -5422,46 +5422,46 @@
      "reliefMaxZoom": 2,
      "demMaxZoom": 13,
      "topoMaxZoom": 14,
-     "bytes": 61038865,
-     "unpackedBytes": 69875458,
+     "bytes": 61038819,
+     "unpackedBytes": 69875104,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-low-pack-meta.zip",
-       "bytes": 1840021,
-       "sha256": "33431bddb5ea4a0abf025b317cbe5aa0530b3958c6a2fef18c412513f0690f39",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-low-pack-meta.zip",
+       "bytes": 1839975,
+       "sha256": "9550c522dd5b427c415f08e416f389aeb9bae48add0f2c33cd5398d5f945870d",
        "unpacksTo": "pack",
-       "unpackedBytes": 6920116
+       "unpackedBytes": 6919762
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-low-pack.zip",
        "bytes": 34458146,
        "sha256": "60ab198acba46844d70001f5258f5ed1856394fb890ce9a3003ced13af7da8e0",
        "unpacksTo": "pack",
        "unpackedBytes": 38103315
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-low-relief-meta.zip",
        "bytes": 82214,
        "sha256": "4a322600f34ff413fe6c52a6c7972591055026d3fe0a5a8311aad7de5f618735",
        "unpacksTo": "relief",
        "unpackedBytes": 222779
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-low-relief.zip",
        "bytes": 5488036,
        "sha256": "0764d91dcc5c38d7c2e203b45cb41bff9a0c0a2d54fb659a77510236ffa0f431",
        "unpacksTo": "relief",
        "unpackedBytes": 5486172
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-medium-pack.zip",
        "bytes": 15718358,
        "sha256": "f1888e57107b4899a41b99c7c693e279a5f9e5587c366c0388f7a42199efa74d",
        "unpacksTo": "pack",
        "unpackedBytes": 15696000
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-medium-relief.zip",
        "bytes": 3452090,
        "sha256": "3b11108d1f91e366a7d64a396b4e1b0bec978ef59afdbda9836863f726cac35e",
        "unpacksTo": "relief",
@@ -5477,60 +5477,60 @@
      "reliefMaxZoom": 3,
      "demMaxZoom": 14,
      "topoMaxZoom": 15,
-     "bytes": 112299175,
-     "unpackedBytes": 121043156,
+     "bytes": 112299129,
+     "unpackedBytes": 121042802,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-low-pack-meta.zip",
-       "bytes": 1840021,
-       "sha256": "33431bddb5ea4a0abf025b317cbe5aa0530b3958c6a2fef18c412513f0690f39",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-low-pack-meta.zip",
+       "bytes": 1839975,
+       "sha256": "9550c522dd5b427c415f08e416f389aeb9bae48add0f2c33cd5398d5f945870d",
        "unpacksTo": "pack",
-       "unpackedBytes": 6920116
+       "unpackedBytes": 6919762
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-low-pack.zip",
        "bytes": 34458146,
        "sha256": "60ab198acba46844d70001f5258f5ed1856394fb890ce9a3003ced13af7da8e0",
        "unpacksTo": "pack",
        "unpackedBytes": 38103315
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-low-relief-meta.zip",
        "bytes": 82214,
        "sha256": "4a322600f34ff413fe6c52a6c7972591055026d3fe0a5a8311aad7de5f618735",
        "unpacksTo": "relief",
        "unpackedBytes": 222779
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-low-relief.zip",
        "bytes": 5488036,
        "sha256": "0764d91dcc5c38d7c2e203b45cb41bff9a0c0a2d54fb659a77510236ffa0f431",
        "unpacksTo": "relief",
        "unpackedBytes": 5486172
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-medium-pack.zip",
        "bytes": 15718358,
        "sha256": "f1888e57107b4899a41b99c7c693e279a5f9e5587c366c0388f7a42199efa74d",
        "unpacksTo": "pack",
        "unpackedBytes": 15696000
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-medium-relief.zip",
        "bytes": 3452090,
        "sha256": "3b11108d1f91e366a7d64a396b4e1b0bec978ef59afdbda9836863f726cac35e",
        "unpacksTo": "relief",
        "unpackedBytes": 3447076
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-high-pack.zip",
        "bytes": 39677852,
        "sha256": "d0c10f1bdf7e24aefe219d60b613c0f5741c9ed43dee0ec5d3719732103f861e",
        "unpacksTo": "pack",
        "unpackedBytes": 39605230
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-high-relief.zip",
        "bytes": 11582458,
        "sha256": "4fb7113b4c2861f323f4ae654747b70d3f23ed82fc106dce73900c6659155398",
        "unpacksTo": "relief",
@@ -5546,67 +5546,67 @@
      "reliefMaxZoom": 4,
      "demMaxZoom": 14,
      "topoMaxZoom": 15,
-     "bytes": 161371862,
-     "unpackedBytes": 170074262,
+     "bytes": 161371816,
+     "unpackedBytes": 170073908,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-low-pack-meta.zip",
-       "bytes": 1840021,
-       "sha256": "33431bddb5ea4a0abf025b317cbe5aa0530b3958c6a2fef18c412513f0690f39",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-low-pack-meta.zip",
+       "bytes": 1839975,
+       "sha256": "9550c522dd5b427c415f08e416f389aeb9bae48add0f2c33cd5398d5f945870d",
        "unpacksTo": "pack",
-       "unpackedBytes": 6920116
+       "unpackedBytes": 6919762
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-low-pack.zip",
        "bytes": 34458146,
        "sha256": "60ab198acba46844d70001f5258f5ed1856394fb890ce9a3003ced13af7da8e0",
        "unpacksTo": "pack",
        "unpackedBytes": 38103315
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-low-relief-meta.zip",
        "bytes": 82214,
        "sha256": "4a322600f34ff413fe6c52a6c7972591055026d3fe0a5a8311aad7de5f618735",
        "unpacksTo": "relief",
        "unpackedBytes": 222779
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-low-relief.zip",
        "bytes": 5488036,
        "sha256": "0764d91dcc5c38d7c2e203b45cb41bff9a0c0a2d54fb659a77510236ffa0f431",
        "unpacksTo": "relief",
        "unpackedBytes": 5486172
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-medium-pack.zip",
        "bytes": 15718358,
        "sha256": "f1888e57107b4899a41b99c7c693e279a5f9e5587c366c0388f7a42199efa74d",
        "unpacksTo": "pack",
        "unpackedBytes": 15696000
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-medium-relief.zip",
        "bytes": 3452090,
        "sha256": "3b11108d1f91e366a7d64a396b4e1b0bec978ef59afdbda9836863f726cac35e",
        "unpacksTo": "relief",
        "unpackedBytes": 3447076
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-high-pack.zip",
        "bytes": 39677852,
        "sha256": "d0c10f1bdf7e24aefe219d60b613c0f5741c9ed43dee0ec5d3719732103f861e",
        "unpacksTo": "pack",
        "unpackedBytes": 39605230
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-high-relief.zip",
        "bytes": 11582458,
        "sha256": "4fb7113b4c2861f323f4ae654747b70d3f23ed82fc106dce73900c6659155398",
        "unpacksTo": "relief",
        "unpackedBytes": 11562468
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v1/zermatt-full-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-zermatt-v2/zermatt-full-relief.zip",
        "bytes": 49072687,
        "sha256": "fe5d06715bf92d284bcbfd32460db15378cc9b0943edbcca236627f1bf9b032d",
        "unpacksTo": "relief",
