@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T17:06:56+00:00",
+ "updatedAt": "2026-12-04T17:07:02+00:00",
  "resorts": [
   {
    "id": "nendaz-veysonnaz-thyon",
@@ -1348,6 +1348,7 @@
   {
    "id": "crans-montana",
    "name": "Crans-Montana (without Anzère)",
+   "short": "Crans-Montana",
    "region": "Valais, Switzerland",
    "bbox": [
     7.41,
