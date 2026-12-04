@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T13:11:13+00:00",
+ "updatedAt": "2026-12-04T13:11:28+00:00",
  "resorts": [
   {
    "id": "nendaz-veysonnaz-thyon",
@@ -20,8 +20,8 @@
     "© swisstopo",
     "© OpenStreetMap contributors (ODbL)"
    ],
-   "version": 1,
-   "tag": "terrain-nendaz-veysonnaz-thyon-v1",
+   "version": 2,
+   "tag": "terrain-nendaz-veysonnaz-thyon-v2",
    "generatedAt": "2026-12-02T14:03:13+00:00",
    "tiers": [
     {
@@ -32,32 +32,32 @@
      "reliefMaxZoom": 1,
      "demMaxZoom": 12,
      "topoMaxZoom": 13,
-     "bytes": 36271341,
-     "unpackedBytes": 42978041,
+     "bytes": 36271318,
+     "unpackedBytes": 42977862,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-low-pack-meta.zip",
-       "bytes": 1304264,
-       "sha256": "6acc9f0ec052896870ce8be31c2b2fb3077baed468b05aec3ee008328e6172ff",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-low-pack-meta.zip",
+       "bytes": 1304241,
+       "sha256": "6537ac5f4546e90b00fd5c4ac56bde6a16643402cc51fafa89c6eba28ee25159",
        "unpacksTo": "pack",
-       "unpackedBytes": 5088738
+       "unpackedBytes": 5088559
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-low-pack.zip",
        "bytes": 27506418,
        "sha256": "991f35290032666eac784bc5f891bc18e4b1843dcd2987b60cf2b4f00b756ca1",
        "unpacksTo": "pack",
        "unpackedBytes": 30129871
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-low-relief-meta.zip",
        "bytes": 184988,
        "sha256": "ed63fc7b9a28fa6e3ee9eb47cddb31965e82c4863a908f35abdb3971ce3898fc",
        "unpacksTo": "relief",
        "unpackedBytes": 485625
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-low-relief.zip",
        "bytes": 7275671,
        "sha256": "f6dfa1d30869ce1c8072d10d15c5e79accf2e3ac5128b881186e01575a0e1b55",
        "unpacksTo": "relief",
@@ -73,46 +73,46 @@
      "reliefMaxZoom": 2,
      "demMaxZoom": 13,
      "topoMaxZoom": 14,
-     "bytes": 51400222,
-     "unpackedBytes": 58086214,
+     "bytes": 51400199,
+     "unpackedBytes": 58086035,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-low-pack-meta.zip",
-       "bytes": 1304264,
-       "sha256": "6acc9f0ec052896870ce8be31c2b2fb3077baed468b05aec3ee008328e6172ff",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-low-pack-meta.zip",
+       "bytes": 1304241,
+       "sha256": "6537ac5f4546e90b00fd5c4ac56bde6a16643402cc51fafa89c6eba28ee25159",
        "unpacksTo": "pack",
-       "unpackedBytes": 5088738
+       "unpackedBytes": 5088559
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-low-pack.zip",
        "bytes": 27506418,
        "sha256": "991f35290032666eac784bc5f891bc18e4b1843dcd2987b60cf2b4f00b756ca1",
        "unpacksTo": "pack",
        "unpackedBytes": 30129871
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-low-relief-meta.zip",
        "bytes": 184988,
        "sha256": "ed63fc7b9a28fa6e3ee9eb47cddb31965e82c4863a908f35abdb3971ce3898fc",
        "unpacksTo": "relief",
        "unpackedBytes": 485625
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-low-relief.zip",
        "bytes": 7275671,
        "sha256": "f6dfa1d30869ce1c8072d10d15c5e79accf2e3ac5128b881186e01575a0e1b55",
        "unpacksTo": "relief",
        "unpackedBytes": 7273807
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-medium-pack.zip",
        "bytes": 11260957,
        "sha256": "ffa3ccba69668242baddea61142c0639b779a8f0e006f06e204f0608a7f6c9e8",
        "unpacksTo": "pack",
        "unpackedBytes": 11245263
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-medium-relief.zip",
        "bytes": 3867924,
        "sha256": "e023182f299b22fa39ee1e9cb34f086ee633a0a62ea8c14b6899f6fa93d4cd6b",
        "unpacksTo": "relief",
@@ -128,60 +128,60 @@
      "reliefMaxZoom": 3,
      "demMaxZoom": 14,
      "topoMaxZoom": 15,
-     "bytes": 93624733,
-     "unpackedBytes": 100238113,
+     "bytes": 93624710,
+     "unpackedBytes": 100237934,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-low-pack-meta.zip",
-       "bytes": 1304264,
-       "sha256": "6acc9f0ec052896870ce8be31c2b2fb3077baed468b05aec3ee008328e6172ff",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-low-pack-meta.zip",
+       "bytes": 1304241,
+       "sha256": "6537ac5f4546e90b00fd5c4ac56bde6a16643402cc51fafa89c6eba28ee25159",
        "unpacksTo": "pack",
-       "unpackedBytes": 5088738
+       "unpackedBytes": 5088559
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-low-pack.zip",
        "bytes": 27506418,
        "sha256": "991f35290032666eac784bc5f891bc18e4b1843dcd2987b60cf2b4f00b756ca1",
        "unpacksTo": "pack",
        "unpackedBytes": 30129871
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-low-relief-meta.zip",
        "bytes": 184988,
        "sha256": "ed63fc7b9a28fa6e3ee9eb47cddb31965e82c4863a908f35abdb3971ce3898fc",
        "unpacksTo": "relief",
        "unpackedBytes": 485625
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-low-relief.zip",
        "bytes": 7275671,
        "sha256": "f6dfa1d30869ce1c8072d10d15c5e79accf2e3ac5128b881186e01575a0e1b55",
        "unpacksTo": "relief",
        "unpackedBytes": 7273807
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-medium-pack.zip",
        "bytes": 11260957,
        "sha256": "ffa3ccba69668242baddea61142c0639b779a8f0e006f06e204f0608a7f6c9e8",
        "unpacksTo": "pack",
        "unpackedBytes": 11245263
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-medium-relief.zip",
        "bytes": 3867924,
        "sha256": "e023182f299b22fa39ee1e9cb34f086ee633a0a62ea8c14b6899f6fa93d4cd6b",
        "unpacksTo": "relief",
        "unpackedBytes": 3862910
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-high-pack.zip",
        "bytes": 29033369,
        "sha256": "f3712f50147041695fae1fc44873dc06e474e7cf52c92e25276b7d1aa810d54c",
        "unpacksTo": "pack",
        "unpackedBytes": 28980747
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-high-relief.zip",
        "bytes": 13191142,
        "sha256": "9b30dc1aac120d4520a2d7149090ace81e0fc0dbaf0fbbe5b28c0b6d4765be24",
        "unpacksTo": "relief",
@@ -197,74 +197,74 @@
      "reliefMaxZoom": 4,
      "demMaxZoom": 14,
      "topoMaxZoom": 16,
-     "bytes": 174740330,
-     "unpackedBytes": 181334872,
+     "bytes": 174740307,
+     "unpackedBytes": 181334693,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-low-pack-meta.zip",
-       "bytes": 1304264,
-       "sha256": "6acc9f0ec052896870ce8be31c2b2fb3077baed468b05aec3ee008328e6172ff",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-low-pack-meta.zip",
+       "bytes": 1304241,
+       "sha256": "6537ac5f4546e90b00fd5c4ac56bde6a16643402cc51fafa89c6eba28ee25159",
        "unpacksTo": "pack",
-       "unpackedBytes": 5088738
+       "unpackedBytes": 5088559
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-low-pack.zip",
        "bytes": 27506418,
        "sha256": "991f35290032666eac784bc5f891bc18e4b1843dcd2987b60cf2b4f00b756ca1",
        "unpacksTo": "pack",
        "unpackedBytes": 30129871
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-low-relief-meta.zip",
        "bytes": 184988,
        "sha256": "ed63fc7b9a28fa6e3ee9eb47cddb31965e82c4863a908f35abdb3971ce3898fc",
        "unpacksTo": "relief",
        "unpackedBytes": 485625
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-low-relief.zip",
        "bytes": 7275671,
        "sha256": "f6dfa1d30869ce1c8072d10d15c5e79accf2e3ac5128b881186e01575a0e1b55",
        "unpacksTo": "relief",
        "unpackedBytes": 7273807
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-medium-pack.zip",
        "bytes": 11260957,
        "sha256": "ffa3ccba69668242baddea61142c0639b779a8f0e006f06e204f0608a7f6c9e8",
        "unpacksTo": "pack",
        "unpackedBytes": 11245263
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-medium-relief.zip",
        "bytes": 3867924,
        "sha256": "e023182f299b22fa39ee1e9cb34f086ee633a0a62ea8c14b6899f6fa93d4cd6b",
        "unpacksTo": "relief",
        "unpackedBytes": 3862910
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-high-pack.zip",
        "bytes": 29033369,
        "sha256": "f3712f50147041695fae1fc44873dc06e474e7cf52c92e25276b7d1aa810d54c",
        "unpacksTo": "pack",
        "unpackedBytes": 28980747
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-high-relief.zip",
        "bytes": 13191142,
        "sha256": "9b30dc1aac120d4520a2d7149090ace81e0fc0dbaf0fbbe5b28c0b6d4765be24",
        "unpacksTo": "relief",
        "unpackedBytes": 13171152
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-full-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-full-pack.zip",
        "bytes": 26683823,
        "sha256": "22b786f1de5ff54cc473027114706131ef4b5fc336081ed0536f7a9fdc7327de",
        "unpacksTo": "pack",
        "unpackedBytes": 26562281
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v1/nendaz-veysonnaz-thyon-full-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-nendaz-veysonnaz-thyon-v2/nendaz-veysonnaz-thyon-full-relief.zip",
        "bytes": 54431774,
        "sha256": "32a25835cd5a13f69982978e9c3f6657887f88d5971ee043d8e9809e9009ce99",
        "unpacksTo": "relief",
