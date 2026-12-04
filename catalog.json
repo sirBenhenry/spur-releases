@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T08:07:53+00:00",
+ "updatedAt": "2026-12-04T08:08:07+00:00",
  "resorts": [
   {
    "id": "adelboden-lenk",
@@ -2145,6 +2145,278 @@
        "sha256": "03065e5f466a62ff63ee345ce7cac4de0742d8effbeddd98897a7e2d6a97adba",
        "unpacksTo": "relief",
        "unpackedBytes": 28607116
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "engadin-st-moritz",
+   "name": "Engadin St. Moritz (Corviglia, Corvatsch-Furtschellas)",
+   "region": "Graubünden, Switzerland",
+   "bbox": [
+    9.745,
+    46.4,
+    9.92,
+    46.55
+   ],
+   "center": [
+    9.8325,
+    46.475
+   ],
+   "attribution": [
+    "© swisstopo",
+    "© OpenStreetMap contributors (ODbL)"
+   ],
+   "version": 1,
+   "tag": "terrain-engadin-st-moritz-v1",
+   "generatedAt": "2026-12-03T09:06:27+00:00",
+   "tiers": [
+    {
+     "id": "low",
+     "label": "Overview",
+     "summary": "13 m terrain, winter map to zoom 13",
+     "reliefM": 12.98,
+     "reliefMaxZoom": 1,
+     "demMaxZoom": 12,
+     "topoMaxZoom": 13,
+     "bytes": 35537980,
+     "unpackedBytes": 42702240,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-low-pack-meta.zip",
+       "bytes": 1402312,
+       "sha256": "ce4e512a28cfa68d2080efac7cec55e84a859cb55e8580a1441f7d24e7a2303d",
+       "unpacksTo": "pack",
+       "unpackedBytes": 5260436
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-low-pack.zip",
+       "bytes": 27303369,
+       "sha256": "f2cce66138bd872dff5aa46043c1fd00e9ece08e616b6ec2ba4d7c971bdf2157",
+       "unpacksTo": "pack",
+       "unpackedBytes": 30405733
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-low-relief-meta.zip",
+       "bytes": 124805,
+       "sha256": "0397e17e8c0298054399e99c8078ef331b427ed7b039ee865263e3177935344b",
+       "unpacksTo": "relief",
+       "unpackedBytes": 330441
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-low-relief.zip",
+       "bytes": 6707494,
+       "sha256": "7ca6feb4449a0edec1894456534884fbd2edfa5e1bb496e65465cfdc455fa16c",
+       "unpacksTo": "relief",
+       "unpackedBytes": 6705630
+      }
+     ]
+    },
+    {
+     "id": "medium",
+     "label": "Standard",
+     "summary": "6.5 m terrain, winter map to zoom 14",
+     "reliefM": 6.49,
+     "reliefMaxZoom": 2,
+     "demMaxZoom": 13,
+     "topoMaxZoom": 14,
+     "bytes": 51024085,
+     "unpackedBytes": 58166557,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-low-pack-meta.zip",
+       "bytes": 1402312,
+       "sha256": "ce4e512a28cfa68d2080efac7cec55e84a859cb55e8580a1441f7d24e7a2303d",
+       "unpacksTo": "pack",
+       "unpackedBytes": 5260436
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-low-pack.zip",
+       "bytes": 27303369,
+       "sha256": "f2cce66138bd872dff5aa46043c1fd00e9ece08e616b6ec2ba4d7c971bdf2157",
+       "unpacksTo": "pack",
+       "unpackedBytes": 30405733
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-low-relief-meta.zip",
+       "bytes": 124805,
+       "sha256": "0397e17e8c0298054399e99c8078ef331b427ed7b039ee865263e3177935344b",
+       "unpacksTo": "relief",
+       "unpackedBytes": 330441
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-low-relief.zip",
+       "bytes": 6707494,
+       "sha256": "7ca6feb4449a0edec1894456534884fbd2edfa5e1bb496e65465cfdc455fa16c",
+       "unpacksTo": "relief",
+       "unpackedBytes": 6705630
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-medium-pack.zip",
+       "bytes": 11972765,
+       "sha256": "53191513873c41505fed595531e9765212277853078548862e6ead8843b300c4",
+       "unpacksTo": "pack",
+       "unpackedBytes": 11955991
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-medium-relief.zip",
+       "bytes": 3513340,
+       "sha256": "ea42eca7e023eda9ecae4815267949aed6c29c77676b6683462cad0796811d7c",
+       "unpacksTo": "relief",
+       "unpackedBytes": 3508326
+      }
+     ]
+    },
+    {
+     "id": "high",
+     "label": "Detailed",
+     "summary": "3.2 m terrain, winter map to zoom 15",
+     "reliefM": 3.25,
+     "reliefMaxZoom": 3,
+     "demMaxZoom": 14,
+     "topoMaxZoom": 15,
+     "bytes": 92629155,
+     "unpackedBytes": 99700451,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-low-pack-meta.zip",
+       "bytes": 1402312,
+       "sha256": "ce4e512a28cfa68d2080efac7cec55e84a859cb55e8580a1441f7d24e7a2303d",
+       "unpacksTo": "pack",
+       "unpackedBytes": 5260436
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-low-pack.zip",
+       "bytes": 27303369,
+       "sha256": "f2cce66138bd872dff5aa46043c1fd00e9ece08e616b6ec2ba4d7c971bdf2157",
+       "unpacksTo": "pack",
+       "unpackedBytes": 30405733
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-low-relief-meta.zip",
+       "bytes": 124805,
+       "sha256": "0397e17e8c0298054399e99c8078ef331b427ed7b039ee865263e3177935344b",
+       "unpacksTo": "relief",
+       "unpackedBytes": 330441
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-low-relief.zip",
+       "bytes": 6707494,
+       "sha256": "7ca6feb4449a0edec1894456534884fbd2edfa5e1bb496e65465cfdc455fa16c",
+       "unpacksTo": "relief",
+       "unpackedBytes": 6705630
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-medium-pack.zip",
+       "bytes": 11972765,
+       "sha256": "53191513873c41505fed595531e9765212277853078548862e6ead8843b300c4",
+       "unpacksTo": "pack",
+       "unpackedBytes": 11955991
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-medium-relief.zip",
+       "bytes": 3513340,
+       "sha256": "ea42eca7e023eda9ecae4815267949aed6c29c77676b6683462cad0796811d7c",
+       "unpacksTo": "relief",
+       "unpackedBytes": 3508326
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-high-pack.zip",
+       "bytes": 29771702,
+       "sha256": "492f21e3eb49da66bb7c8da81d19cf0abc720637e7e668c541de7f3cbe024d5b",
+       "unpacksTo": "pack",
+       "unpackedBytes": 29720516
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-high-relief.zip",
+       "bytes": 11833368,
+       "sha256": "f756b245c61a0ad58fa9e92f397fe6305e24f6b43f22251f98a7f84eb8f2b292",
+       "unpacksTo": "relief",
+       "unpackedBytes": 11813378
+      }
+     ]
+    },
+    {
+     "id": "full",
+     "label": "Full detail",
+     "summary": "1.62 m terrain, winter map to zoom 16, trees",
+     "reliefM": 1.62,
+     "reliefMaxZoom": 4,
+     "demMaxZoom": 14,
+     "topoMaxZoom": 16,
+     "bytes": 174450520,
+     "unpackedBytes": 181467853,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-low-pack-meta.zip",
+       "bytes": 1402312,
+       "sha256": "ce4e512a28cfa68d2080efac7cec55e84a859cb55e8580a1441f7d24e7a2303d",
+       "unpacksTo": "pack",
+       "unpackedBytes": 5260436
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-low-pack.zip",
+       "bytes": 27303369,
+       "sha256": "f2cce66138bd872dff5aa46043c1fd00e9ece08e616b6ec2ba4d7c971bdf2157",
+       "unpacksTo": "pack",
+       "unpackedBytes": 30405733
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-low-relief-meta.zip",
+       "bytes": 124805,
+       "sha256": "0397e17e8c0298054399e99c8078ef331b427ed7b039ee865263e3177935344b",
+       "unpacksTo": "relief",
+       "unpackedBytes": 330441
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-low-relief.zip",
+       "bytes": 6707494,
+       "sha256": "7ca6feb4449a0edec1894456534884fbd2edfa5e1bb496e65465cfdc455fa16c",
+       "unpacksTo": "relief",
+       "unpackedBytes": 6705630
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-medium-pack.zip",
+       "bytes": 11972765,
+       "sha256": "53191513873c41505fed595531e9765212277853078548862e6ead8843b300c4",
+       "unpacksTo": "pack",
+       "unpackedBytes": 11955991
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-medium-relief.zip",
+       "bytes": 3513340,
+       "sha256": "ea42eca7e023eda9ecae4815267949aed6c29c77676b6683462cad0796811d7c",
+       "unpacksTo": "relief",
+       "unpackedBytes": 3508326
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-high-pack.zip",
+       "bytes": 29771702,
+       "sha256": "492f21e3eb49da66bb7c8da81d19cf0abc720637e7e668c541de7f3cbe024d5b",
+       "unpacksTo": "pack",
+       "unpackedBytes": 29720516
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-high-relief.zip",
+       "bytes": 11833368,
+       "sha256": "f756b245c61a0ad58fa9e92f397fe6305e24f6b43f22251f98a7f84eb8f2b292",
+       "unpacksTo": "relief",
+       "unpackedBytes": 11813378
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-full-pack.zip",
+       "bytes": 31875240,
+       "sha256": "61d5132494956a50a50da29c74b31b55040bc471cacdb31267406654c0f1b315",
+       "unpacksTo": "pack",
+       "unpackedBytes": 31733858
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-engadin-st-moritz-v1/engadin-st-moritz-full-relief.zip",
+       "bytes": 49946125,
+       "sha256": "8cb4711fa6b518504f1cc0b35b1212f8fb18f173dba0d15fdc1841a8885a9dda",
+       "unpacksTo": "relief",
+       "unpackedBytes": 50033544
       }
      ]
     }
