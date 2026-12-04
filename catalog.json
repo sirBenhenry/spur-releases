@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T08:03:30+00:00",
+ "updatedAt": "2026-12-04T08:03:44+00:00",
  "resorts": [
   {
    "id": "adelboden-lenk",
@@ -2905,6 +2905,278 @@
        "sha256": "f4ba0938d8ea1b8ec61a0641a93d70e713a34fcf1af99defc0fc8ab13ec60478",
        "unpacksTo": "relief",
        "unpackedBytes": 35277996
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meiringen-hasliberg",
+   "name": "Meiringen-Hasliberg",
+   "region": "Bern, Switzerland",
+   "bbox": [
+    8.11,
+    46.715,
+    8.315,
+    46.815
+   ],
+   "center": [
+    8.2125,
+    46.765
+   ],
+   "attribution": [
+    "© swisstopo",
+    "© OpenStreetMap contributors (ODbL)"
+   ],
+   "version": 1,
+   "tag": "terrain-meiringen-hasliberg-v1",
+   "generatedAt": "2026-12-03T12:29:38+00:00",
+   "tiers": [
+    {
+     "id": "low",
+     "label": "Overview",
+     "summary": "15 m terrain, winter map to zoom 13",
+     "reliefM": 14.85,
+     "reliefMaxZoom": 1,
+     "demMaxZoom": 12,
+     "topoMaxZoom": 13,
+     "bytes": 32520756,
+     "unpackedBytes": 38194393,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-low-pack-meta.zip",
+       "bytes": 1072472,
+       "sha256": "925fda64e972e1b9484d9462de0e99448a057e8170d0718010dae5de3218545f",
+       "unpacksTo": "pack",
+       "unpackedBytes": 4093370
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-low-pack.zip",
+       "bytes": 24490562,
+       "sha256": "61b22678f1b54435c295f0ca431d86d2a03ad22bdebfeb95e4a68b42597350e6",
+       "unpacksTo": "pack",
+       "unpackedBytes": 26915570
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-low-relief-meta.zip",
+       "bytes": 143824,
+       "sha256": "bb41fc99818b863c2e49ef3c4266be46ba69958cfdd1d1c4b1edbf49bab1691d",
+       "unpacksTo": "relief",
+       "unpackedBytes": 373419
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-low-relief.zip",
+       "bytes": 6813898,
+       "sha256": "cb6af8abd0f37ae124758acfa21ff7bc67f3aa6253512565de22eff2adef49a6",
+       "unpacksTo": "relief",
+       "unpackedBytes": 6812034
+      }
+     ]
+    },
+    {
+     "id": "medium",
+     "label": "Standard",
+     "summary": "7.4 m terrain, winter map to zoom 14",
+     "reliefM": 7.43,
+     "reliefMaxZoom": 2,
+     "demMaxZoom": 13,
+     "topoMaxZoom": 14,
+     "bytes": 47081055,
+     "unpackedBytes": 52736384,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-low-pack-meta.zip",
+       "bytes": 1072472,
+       "sha256": "925fda64e972e1b9484d9462de0e99448a057e8170d0718010dae5de3218545f",
+       "unpacksTo": "pack",
+       "unpackedBytes": 4093370
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-low-pack.zip",
+       "bytes": 24490562,
+       "sha256": "61b22678f1b54435c295f0ca431d86d2a03ad22bdebfeb95e4a68b42597350e6",
+       "unpacksTo": "pack",
+       "unpackedBytes": 26915570
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-low-relief-meta.zip",
+       "bytes": 143824,
+       "sha256": "bb41fc99818b863c2e49ef3c4266be46ba69958cfdd1d1c4b1edbf49bab1691d",
+       "unpacksTo": "relief",
+       "unpackedBytes": 373419
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-low-relief.zip",
+       "bytes": 6813898,
+       "sha256": "cb6af8abd0f37ae124758acfa21ff7bc67f3aa6253512565de22eff2adef49a6",
+       "unpacksTo": "relief",
+       "unpackedBytes": 6812034
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-medium-pack.zip",
+       "bytes": 10814617,
+       "sha256": "b9c4f2a33cf0c362e0517af69f61afc36e4a5d2c7128419adb7883c34c7829de",
+       "unpacksTo": "pack",
+       "unpackedBytes": 10801323
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-medium-relief.zip",
+       "bytes": 3745682,
+       "sha256": "8568dab9db8f36fc61c938634ad89b9e66d8dd6638a704066ba2c4462f277cb8",
+       "unpacksTo": "relief",
+       "unpackedBytes": 3740668
+      }
+     ]
+    },
+    {
+     "id": "high",
+     "label": "Detailed",
+     "summary": "3.7 m terrain, winter map to zoom 15",
+     "reliefM": 3.71,
+     "reliefMaxZoom": 3,
+     "demMaxZoom": 14,
+     "topoMaxZoom": 15,
+     "bytes": 81258101,
+     "unpackedBytes": 86852314,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-low-pack-meta.zip",
+       "bytes": 1072472,
+       "sha256": "925fda64e972e1b9484d9462de0e99448a057e8170d0718010dae5de3218545f",
+       "unpacksTo": "pack",
+       "unpackedBytes": 4093370
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-low-pack.zip",
+       "bytes": 24490562,
+       "sha256": "61b22678f1b54435c295f0ca431d86d2a03ad22bdebfeb95e4a68b42597350e6",
+       "unpacksTo": "pack",
+       "unpackedBytes": 26915570
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-low-relief-meta.zip",
+       "bytes": 143824,
+       "sha256": "bb41fc99818b863c2e49ef3c4266be46ba69958cfdd1d1c4b1edbf49bab1691d",
+       "unpacksTo": "relief",
+       "unpackedBytes": 373419
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-low-relief.zip",
+       "bytes": 6813898,
+       "sha256": "cb6af8abd0f37ae124758acfa21ff7bc67f3aa6253512565de22eff2adef49a6",
+       "unpacksTo": "relief",
+       "unpackedBytes": 6812034
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-medium-pack.zip",
+       "bytes": 10814617,
+       "sha256": "b9c4f2a33cf0c362e0517af69f61afc36e4a5d2c7128419adb7883c34c7829de",
+       "unpacksTo": "pack",
+       "unpackedBytes": 10801323
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-medium-relief.zip",
+       "bytes": 3745682,
+       "sha256": "8568dab9db8f36fc61c938634ad89b9e66d8dd6638a704066ba2c4462f277cb8",
+       "unpacksTo": "relief",
+       "unpackedBytes": 3740668
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-high-pack.zip",
+       "bytes": 21791034,
+       "sha256": "276e4a2c8116be6762d6849068ef046b258603a9ad3f7e7511dbf8ca71406aaa",
+       "unpacksTo": "pack",
+       "unpackedBytes": 21749908
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-high-relief.zip",
+       "bytes": 12386012,
+       "sha256": "ed099e206b628ac9f5a138cb29478d259cf1f2e23412841f581823b4752d02e8",
+       "unpacksTo": "relief",
+       "unpackedBytes": 12366022
+      }
+     ]
+    },
+    {
+     "id": "full",
+     "label": "Full detail",
+     "summary": "1.86 m terrain, winter map to zoom 16, trees",
+     "reliefM": 1.86,
+     "reliefMaxZoom": 4,
+     "demMaxZoom": 14,
+     "topoMaxZoom": 16,
+     "bytes": 147739245,
+     "unpackedBytes": 153228743,
+     "assets": [
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-low-pack-meta.zip",
+       "bytes": 1072472,
+       "sha256": "925fda64e972e1b9484d9462de0e99448a057e8170d0718010dae5de3218545f",
+       "unpacksTo": "pack",
+       "unpackedBytes": 4093370
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-low-pack.zip",
+       "bytes": 24490562,
+       "sha256": "61b22678f1b54435c295f0ca431d86d2a03ad22bdebfeb95e4a68b42597350e6",
+       "unpacksTo": "pack",
+       "unpackedBytes": 26915570
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-low-relief-meta.zip",
+       "bytes": 143824,
+       "sha256": "bb41fc99818b863c2e49ef3c4266be46ba69958cfdd1d1c4b1edbf49bab1691d",
+       "unpacksTo": "relief",
+       "unpackedBytes": 373419
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-low-relief.zip",
+       "bytes": 6813898,
+       "sha256": "cb6af8abd0f37ae124758acfa21ff7bc67f3aa6253512565de22eff2adef49a6",
+       "unpacksTo": "relief",
+       "unpackedBytes": 6812034
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-medium-pack.zip",
+       "bytes": 10814617,
+       "sha256": "b9c4f2a33cf0c362e0517af69f61afc36e4a5d2c7128419adb7883c34c7829de",
+       "unpacksTo": "pack",
+       "unpackedBytes": 10801323
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-medium-relief.zip",
+       "bytes": 3745682,
+       "sha256": "8568dab9db8f36fc61c938634ad89b9e66d8dd6638a704066ba2c4462f277cb8",
+       "unpacksTo": "relief",
+       "unpackedBytes": 3740668
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-high-pack.zip",
+       "bytes": 21791034,
+       "sha256": "276e4a2c8116be6762d6849068ef046b258603a9ad3f7e7511dbf8ca71406aaa",
+       "unpacksTo": "pack",
+       "unpackedBytes": 21749908
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-high-relief.zip",
+       "bytes": 12386012,
+       "sha256": "ed099e206b628ac9f5a138cb29478d259cf1f2e23412841f581823b4752d02e8",
+       "unpacksTo": "relief",
+       "unpackedBytes": 12366022
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-full-pack.zip",
+       "bytes": 17452785,
+       "sha256": "a85eed8faf7aca180241f698fda1f5b16b477eedb5f7a060e5ade618c9ed6606",
+       "unpacksTo": "pack",
+       "unpackedBytes": 17362739
+      },
+      {
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-meiringen-hasliberg-v1/meiringen-hasliberg-full-relief.zip",
+       "bytes": 49028359,
+       "sha256": "df8bd1f2ac9bb898f7515d6eb470940bc3bcf54ff08b170641b043b7f1628015",
+       "unpacksTo": "relief",
+       "unpackedBytes": 49013690
       }
      ]
     }
