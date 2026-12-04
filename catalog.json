@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T13:11:56+00:00",
+ "updatedAt": "2026-12-04T13:12:15+00:00",
  "resorts": [
   {
    "id": "nendaz-veysonnaz-thyon",
@@ -5097,8 +5097,8 @@
     "© swisstopo",
     "© OpenStreetMap contributors (ODbL)"
    ],
-   "version": 1,
-   "tag": "terrain-verbier-v1",
+   "version": 2,
+   "tag": "terrain-verbier-v2",
    "generatedAt": "2026-12-02T13:24:35+00:00",
    "tiers": [
     {
@@ -5109,32 +5109,32 @@
      "reliefMaxZoom": 1,
      "demMaxZoom": 12,
      "topoMaxZoom": 13,
-     "bytes": 38889568,
-     "unpackedBytes": 45897366,
+     "bytes": 38889517,
+     "unpackedBytes": 45896831,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-low-pack-meta.zip",
-       "bytes": 1544664,
-       "sha256": "4169e460df4f371f445d4f8dfe878ad5ca71d010230b0ed6a2caefed250d8be2",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-low-pack-meta.zip",
+       "bytes": 1544613,
+       "sha256": "f7808666f994146a1d49b4a0ef4e29b20f12ec5726ddc475a84ea02428ead061",
        "unpacksTo": "pack",
-       "unpackedBytes": 5904590
+       "unpackedBytes": 5904055
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-low-pack.zip",
        "bytes": 29605927,
        "sha256": "996f6aec66b895c5c3f7d4de4294c76e1f3bbbc8cda79a9999446394792090a7",
        "unpacksTo": "pack",
        "unpackedBytes": 31935824
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-low-relief-meta.zip",
        "bytes": 199839,
        "sha256": "1b25c8e65c9d82b397829cf21378e947beb40e634c9a7daa6ba1d2a8e2b75cec",
        "unpacksTo": "relief",
        "unpackedBytes": 519678
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-low-relief.zip",
        "bytes": 7539138,
        "sha256": "54b0c13927395b668ff7ad207d36587c653baddc5d8a1a867050c93c502051b8",
        "unpacksTo": "relief",
@@ -5150,46 +5150,46 @@
      "reliefMaxZoom": 2,
      "demMaxZoom": 13,
      "topoMaxZoom": 14,
-     "bytes": 56053856,
-     "unpackedBytes": 63040134,
+     "bytes": 56053805,
+     "unpackedBytes": 63039599,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-low-pack-meta.zip",
-       "bytes": 1544664,
-       "sha256": "4169e460df4f371f445d4f8dfe878ad5ca71d010230b0ed6a2caefed250d8be2",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-low-pack-meta.zip",
+       "bytes": 1544613,
+       "sha256": "f7808666f994146a1d49b4a0ef4e29b20f12ec5726ddc475a84ea02428ead061",
        "unpacksTo": "pack",
-       "unpackedBytes": 5904590
+       "unpackedBytes": 5904055
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-low-pack.zip",
        "bytes": 29605927,
        "sha256": "996f6aec66b895c5c3f7d4de4294c76e1f3bbbc8cda79a9999446394792090a7",
        "unpacksTo": "pack",
        "unpackedBytes": 31935824
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-low-relief-meta.zip",
        "bytes": 199839,
        "sha256": "1b25c8e65c9d82b397829cf21378e947beb40e634c9a7daa6ba1d2a8e2b75cec",
        "unpacksTo": "relief",
        "unpackedBytes": 519678
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-low-relief.zip",
        "bytes": 7539138,
        "sha256": "54b0c13927395b668ff7ad207d36587c653baddc5d8a1a867050c93c502051b8",
        "unpacksTo": "relief",
        "unpackedBytes": 7537274
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-medium-pack.zip",
        "bytes": 12906588,
        "sha256": "22e4a6c49365740776c8435e5265c05ba28d03baee9c40847b488b2c87aa5cf4",
        "unpacksTo": "pack",
        "unpackedBytes": 12890082
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-medium-relief.zip",
        "bytes": 4257700,
        "sha256": "9776d47f788c58e868f8329767085ff3812601a41bdfb8af9ba36114f930ceba",
        "unpacksTo": "relief",
@@ -5205,60 +5205,60 @@
      "reliefMaxZoom": 3,
      "demMaxZoom": 14,
      "topoMaxZoom": 15,
-     "bytes": 100302776,
-     "unpackedBytes": 107216194,
+     "bytes": 100302725,
+     "unpackedBytes": 107215659,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-low-pack-meta.zip",
-       "bytes": 1544664,
-       "sha256": "4169e460df4f371f445d4f8dfe878ad5ca71d010230b0ed6a2caefed250d8be2",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-low-pack-meta.zip",
+       "bytes": 1544613,
+       "sha256": "f7808666f994146a1d49b4a0ef4e29b20f12ec5726ddc475a84ea02428ead061",
        "unpacksTo": "pack",
-       "unpackedBytes": 5904590
+       "unpackedBytes": 5904055
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-low-pack.zip",
        "bytes": 29605927,
        "sha256": "996f6aec66b895c5c3f7d4de4294c76e1f3bbbc8cda79a9999446394792090a7",
        "unpacksTo": "pack",
        "unpackedBytes": 31935824
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-low-relief-meta.zip",
        "bytes": 199839,
        "sha256": "1b25c8e65c9d82b397829cf21378e947beb40e634c9a7daa6ba1d2a8e2b75cec",
        "unpacksTo": "relief",
        "unpackedBytes": 519678
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-low-relief.zip",
        "bytes": 7539138,
        "sha256": "54b0c13927395b668ff7ad207d36587c653baddc5d8a1a867050c93c502051b8",
        "unpacksTo": "relief",
        "unpackedBytes": 7537274
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-medium-pack.zip",
        "bytes": 12906588,
        "sha256": "22e4a6c49365740776c8435e5265c05ba28d03baee9c40847b488b2c87aa5cf4",
        "unpacksTo": "pack",
        "unpackedBytes": 12890082
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-medium-relief.zip",
        "bytes": 4257700,
        "sha256": "9776d47f788c58e868f8329767085ff3812601a41bdfb8af9ba36114f930ceba",
        "unpacksTo": "relief",
        "unpackedBytes": 4252686
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-high-pack.zip",
        "bytes": 29737768,
        "sha256": "e022a1f982707b94e1fbfb9c005d0936438499fd67015c46a9f40ffa2ddc87f0",
        "unpacksTo": "pack",
        "unpackedBytes": 29684898
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-high-relief.zip",
        "bytes": 14511152,
        "sha256": "315973d265a7920fe03a8da12407439f632dca98ff7f221acf06cdd55cc1e6de",
        "unpacksTo": "relief",
@@ -5274,74 +5274,74 @@
      "reliefMaxZoom": 4,
      "demMaxZoom": 14,
      "topoMaxZoom": 16,
-     "bytes": 190434245,
-     "unpackedBytes": 197300160,
+     "bytes": 190434194,
+     "unpackedBytes": 197299625,
      "assets": [
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-low-pack-meta.zip",
-       "bytes": 1544664,
-       "sha256": "4169e460df4f371f445d4f8dfe878ad5ca71d010230b0ed6a2caefed250d8be2",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-low-pack-meta.zip",
+       "bytes": 1544613,
+       "sha256": "f7808666f994146a1d49b4a0ef4e29b20f12ec5726ddc475a84ea02428ead061",
        "unpacksTo": "pack",
-       "unpackedBytes": 5904590
+       "unpackedBytes": 5904055
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-low-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-low-pack.zip",
        "bytes": 29605927,
        "sha256": "996f6aec66b895c5c3f7d4de4294c76e1f3bbbc8cda79a9999446394792090a7",
        "unpacksTo": "pack",
        "unpackedBytes": 31935824
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-low-relief-meta.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-low-relief-meta.zip",
        "bytes": 199839,
        "sha256": "1b25c8e65c9d82b397829cf21378e947beb40e634c9a7daa6ba1d2a8e2b75cec",
        "unpacksTo": "relief",
        "unpackedBytes": 519678
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-low-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-low-relief.zip",
        "bytes": 7539138,
        "sha256": "54b0c13927395b668ff7ad207d36587c653baddc5d8a1a867050c93c502051b8",
        "unpacksTo": "relief",
        "unpackedBytes": 7537274
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-medium-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-medium-pack.zip",
        "bytes": 12906588,
        "sha256": "22e4a6c49365740776c8435e5265c05ba28d03baee9c40847b488b2c87aa5cf4",
        "unpacksTo": "pack",
        "unpackedBytes": 12890082
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-medium-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-medium-relief.zip",
        "bytes": 4257700,
        "sha256": "9776d47f788c58e868f8329767085ff3812601a41bdfb8af9ba36114f930ceba",
        "unpacksTo": "relief",
        "unpackedBytes": 4252686
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-high-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-high-pack.zip",
        "bytes": 29737768,
        "sha256": "e022a1f982707b94e1fbfb9c005d0936438499fd67015c46a9f40ffa2ddc87f0",
        "unpacksTo": "pack",
        "unpackedBytes": 29684898
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-high-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-high-relief.zip",
        "bytes": 14511152,
        "sha256": "315973d265a7920fe03a8da12407439f632dca98ff7f221acf06cdd55cc1e6de",
        "unpacksTo": "relief",
        "unpackedBytes": 14491162
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-full-pack.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-full-pack.zip",
        "bytes": 30691704,
        "sha256": "a78b8acf8228e109945bdeba474bde395b5d8130faf455497fe9bc28c55d0b43",
        "unpacksTo": "pack",
        "unpackedBytes": 30552554
       },
       {
-       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v1/verbier-full-relief.zip",
+       "url": "https://github.com/sirBenhenry/spur-releases/releases/download/terrain-verbier-v2/verbier-full-relief.zip",
        "bytes": 59439765,
        "sha256": "688dd7cae31ad718a6e7c477e87c9415f331a6925542324ee79578c72e60bc69",
        "unpacksTo": "relief",
