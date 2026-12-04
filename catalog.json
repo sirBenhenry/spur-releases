@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T17:07:02+00:00",
+ "updatedAt": "2026-12-04T17:07:08+00:00",
  "resorts": [
   {
    "id": "nendaz-veysonnaz-thyon",
@@ -1621,6 +1621,7 @@
   {
    "id": "davos-jakobshorn",
    "name": "Davos Klosters – Jakobshorn, Rinerhorn, Pischa",
+   "short": "Jakobshorn",
    "region": "Graubünden, Switzerland",
    "bbox": [
     9.78,
